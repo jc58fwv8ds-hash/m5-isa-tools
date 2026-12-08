@@ -1,0 +1,101 @@
+{
+ "id": "20261130-0117",
+ "item": "mem/load_strided",
+ "family": "memory",
+ "target": "instruction",
+ "hypothesis": "the address arithmetic of strided loads",
+ "how": "base: a[t]; v1: a[t*2]; v2: a[t*4+1]",
+ "time": "2026-11-30T07:01:18",
+ "env": {
+  "free_gb": 77.5,
+  "swap": "total = 5120.00M  used = 3493.69M  free = 1626.31M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.1,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "d7bac7523ec7"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 108,
+   "body_bytes": 100,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062704041a2500a302a08004000f040300180210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "98225977a36f"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 108,
+   "body_bytes": 100,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062705041a2500a302a08005000f040300180210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "6a554dae9941"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.894,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 60,
+     "base": "",
+     "variant_at": 60,
+     "variant": "2704 041a 2500 a302 a080 0400"
+    },
+    {
+     "op": "replace",
+     "base_at": 62,
+     "base": "0302 1822",
+     "variant_at": 74,
+     "variant": "0300 1802"
+    }
+   ],
+   "n_spans": 2,
+   "meta": {
+    "words": []
+   }
+  },
+  "v2": {
+   "similarity": 0.894,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 60,
+     "base": "",
+     "variant_at": 60,
+     "variant": "2705 041a 2500 a302 a080 0500"
+    },
+    {
+     "op": "replace",
+     "base_at": 62,
+     "base": "0302 1822",
+     "variant_at": 74,
+     "variant": "0300 1802"
+    }
+   ],
+   "n_spans": 2,
+   "meta": {
+    "words": []
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 100 bytes, 2 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 100 bytes, 2 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

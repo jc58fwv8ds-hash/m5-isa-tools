@@ -1,0 +1,128 @@
+{
+ "id": "20261130-0029",
+ "item": "op/xor",
+ "family": "arith",
+ "target": "instruction",
+ "hypothesis": "xor adds one integer instruction to the base",
+ "how": "base: o[t] = u; v1: o[t] = u ^ v; v2 (operands only): o[t] = v ^ (u+1u)",
+ "time": "2026-11-30T01:08:11",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.1,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "d7bac7523ec7"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 112,
+   "body_bytes": 104,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302180210c04100800000002b0006803278a40204800f000302010610400e000000",
+   "body_sha1": "c59d3697bef8"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 124,
+   "body_bytes": 116,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f040302182210400f080302000200c04100800000002f01041a2d00a30a20812100230406803238a40204810f000302010610400e000000",
+   "body_sha1": "ff5710f514a3"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.875,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 66,
+     "base": "",
+     "variant_at": 66,
+     "variant": "1040 2f08 0302 1802"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2b00 0680 3278 a402 0480"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 98,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.784,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 60,
+     "base": "0f04",
+     "variant_at": 60,
+     "variant": "2f04"
+    },
+    {
+     "op": "replace",
+     "base_at": 66,
+     "base": "10c0",
+     "variant_at": 66,
+     "variant": "1040 0f08 0302 0002 00c0"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2f01 041a 2d00 a30a 2081 2100 2304 0680 3238 a402 0481"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 110,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 4,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 104 bytes, 3 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 116 bytes, 4 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

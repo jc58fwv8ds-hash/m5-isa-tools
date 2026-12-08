@@ -1,0 +1,4 @@
+00000 kernel_pool_1d_avg_f32
+00001 kernel_pool_2d_avg_f32
+00002 kernel_pool_1d_max_f32
+00003 kernel_pool_2d_max_f32

@@ -1,0 +1,369 @@
+{
+ "id": "20261206-0017",
+ "items": [
+  "coreml/boundary_copy"
+ ],
+ "args": "coreml/cmlplan over boundary_none,boundary_relu,boundary_cumsum,boundary_topk_pad,boundary_sin",
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0024896817836502,
+  "run1_us": 1375.7499982602894,
+  "run2_us": 1372.3333249799907
+ },
+ "verified": true,
+ "result": {
+  "boundary_none": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.5
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.5
+    }
+   ],
+   "compile_us": 20344.45834350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 11869.75,
+     "median_us": 97.58331298828125,
+     "p10_us": 97.16665649414062,
+     "p90_us": 100.625
+    },
+    "CPU_AND_NE": {
+     "load_us": 35350,
+     "median_us": 189.875,
+     "p10_us": 182.91665649414062,
+     "p90_us": 198.83334350585938
+    },
+    "ALL": {
+     "load_us": 38696.125,
+     "median_us": 186.625,
+     "p10_us": 180.95834350585938,
+     "p90_us": 197.875
+    },
+    "CPU_AND_GPU": {
+     "load_us": 36078.70831298828,
+     "median_us": 221.75,
+     "p10_us": 206.20834350585938,
+     "p90_us": 474.6666564941406
+    }
+   },
+   "desc": {
+    "op": "linear-none-linear",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "boundary_relu": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.47543545185830427
+    },
+    {
+     "op": "ios18.relu",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.04912909628339145
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.47543545185830427
+    }
+   ],
+   "compile_us": 20562.75,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 11252.125,
+     "median_us": 111.20834350585938,
+     "p10_us": 109.375,
+     "p90_us": 114.08331298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 38494.29165649414,
+     "median_us": 193.20834350585938,
+     "p10_us": 185.95834350585938,
+     "p90_us": 203.04165649414062
+    },
+    "ALL": {
+     "load_us": 37188.25,
+     "median_us": 194.66665649414062,
+     "p10_us": 185.04168701171875,
+     "p90_us": 204.54165649414062
+    },
+    "CPU_AND_GPU": {
+     "load_us": 40621.875,
+     "median_us": 334.125,
+     "p10_us": 263.25,
+     "p90_us": 743.2083435058594
+    }
+   },
+   "desc": {
+    "op": "linear-relu-linear",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "boundary_cumsum": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.4608643330982694
+    },
+    {
+     "op": "ios16.cumsum",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU"
+     ],
+     "cost": 0.07827133380346121
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.4608643330982694
+    }
+   ],
+   "compile_us": 20655.625,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 9243.375,
+     "median_us": 138.66665649414062,
+     "p10_us": 134.75,
+     "p90_us": 145.45834350585938
+    },
+    "CPU_AND_NE": {
+     "load_us": 42555.91665649414,
+     "median_us": 429,
+     "p10_us": 398.5,
+     "p90_us": 453.5416564941406
+    },
+    "ALL": {
+     "load_us": 61137.79165649414,
+     "median_us": 436.7916564941406,
+     "p10_us": 413.375,
+     "p90_us": 453.4166564941406
+    },
+    "CPU_AND_GPU": {
+     "load_us": 36242.875,
+     "median_us": 572.4583129882812,
+     "p10_us": 266.04168701171875,
+     "p90_us": 835.625
+    }
+   },
+   "desc": {
+    "op": "linear-cumsum-linear",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "boundary_topk_pad": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": null
+    },
+    {
+     "op": "ios18.topk",
+     "device": "CPU",
+     "supported": [
+      "CPU"
+     ],
+     "cost": null
+    },
+    {
+     "op": "ios18.concat",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": null
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": null
+    }
+   ],
+   "compile_us": 21821.95831298828,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 15623.25,
+     "median_us": 305.2916564941406,
+     "p10_us": 287.5,
+     "p90_us": 352.0416564941406
+    },
+    "CPU_AND_NE": {
+     "load_us": 247806.66665649414,
+     "median_us": 1681.6666564941406,
+     "p10_us": 1523.3333435058594,
+     "p90_us": 2052.375
+    },
+    "ALL": {
+     "load_us": 241920.625,
+     "median_us": 1792.5416564941406,
+     "p10_us": 1522.2916870117188,
+     "p90_us": 2040.7916564941406
+    },
+    "CPU_AND_GPU": {
+     "load_us": 16301.458312988281,
+     "median_us": 373.58331298828125,
+     "p10_us": 360.4583435058594,
+     "p90_us": 1227.625
+    }
+   },
+   "desc": {
+    "op": "linear-topk_pad-linear",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "boundary_sin": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.4669565840152404
+    },
+    {
+     "op": "ios18.sin",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.06608683196951917
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.4669565840152404
+    }
+   ],
+   "compile_us": 21146.66665649414,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 10715,
+     "median_us": 136.5,
+     "p10_us": 131.08334350585938,
+     "p90_us": 140.33331298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 36019.5,
+     "median_us": 191.29165649414062,
+     "p10_us": 182.54168701171875,
+     "p90_us": 200.91668701171875
+    },
+    "ALL": {
+     "load_us": 39094.625,
+     "median_us": 193.91665649414062,
+     "p10_us": 185.79165649414062,
+     "p90_us": 199.75
+    },
+    "CPU_AND_GPU": {
+     "load_us": 34868.16668701172,
+     "median_us": 547.9166870117188,
+     "p10_us": 222.66668701171875,
+     "p90_us": 871.625
+    }
+   },
+   "desc": {
+    "op": "linear-sin-linear",
+    "R": 64,
+    "H": 1024
+   }
+  }
+ },
+ "env_before": {
+  "time": "2026-12-06T21:45:48",
+  "swap": "total = 3072.00M  used = 2124.94M  free = 947.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=352174080",
+  "heavy": [],
+  "load": "{ 2.77 2.12 1.87 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T21:45:52",
+  "swap": "total = 3072.00M  used = 2124.94M  free = 947.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=10 \"Device Utilization %\"=90 \"In use system memory\"=354516992",
+  "heavy": [],
+  "load": "{ 2.71 2.12 1.87 }"
+ }
+}

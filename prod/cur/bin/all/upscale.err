@@ -1,0 +1,4 @@
+src/upscale.metal:31:21: warning: unused function 'bilinear_tri' [-Wunused-function]
+static inline float bilinear_tri(float x) {
+                    ^
+1 warning generated.

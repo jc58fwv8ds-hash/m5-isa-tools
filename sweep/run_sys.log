@@ -1,0 +1,11 @@
+sweep/sys/MPSMatrix kernels 159 opcodes 221 unreadable 0
+sweep/sys/MPSFunctions kernels 0 opcodes 0 unreadable 0
+sweep/sys/AccelerateGPU kernels 52 opcodes 181 unreadable 0
+sweep/sys/Espresso kernels 1985 opcodes 396 unreadable 0
+sweep/sys/MPSNeuralNetwork kernels 894 opcodes 435 unreadable 0
+sweep/sys/GESS kernels 12812 opcodes 549 unreadable 0
+sweep/sys/MPSNDArray kernels 252 opcodes 312 unreadable 0
+sweep/sys/MPSCore kernels 56 opcodes 165 unreadable 0
+sweep/sys/MPSImage kernels 1781 opcodes 421 unreadable 0
+sweep/sys/CoreImage kernels 0 opcodes 0 unreadable 0
+all-done

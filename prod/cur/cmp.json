@@ -1,0 +1,162 @@
+{
+ "kernel_appl_mul_mm_i8d_128_128_128_4": {
+  "n": 990,
+  "regs": 126,
+  "stack": 1296,
+  "st": 232,
+  "st_after_mxu": 176,
+  "mxu": 32
+ },
+ "kernel_appl_mul_mm_i8d_128_64_128_4": {
+  "n": 1227,
+  "regs": 120,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ },
+ "kernel_appl_mul_mm_i8d_64_128_128_4": {
+  "n": 529,
+  "regs": 116,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ },
+ "kernel_appl_mul_mm_i8d_64_128_256_4": {
+  "n": 529,
+  "regs": 116,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ },
+ "kernel_appl_mul_mm_i8d_64_128_64_4": {
+  "n": 529,
+  "regs": 116,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ },
+ "kernel_appl_mul_mm_i8d_64_64_128_2": {
+  "n": 1212,
+  "regs": 118,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ },
+ "kernel_appl_sg16_q4_K_4_r1": {
+  "n": 657,
+  "regs": 48,
+  "stack": 80,
+  "st": 48,
+  "st_after_mxu": 16,
+  "mxu": 24
+ },
+ "kernel_appl_sg16_q4_K_4_r2": {
+  "n": 801,
+  "regs": 72,
+  "stack": 144,
+  "st": 96,
+  "st_after_mxu": 32,
+  "mxu": 32
+ },
+ "kernel_appl_sg16_q4_K_4_r4": {
+  "n": 1007,
+  "regs": 125,
+  "stack": 272,
+  "st": 192,
+  "st_after_mxu": 64,
+  "mxu": 48
+ },
+ "kernel_appl_sx16_q4_K_4_r1": {
+  "n": 704,
+  "regs": 56,
+  "stack": 0,
+  "st": 0,
+  "st_after_mxu": 0,
+  "mxu": 24
+ },
+ "kernel_appl_sx16_q4_K_4_r2": {
+  "n": 1002,
+  "regs": 92,
+  "stack": 0,
+  "st": 0,
+  "st_after_mxu": 0,
+  "mxu": 32
+ },
+ "kernel_appl_sx16_q4_K_4_r4": {
+  "n": 1653,
+  "regs": 126,
+  "stack": 112,
+  "st": 24,
+  "st_after_mxu": 0,
+  "mxu": 48
+ },
+ "kernel_appl_t32i8_iq2_xxs_4_r4": {
+  "n": 1893,
+  "regs": 126,
+  "stack": 240,
+  "st": 54,
+  "st_after_mxu": 0,
+  "mxu": 16
+ },
+ "kernel_appl_t32mm_iq2_xxs_4_r4": {
+  "n": 845,
+  "regs": 126,
+  "stack": 272,
+  "st": 194,
+  "st_after_mxu": 64,
+  "mxu": 24
+ },
+ "kernel_appl_t32mx_iq2_xxs_4_r1": {
+  "n": 637,
+  "regs": 64,
+  "stack": 0,
+  "st": 0,
+  "st_after_mxu": 0,
+  "mxu": 12
+ },
+ "kernel_appl_t32mx_iq2_xxs_4_r2": {
+  "n": 942,
+  "regs": 96,
+  "stack": 0,
+  "st": 0,
+  "st_after_mxu": 0,
+  "mxu": 16
+ },
+ "kernel_appl_t32mx_iq2_xxs_4_r4": {
+  "n": 1618,
+  "regs": 126,
+  "stack": 144,
+  "st": 29,
+  "st_after_mxu": 0,
+  "mxu": 24
+ },
+ "kernel_flash_attn_ext_tensor_f16_dk128_dv128": {
+  "n": 969,
+  "regs": 116,
+  "stack": 80,
+  "st": 32,
+  "st_after_mxu": 16,
+  "mxu": 28
+ },
+ "kernel_flash_attn_ext_tensor_f16_dk256_dv256": {
+  "n": 1034,
+  "regs": 120,
+  "stack": 144,
+  "st": 64,
+  "st_after_mxu": 32,
+  "mxu": 32
+ },
+ "kernel_rem5_mul_mm_i8d_glu_64_128_128_4": {
+  "n": 537,
+  "regs": 116,
+  "stack": 528,
+  "st": 128,
+  "st_after_mxu": 64,
+  "mxu": 16
+ }
+}

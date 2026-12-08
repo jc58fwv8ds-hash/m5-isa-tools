@@ -1,0 +1,64 @@
+{
+ "id": "20261206-0001",
+ "items": [
+  "dispatch/empty_same_encoder",
+  "dispatch/empty_new_encoder",
+  "dispatch/empty_new_cmdbuf"
+ ],
+ "args": [
+  "dispatch",
+  "2000"
+ ],
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0008171480381365,
+  "run1_us": 1376.7500058747828,
+  "run2_us": 1377.8750144410878
+ },
+ "verified": true,
+ "result": {
+  "device": "Apple M5",
+  "new_cmdbuf_gpu_span_us_per": 14.836354166618548,
+  "new_cmdbuf_gpu_us_each": {
+   "p10": 0.9999785106629133,
+   "mean": 1.041416500811465,
+   "p90": 1.0833318810909986,
+   "n": 2000,
+   "median": 1.00000761449337
+  },
+  "same_encoder_gpu_us_per": 0.34968749969266355,
+  "new_cmdbuf_wall_us_per": 14.97091665649414,
+  "N": 2000,
+  "same_encoder_wall_us_per": 0.4758125,
+  "cmd": "dispatch",
+  "new_encoder_gpu_us_per": 0.35004167875740677,
+  "new_encoder_wall_us_per": 0.43225
+ },
+ "sec": 0.13,
+ "env_before": {
+  "time": "2026-12-06T20:56:38",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=359432192",
+  "heavy": [],
+  "load": "{ 2.40 2.09 1.91 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T20:56:39",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=21 \"Device Utilization %\"=86 \"In use system memory\"=373211136",
+  "heavy": [],
+  "load": "{ 2.40 2.09 1.91 }"
+ }
+}

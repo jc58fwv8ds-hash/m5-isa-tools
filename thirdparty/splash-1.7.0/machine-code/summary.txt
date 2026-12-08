@@ -1,0 +1,4 @@
+gguf_decode_iq2xxs_m16_a.bin                     code   57308 B  regs   73  stack     0 B
+gguf_decode_iq2xxs_m32_a.bin                     code  299620 B  regs   96  stack     0 B
+gguf_decode_iq2xxs_m8_a.bin                      code    8978 B  regs   62  stack    80 B
+gguf_decode_sg_iq2xxs_l1_a.bin                   code    7682 B  regs   74  stack     0 B

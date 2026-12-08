@@ -1,0 +1,59 @@
+{
+ "id": "20261206-0005",
+ "items": [
+  "driver/residency_set"
+ ],
+ "args": [
+  "residency",
+  "64",
+  "16"
+ ],
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0033374770108971,
+  "run1_us": 1373.2916850131005,
+  "run2_us": 1377.8750144410878
+ },
+ "verified": true,
+ "result": {
+  "without_set_gpu_us_rep1": 3173.70833363384,
+  "without_set_wall_us_rep1": 3627.875,
+  "with_set_gpu_us_rep1": 2730.750013142824,
+  "without_set_gpu_us_rep2": 2770.8749985322356,
+  "without_set_wall_us_rep2": 2923.625,
+  "with_set_wall_us_rep2": 2798.75,
+  "with_set_gpu_us_rep2": 2645.208325702697,
+  "buffers": 64,
+  "MB_each": 16,
+  "cmd": "residency",
+  "device": "Apple M5",
+  "with_set_wall_us_rep1": 2926.3333435058594
+ },
+ "sec": 0.15,
+ "env_before": {
+  "time": "2026-12-06T20:57:01",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=308101120",
+  "heavy": [],
+  "load": "{ 2.46 2.13 1.93 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T20:57:02",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=29 \"Device Utilization %\"=89 \"In use system memory\"=430964736",
+  "heavy": [],
+  "load": "{ 2.46 2.13 1.93 }"
+ }
+}

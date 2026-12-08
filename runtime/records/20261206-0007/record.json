@@ -1,0 +1,54 @@
+{
+ "id": "20261206-0007",
+ "items": [
+  "driver/pipeline_compile_cache"
+ ],
+ "args": [
+  "compile"
+ ],
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0007578659641276,
+  "run1_us": 1374.4583411607891,
+  "run2_us": 1375.499996356666
+ },
+ "verified": true,
+ "result": {
+  "device": "Apple M5",
+  "pipeline_from_binary_archive_us": 46.83331298828125,
+  "archive_hit": 1,
+  "same_source_library_again_us": 15.33331298828125,
+  "pipeline_from_new_library_same_source_us": 4.375,
+  "source_to_library_us": 31429.875,
+  "fresh_pipeline_us": 13013.125,
+  "cmd": "compile",
+  "same_function_again_us": 9.958343505859375
+ },
+ "sec": 0.09,
+ "env_before": {
+  "time": "2026-12-06T20:57:26",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 123,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=312885248",
+  "heavy": [],
+  "load": "{ 2.64 2.20 1.96 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T20:57:26",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 123,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=10 \"Device Utilization %\"=90 \"In use system memory\"=312836096",
+  "heavy": [],
+  "load": "{ 2.64 2.20 1.96 }"
+ }
+}

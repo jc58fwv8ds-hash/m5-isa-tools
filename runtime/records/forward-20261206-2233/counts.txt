@@ -1,0 +1,9 @@
+rtcount graph=0 nodes=5221 cmdbufs=21 encoders=21 dispatches=2338 barriers=1466 ev_wait=0 ev_signal=0 waits_before=0 encode_us=24316 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=1 nodes=5221 cmdbufs=21 encoders=21 dispatches=2338 barriers=1466 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2331 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=2 nodes=5221 cmdbufs=21 encoders=21 dispatches=2338 barriers=1466 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2195 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=3 nodes=5221 cmdbufs=21 encoders=21 dispatches=2735 barriers=1871 ev_wait=0 ev_signal=0 waits_before=1 encode_us=5097 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=4 nodes=5221 cmdbufs=21 encoders=21 dispatches=2735 barriers=1871 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2187 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=5 nodes=5221 cmdbufs=21 encoders=21 dispatches=2735 barriers=1871 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2311 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=6 nodes=5221 cmdbufs=21 encoders=21 dispatches=2969 barriers=1976 ev_wait=0 ev_signal=0 waits_before=1 encode_us=5118 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=7 nodes=5221 cmdbufs=21 encoders=21 dispatches=2969 barriers=1976 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2346 i8_lookup=0 i8_slot=0 i8_convert=0
+rtcount graph=8 nodes=5221 cmdbufs=21 encoders=21 dispatches=2969 barriers=1976 ev_wait=0 ev_signal=0 waits_before=1 encode_us=2191 i8_lookup=0 i8_slot=0 i8_convert=0

@@ -1,0 +1,142 @@
+{
+ "id": "20261130-0048",
+ "item": "ctl/branch",
+ "family": "control",
+ "target": "instruction",
+ "hypothesis": "a data-dependent branch and a loop",
+ "how": "base: o[t] = x; v1: if (x > y) o[t] = x; else o[t] = y*3; v2: loop of b[t] iterations",
+ "time": "2026-11-30T01:08:13",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.1,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "d7bac7523ec7"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 124,
+   "body_bytes": 116,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f080302182210400f040302000200c0410080000000290005502a80ac120b011000001002011f05800802200f000302010610400e000000",
+   "body_sha1": "de08ccc415e5"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 244,
+   "body_bytes": 236,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 464,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000ca010063f080300182210403f8204122980a902088300303700003a2e00a1023881003400003702041a2900a302a88020003702043a2d00a202888021000a0323800600070200002b0000001e00020e3e50190e0000000000003f040300180210c04100800000005b0000009e60010e0020178200220a808f1a08003701041a2d00a312a08221000a0b220305002907120ffe00000e5e7ff91e1f00ffc7ff7fbe03400e3e03400e2f000300010610400e000000",
+   "body_sha1": "778d6fd77ef1"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.784,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 60,
+     "base": "",
+     "variant_at": 60,
+     "variant": "2f08 0302 1822 1040"
+    },
+    {
+     "op": "replace",
+     "base_at": 64,
+     "base": "1822 10c0",
+     "variant_at": 72,
+     "variant": "0002 00c0"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2900 0550 2a80 ac12 0b01 1000 0010 0201 1f05 8008 0220"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 110,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 4,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.457,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 56,
+     "base": "1ca0",
+     "variant_at": 56,
+     "variant": "0ca0"
+    },
+    {
+     "op": "replace",
+     "base_at": 60,
+     "base": "0f04 0302",
+     "variant_at": 60,
+     "variant": "3f08 0300"
+    },
+    {
+     "op": "insert",
+     "base_at": 66,
+     "base": "",
+     "variant_at": 66,
+     "variant": "1040 3f82 0412 2980 a902 0883 0030 3700 003a 2e00 a102 3881 0034 0000 3702 041a 2900 a302 a880 2000 3702 043a 2d00 a202 8880 2100 0a03 2380 0600 0702 0000 2b00 0000 1e00 020e 3e50 190e 0000 0000 0000 3f04 0300 1802"
+    },
+    {
+     "op": "replace",
+     "base_at": 74,
+     "base": "0f00 0302",
+     "variant_at": 160,
+     "variant": "5b00 0000 9e60 010e 0020 1782 0022 0a80 8f1a 0800 3701 041a 2d00 a312 a082 2100 0a0b 2203 0500 2907 120f fe00 000e 5e7f f91e 1f00 ffc7 ff7f be03 400e 3e03 400e 2f00 0300"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 230,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 5,
+   "meta": {
+    "size": [
+     384,
+     464
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 116 bytes, 4 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 236 bytes, 5 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "20261130-0071",
+ "item": "shape/max_threads_64",
+ "family": "shape",
+ "target": "GPU_METADATA",
+ "hypothesis": "max_total_threads_per_threadgroup(64) changes metadata and register budget",
+ "how": "base: no attribute; v1: [[max_total_threads_per_threadgroup(64)]] on the same body",
+ "time": "2026-11-30T01:08:17",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.09,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 108,
+   "body_bytes": 100,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c0410080000000290005102280ac020b00200000100f000302010610400e000000",
+   "body_sha1": "3fd874fe7649"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 108,
+   "body_bytes": 100,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c0410080000000290005102280ac020b00200000100f000302010610400e000000",
+   "body_sha1": "3fd874fe7649"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 1.0,
+   "spans": [],
+   "n_spans": 0,
+   "meta": {
+    "words": []
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 100 -> 100 bytes, 0 differing spans, regs None -> None, stack None -> None, identical machine code"
+ ],
+ "estimates": [],
+ "next": []
+}

@@ -1,0 +1,5 @@
+00000 kernel_cumsum_add_f32
+00001 kernel_sum_rows_f32_f32
+00002 kernel_cumsum_blk_f32
+00003 kernel_sum_rows_f32_f32_4
+00004 kernel_op_sum_f32

@@ -1,0 +1,543 @@
+{
+ "id": "20261207-0001",
+ "items": [
+  "sync/shared_event_gpu_ane"
+ ],
+ "args": [
+  "evane",
+  "MODEL",
+  "200",
+  "none|cpu|ane"
+ ],
+ "placement": {
+  "linear_r8_h1024": "CPU (Core ML places it on the CPU even with CPU_AND_NE)",
+  "linear_r64_h1024": "ANE",
+  "linear_r512_h1024": "ANE",
+  "linear_r512_h4096": "ANE",
+  "source": "coreml/cmlplan (MLComputePlan)"
+ },
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.001001303181913,
+  "run1_us": 1374.6250187978148,
+  "run2_us": 1373.249979224056
+ },
+ "verified": true,
+ "result": {
+  "linear_r512_h1024_ane": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 311.12501164898276,
+    "mean": 325.2095830976032,
+    "p90": 334.54166259616613,
+    "n": 200,
+    "median": 325.25003189221025
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 71.25002939999104,
+    "mean": 75.18085119593889,
+    "p90": 82.250069193542,
+    "n": 200,
+    "median": 74.12504313513637
+   },
+   "eval_alone_us": {
+    "p10": 206.083251953125,
+    "mean": 213.64208068847657,
+    "p90": 224.3333740234375,
+    "n": 200,
+    "median": 212.166748046875
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "ane",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     512,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 197.6666259765625,
+    "mean": 203.5845819091797,
+    "p90": 208.625,
+    "n": 200,
+    "median": 203.541748046875
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 38.33334903791547,
+    "mean": 45.45081869365647,
+    "p90": 49.333345998078585,
+    "n": 200,
+    "median": 44.74999026209116
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 112.4583262577653,
+    "mean": 121.62500118842348,
+    "p90": 126.41669807583094,
+    "n": 200,
+    "median": 122.41661298647523
+   },
+   "device": "Apple M5",
+   "model": "linear_r512_h1024.mlpackage",
+   "compile_and_load_us": 66622.91662597656
+  },
+  "linear_r512_h1024_cpu": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 429.7083360143006,
+    "mean": 445.7166654174216,
+    "p90": 460.3749839589,
+    "n": 200,
+    "median": 441.4999857544899
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 78.50000826641917,
+    "mean": 81.46397636428475,
+    "p90": 89.708365611732,
+    "n": 200,
+    "median": 80.62504251301289
+   },
+   "eval_alone_us": {
+    "p10": 306.875,
+    "mean": 308.6375018310547,
+    "p90": 310.958251953125,
+    "n": 200,
+    "median": 307.791748046875
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "cpu",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     512,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 298.875,
+    "mean": 300.9510369873047,
+    "p90": 303.208251953125,
+    "n": 200,
+    "median": 300.4583740234375
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 47.208341367542744,
+    "mean": 61.14185958536342,
+    "p90": 63.624990813434124,
+    "n": 200,
+    "median": 57.54158973693848
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 128.16667975112796,
+    "mean": 144.76562843011692,
+    "p90": 158.91660993546247,
+    "n": 200,
+    "median": 140.91669791936874
+   },
+   "device": "Apple M5",
+   "model": "linear_r512_h1024.mlpackage",
+   "compile_and_load_us": 33780
+  },
+  "linear_r512_h4096_ane": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 2872.58333992213,
+    "mean": 2901.7708331230097,
+    "p90": 2955.9583636000752,
+    "n": 200,
+    "median": 2899.0416903980076
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 236.9166439510882,
+    "mean": 255.5531398404762,
+    "p90": 292.583407048136,
+    "n": 200,
+    "median": 262.166640214622
+   },
+   "eval_alone_us": {
+    "p10": 2587.2083740234375,
+    "mean": 2600.476460571289,
+    "p90": 2612.8333740234375,
+    "n": 200,
+    "median": 2598.291748046875
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "ane",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     512,
+     4096
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 2568.25,
+    "mean": 2580.955,
+    "p90": 2594.25,
+    "n": 200,
+    "median": 2577.2916259765625
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 49.91658606007695,
+    "mean": 62.11685649054125,
+    "p90": 68.08333563059568,
+    "n": 200,
+    "median": 59.37500474974513
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 294.70831909030676,
+    "mean": 320.81583312300967,
+    "p90": 361.2082302235067,
+    "n": 200,
+    "median": 321.4999533072114
+   },
+   "device": "Apple M5",
+   "model": "linear_r512_h4096.mlpackage",
+   "compile_and_load_us": 106751.91662597656
+  },
+  "linear_r512_h4096_cpu": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 4797.083325684071,
+    "mean": 4861.888958257623,
+    "p90": 4948.624991811812,
+    "n": 200,
+    "median": 4847.250005695969
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 250.624998383224,
+    "mean": 274.1860612490959,
+    "p90": 307.166654266417,
+    "n": 200,
+    "median": 266.24999430403113
+   },
+   "eval_alone_us": {
+    "p10": 4370.1666259765625,
+    "mean": 4386.024791259766,
+    "p90": 4406.2083740234375,
+    "n": 200,
+    "median": 4381.4583740234375
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "cpu",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     512,
+     4096
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 4429.625,
+    "mean": 4466.281665649414,
+    "p90": 4511.125,
+    "n": 200,
+    "median": 4464.625
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 77.20835485681891,
+    "mean": 117.8533181511052,
+    "p90": 190.91660719364882,
+    "n": 200,
+    "median": 99.24992860853672
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 343.25003084540367,
+    "mean": 395.607292608209,
+    "p90": 480.4583764523268,
+    "n": 200,
+    "median": 375.41665532812476
+   },
+   "device": "Apple M5",
+   "model": "linear_r512_h4096.mlpackage",
+   "compile_and_load_us": 55423
+  },
+  "linear_r64_h1024_ane": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 261.6249839775264,
+    "mean": 275.56187444133684,
+    "p90": 288.875016849488,
+    "n": 200,
+    "median": 273.83334236219525
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 73.37500848248601,
+    "mean": 78.41355746176094,
+    "p90": 83.08338368311524,
+    "n": 200,
+    "median": 79.2500404343009
+   },
+   "eval_alone_us": {
+    "p10": 121.7916259765625,
+    "mean": 152.55249877929688,
+    "p90": 174.291748046875,
+    "n": 200,
+    "median": 155.875
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "ane",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     64,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 138.0416259765625,
+    "mean": 144.1508203125,
+    "p90": 152.333251953125,
+    "n": 200,
+    "median": 143.458251953125
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 46.37491925805807,
+    "mean": 51.02498995320872,
+    "p90": 58.4999836422503,
+    "n": 200,
+    "median": 49.666677214205265
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 122.25000993907452,
+    "mean": 131.41105412883684,
+    "p90": 139.62497727572918,
+    "n": 200,
+    "median": 131.00000774115324
+   },
+   "device": "Apple M5",
+   "model": "linear_r64_h1024.mlpackage",
+   "compile_and_load_us": 65229.666748046875
+  },
+  "linear_r64_h1024_cpu": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 182.58328782394528,
+    "mean": 222.77937503531575,
+    "p90": 296.87501955777407,
+    "n": 200,
+    "median": 203.6666846834123
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 65.95829247683287,
+    "mean": 102.12418496437371,
+    "p90": 171.2917097620666,
+    "n": 200,
+    "median": 87.95829655230045
+   },
+   "eval_alone_us": {
+    "p10": 61.75,
+    "mean": 64.29187194824219,
+    "p90": 65.7916259765625,
+    "n": 200,
+    "median": 64.4166259765625
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "cpu",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     64,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 53.7083740234375,
+    "mean": 56.27145446777344,
+    "p90": 59.375,
+    "n": 200,
+    "median": 55.4166259765625
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 47.749977473169565,
+    "mean": 62.22310877211392,
+    "p90": 71.29159181937575,
+    "n": 200,
+    "median": 59.749939780682325
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 127.70831395685673,
+    "mean": 166.50792056754233,
+    "p90": 237.2916135750711,
+    "n": 200,
+    "median": 148.58336869627237
+   },
+   "device": "Apple M5",
+   "model": "linear_r64_h1024.mlpackage",
+   "compile_and_load_us": 44303.45837402344
+  },
+  "linear_r8_h1024_none": {
+   "device": "Apple M5",
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "eval_in_listener_us": {
+    "p10": 0,
+    "mean": 0.0108355712890625,
+    "p90": 0.041748046875,
+    "n": 200,
+    "median": 0
+   },
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 197.12501671165228,
+    "mean": 228.64208061946556,
+    "p90": 300.9166684933007,
+    "n": 200,
+    "median": 218.16667867824435
+   },
+   "model": "linear_r8_h1024.mlpackage",
+   "handoff_overhead_us": {
+    "p10": 197.12501671165228,
+    "mean": 228.6312450481765,
+    "p90": 300.9166684933007,
+    "n": 200,
+    "median": 218.16667867824435
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 58.58332975208759,
+    "mean": 65.7420628776215,
+    "p90": 73.833370488137,
+    "n": 200,
+    "median": 63.83336541429162
+   },
+   "units": "none",
+   "cmd": "evane",
+   "failures": 0,
+   "done_signal_to_gpu2_end_us": {
+    "p10": 131.00002174451947,
+    "mean": 159.4468884693831,
+    "p90": 225.7500028386712,
+    "n": 200,
+    "median": 151.54166870564222
+   }
+  },
+  "linear_r8_h1024_cpu": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 160.83335503935814,
+    "mean": 194.84541495330632,
+    "p90": 278.2499650493264,
+    "n": 200,
+    "median": 181.62501510232687
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 63.833399534225464,
+    "mean": 99.42397742178291,
+    "p90": 169.1250001937151,
+    "n": 200,
+    "median": 94.08340207859874
+   },
+   "eval_alone_us": {
+    "p10": 39.9166259765625,
+    "mean": 42.95666748046875,
+    "p90": 44.9166259765625,
+    "n": 200,
+    "median": 43.875
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "cpu",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     8,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 34.833251953125,
+    "mean": 36.55187438964844,
+    "p90": 39.0416259765625,
+    "n": 200,
+    "median": 35.6666259765625
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 46.208292964845896,
+    "mean": 56.776231843046844,
+    "p90": 67.0833586268127,
+    "n": 200,
+    "median": 56.333350855857134
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 124.08334552124143,
+    "mean": 158.29354056365787,
+    "p90": 238.08333907276392,
+    "n": 200,
+    "median": 146.08331205323339
+   },
+   "device": "Apple M5",
+   "model": "linear_r8_h1024.mlpackage",
+   "compile_and_load_us": 64801.083251953125
+  },
+  "linear_r8_h1024_ane": {
+   "gpu1_end_to_gpu2_end_us": {
+    "p10": 160.33329302445054,
+    "mean": 186.18937639985234,
+    "p90": 200.4583366215229,
+    "n": 200,
+    "median": 179.75002992898226
+   },
+   "done_signal_to_gpu2_end_us": {
+    "p10": 62.70838910341263,
+    "mean": 92.68627313517034,
+    "p90": 114.41664278879762,
+    "n": 200,
+    "median": 88.58341253176332
+   },
+   "eval_alone_us": {
+    "p10": 41.2916259765625,
+    "mean": 43.02041687011719,
+    "p90": 44.625,
+    "n": 200,
+    "median": 42.7083740234375
+   },
+   "note": "times on the host clock (mach_absolute_time; GPUStartTime/EndTime are on the same clock). handoff_overhead = gpu1_end_to_gpu2_end - eval_in_listener: the cost of the two events and the listener dispatch around one evaluation",
+   "units": "ane",
+   "failures": 0,
+   "input": {
+    "name": "x",
+    "shape": [
+     8,
+     1024
+    ]
+   },
+   "eval_in_listener_us": {
+    "p10": 34.875,
+    "mean": 36.382920532226564,
+    "p90": 38.25,
+    "n": 200,
+    "median": 35.666748046875
+   },
+   "gpu_end_to_listener_us": {
+    "p10": 46.95833969116211,
+    "mean": 55.012900017611685,
+    "p90": 62.45834136009216,
+    "n": 200,
+    "median": 54.41663420945406
+   },
+   "cmd": "evane",
+   "handoff_overhead_us": {
+    "p10": 124.87502601370215,
+    "mean": 149.80645586762577,
+    "p90": 165.1667106449604,
+    "n": 200,
+    "median": 144.25002992898226
+   },
+   "device": "Apple M5",
+   "model": "linear_r8_h1024.mlpackage",
+   "compile_and_load_us": 53277.25
+  }
+ }
+}

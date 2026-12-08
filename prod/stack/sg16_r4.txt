@@ -1,0 +1,510 @@
+    0  14982 x4   ~a constant-buffer (uniform) value r106 #69258444800 #8 #0 #16
+   20  13561 x1   ?                                  r111 #35651584 #536872978 r2456 #0 #0 #0 #1
+   28  13570 x1   ?                                  r2456 #137443147776 #536873010 r2456 #0 #0 #72 #1
+   42  11079 x1   integer add of an immediate (addre r110 #33554464 #0 r111 #1056
+   54    612 x1   ?                                  k5:7c8b016020 #0 #67108864 r108 #16
+   58  16957 x1   ~shift right, arithmetic (int), im r110 #32 r110 #24 #4
+   70  12715 x1   move an immediate into a register  r112 #32 #4294967295
+   78  12289 x1   integer compare-and-select with an r108 #32 #13 r111 #32 #0 r112 #16 #0
+   88    612 x1   ?                                  k5:7c8b016068 #0 #16777216 r109 #16
+   92  17165 x1   bitfield extract (shift-and-mask w r109 #32 #0 r108 #16 #27 #32
+  106    612 x2   ?                                  k5:7c8b0160b0 #0 #134217728 r106 #32
+  114  12614 x1   ?                                  k5:7c8b016140 #0 #0 r106 #16 #1
+  126  11082 x2   integer add, register + register   r106 #32 r110 #32 r110 #288
+  150  11079 x1   integer add of an immediate (addre r108 #32 #0 r106 #800
+  162  16975 x1   ?                                  k5:7c8b016188 #0 #0 r107 #24 #5
+  174    612 x2   ?                                  k5:7c8b0161d0 #0 #0 r110 #32
+  182  11082 x1   integer add, register + register   r107 #32 r110 #32 r110 #544
+  194  11098 x1   ?                                  k5:7c8b016260 #0 #0 #16 r108 #16
+  206  11079 x2   integer add of an immediate (addre r108 #32 #0 r107 #784
+  230  11753 x1   integer multiply by an immediate   r106 #32 r110 #32 #56 #0
+  244    612 x1   ?                                  k5:7c8b0162a8 #0 #0 r108 #32
+  248  11098 x1   ?                                  k5:7c8b0162f0 #0 #0 #16 r108 #16
+  260    612 x1   ?                                  k5:7c8b016338 #0 #0 r107 #32
+  264  11098 x1   ?                                  k5:7c8b016380 #0 #0 #16 r107 #16
+  276  11079 x1   integer add of an immediate (addre r108 #32 #0 r110 #800
+  288    612 x1   ?                                  k5:7c8b0163c8 #0 #0 r106 #32
+  292  11098 x1   ?                                  k5:7c8b016410 #0 #0 #16 r106 #16
+  304    612 x1   ?                                  k5:7c8b016458 #0 #0 r108 #32
+  308  11079 x2   integer add of an immediate (addre r107 #32 #0 r110 #1056
+  332  11098 x1   ?                                  k5:7c8b0164a0 #0 #0 #16 r108 #16
+  344  11079 x1   integer add of an immediate (addre r106 #32 #0 r106 #1040
+  356    612 x1   ?                                  k5:7c8b0164e8 #0 #0 r107 #32
+  360  11098 x1   ?                                  k5:7c8b016530 #0 #0 #16 r107 #16
+  372    612 x1   ?                                  k5:7c8b016578 #0 #0 r106 #32
+  376  11098 x1   ?                                  k5:7c8b0165c0 #0 #0 #16 r106 #16
+  388    706 x1   end of program                     #0
+  448  14981 x1   threadgroup load                   r504 #1048576 r47 #0
+  456  11759 x1   ?                                  r108 #16777248 k5:7c8b016608 #0 r504 #32 #0
+  470  11080 x1   ?                                  r106 #32 #1 r504 #32
+  482  11756 x1   integer multiply-add (imul, imad)  r111 #32 k5:7c8b016650 #0 r106 #16 #0
+  496  12289 x1   integer compare-and-select with an r107 #32 #13 r108 #32 #0 k5:7c8b016698 #0 #0
+  506    574 x1   ~control flow (branch or loop), pa r106 #0
+  510  17165 x1   bitfield extract (shift-and-mask w r109 #32 #0 r107 #16 #30 #32
+  524  12289 x1   integer compare-and-select with an r107 #32 #13 r111 #32 #0 k5:7c8b0166e0 #0 #0
+  534  11082 x1   integer add, register + register   r112 #32 r108 #16 r109 #16
+  546  17165 x1   bitfield extract (shift-and-mask w r113 #32 #0 r107 #16 #30 #32
+  560    574 x3   ~control flow (branch or loop), pa r107 #32
+  572  11082 x1   integer add, register + register   r113 #32 r111 #16 r113 #16
+  584  14980 x1   ?                                  r111 #1048576 r55 #0
+  588  14981 x1   threadgroup load                   r430 #2097152 r46 #0
+  592    615 x72  private (stack) memory access: one #2 #0 #3145728 r106 #32
+ 1140  16957 x1   ~shift right, arithmetic (int), im r112 #32 r112 #24 #2
+ 1152    615 x4   private (stack) memory access: one #18 #0 #2097152 r106 #32
+ 1184  16957 x1   ~shift right, arithmetic (int), im r113 #32 r113 #24 #2
+ 1196    615 x16  private (stack) memory access: one #26 #0 #274726912 r106 #32
+ 1324  11170 x1   ?                                  r75 #0 #13 r112 #0 r113 #0
+ 1330    615 x28  private (stack) memory access: one #58 #0 #1076887552 r106 #32
+ 1554  11079 x1   integer add of an immediate (addre r111 #16777248 #0 r111 #272
+ 1566    615 x8   private (stack) memory access: one #114 #0 #8388608 r106 #32
+ 1630    602 x1   ~control flow (branch or loop), pa #4278190080 r75 #1
+ 1636    482 x1   ~control flow (loop), part         #0 #5116
+ 1646  11085 x1   part of a 64-bit integer add (with r106 #32 r430 #32 r111 #1024
+ 1658  12300 x1   integer compare-and-select (umin,  r109 #32 #13 r106 #16 k5:7c8b016728 #0 r106 #16 k5:7c8b01677
+ 1664  11724 x1   ~integer compare for a loop or bra r2456 #32 k5:7c8b0167b8 #0 r109 #32 #0
+ 1676  12289 x1   integer compare-and-select with an r108 #32 #13 r109 #32 #0 k5:7c8b016800 #0 #0
+ 1686  11757 x1   ?                                  r107 #32 k5:7c8b016848 #0 r108 #16 r107 #16
+ 1700  15314 x1   ?                                  r108 #32 #0 r504 #0 #11 #32
+ 1714  11757 x1   ?                                  r107 #32 k5:7c8b016890 #0 r109 #16 r107 #16
+ 1728  11082 x2   integer add, register + register   r106 #32 k5:7c8b0168d8 #0 r106 #16
+ 1752  12387 x1   part of a 64-bit integer add: the  r435 #32 #9 r106 #0 k5:7c8b016968 #0 #1 #0
+ 1762  17168 x1   loop compare/branch of the matmul2 r108 #32 #0 r430 #32 #2 #32
+ 1776  11080 x1   ?                                  r109 #32 #0 r430 #288
+ 1788  11082 x1   integer add, register + register   r107 #32 k5:7c8b0169b0 #0 r107 #16
+ 1800  11079 x1   integer add of an immediate (addre r114 #32 #0 r109 #1040
+ 1812  11085 x1   part of a 64-bit integer add (with r107 #0 r435 #16 r107 #16
+ 1824  11082 x1   integer add, register + register   r179 #0 r178 #0 r114 #272
+ 1836  17168 x1   loop compare/branch of the matmul2 r180 #0 #0 r430 #32 #1 #2
+ 1850    442 x1   bitwise and with an immediate (32- r181 #0 r108 #32 #2
+ 1860    445 x1   ~branch in matmul2d control flow:  r182 #0 r430 #0 #1
+ 1870    442 x1   bitwise and with an immediate (32- r183 #0 r108 #16 #4
+ 1880    602 x1   ~control flow (branch or loop), pa #0 r3 #2
+ 1884  11079 x1   integer add of an immediate (addre r108 #2345052143648 #0 r112 #288
+ 1896    442 x1   bitwise and with an immediate (32- r109 #32 r108 #32 #14
+ 1906  14468 x1   ?                                  r114 #32 r108 #32 #15
+ 1916  12290 x2   ?                                  r116 #32 #12 r109 #32 #0 r109 #32 r114 #16
+ 1936  12411 x1   ?                                  r429 #32 #13 r435 #32 #0 k5:7c8b0169f8 #0 #0
+ 1946  12715 x1   move an immediate into a register  r114 #32 #4294967295
+ 1954  17195 x1   ~address arithmetic of stack (priv r291 #32 #0 r429 #16 #14 #32
+ 1968  12289 x1   integer compare-and-select with an r109 #32 #13 r112 #32 #0 r114 #16 #0
+ 1978  17165 x1   bitfield extract (shift-and-mask w r114 #32 #0 r109 #16 #29 #32
+ 1992  11095 x1   ?                                  r429 #32 r435 #32 r291 #16
+ 2004  16969 x1   ?                                  r436 #32 r429 #24 #2
+ 2016  11172 x1   ?                                  r75 #0 #13 r435 #32 #8
+ 2026    454 x1   bitwise and with an immediate, 16- r291 #32 r435 #0 #2
+ 2036  11082 x1   integer add, register + register   r109 #32 r112 #0 r114 #16
+ 2048  17195 x1   ~address arithmetic of stack (priv r291 #32 #0 r291 #16 #1 #32
+ 2062  16957 x1   ~shift right, arithmetic (int), im r114 #32 r109 #24 #3
+ 2074  11089 x1   ~integer add of an immediate, 16-b r429 #32 #0 r436 #256
+ 2086  11086 x1   ?                                  r109 #68719476736 r291 #16 r429 #24
+ 2098    602 x1   ~control flow (branch or loop), pa #0 r75 #1
+ 2102    482 x1   ~control flow (loop), part         #0 #76
+ 2112  11721 x1   ~64-bit multiply-add of a 32-bit v r2467 #0 r114 #8 #144 r2456 #0
+ 2124  13519 x2   device load, 16-bit (half)         r291 #8388608 #536870928 r2467 #0 r109 #0 #4 #1
+ 2144    454 x2   bitwise and with an immediate, 16- r285 #2147483680 r291 #16 #63
+ 2164  15359 x1   ?                                  r291 #0 r285 #16 r429 #16 #8 #8
+ 2178    595 x1   ?                                  #2276332666880 r3 #1
+ 2182    482 x1   ~control flow (loop), part         #0 #166
+ 2192  11721 x1   ~64-bit multiply-add of a 32-bit v r2467 #0 r114 #8 #144 r2456 #0
+ 2204  12591 x1   integer subtract with an immediate r122 #0 r109 #32 #4
+ 2216  11079 x1   integer add of an immediate (addre r119 #0 #4 r109 #0
+ 2228  13519 x3   device load, 16-bit (half)         r291 #8388608 #536872976 r2467 #0 r122 #16 #4 #1
+ 2258  17195 x3   ~address arithmetic of stack (priv r285 #2147483680 #0 r291 #16 #6 #32
+ 2300    454 x1   bitwise and with an immediate, 16- r292 #32 r292 #16 #15
+ 2310  11095 x2   ?                                  r285 #32 r292 #16 r285 #1040
+ 2334  15359 x1   ?                                  r291 #0 r285 #16 r429 #16 #8 #8
+ 2348    597 x1   ~control flow (branch or loop), pa #2276332666880 #1
+ 2352  11721 x1   ~64-bit multiply-add of a 32-bit v r2467 #0 r114 #24 #144 r2456 #0
+ 2364  11080 x1   ?                                  r109 #32 #0 r436 #280
+ 2376  11079 x1   integer add of an immediate (addre r122 #0 #0 r109 #1040
+ 2388  13534 x1   ?                                  r123 #8388608 #536873009 r2467 #0 #0 #0 #1
+ 2396  13528 x4   ?                                  r116 #1048576 #536871152 r2467 #0 r122 #0 #28 #1
+ 2440    442 x1   bitwise and with an immediate (32- r109 #32 r112 #0 #1
+ 2450  15311 x1   ?                                  r114 #0 #0 r109 #0 #10 #32
+ 2464    886 x1   f16 multiply by an immediate       r290 #2147483680 #4 r443 #32
+ 2474  17168 x1   loop compare/branch of the matmul2 r118 #16777248 #0 r292 #32 #8 #8
+ 2488  12412 x1   ?                                  r441 #32 #15 r435 #32 #2 r290 #16 r443 #16
+ 2498  12105 x1   narrow integer (8/16-bit) -> f32 c r117 #32 #0 #1 r291 #32
+ 2508  12317 x1   ?                                  r134 #32 #15 r435 #16 #2 #240 #15
+ 2518  17195 x1   ~address arithmetic of stack (priv r290 #32 #0 r291 #16 #8 #32
+ 2532    443 x1   bitwise and                        r115 #32 r134 #0 r118 #16
+ 2536  12104 x1   integer (32-bit) -> f32 convert    r122 #0 #5 #0 r115 #16
+ 2546   3316 x1   ?                                  r115 #0 r441 #16 r117 #16
+ 2550  12105 x1   narrow integer (8/16-bit) -> f32 c r125 #0 #0 #1 r290 #16
+ 2560    445 x1   ~branch in matmul2d control flow:  r118 #0 r436 #32 #255
+ 2570  17168 x1   loop compare/branch of the matmul2 r120 #32 #0 r436 #16 #8 #8
+ 2584    445 x1   ~branch in matmul2d control flow:  r121 #32 r292 #16 #255
+ 2594  17168 x1   loop compare/branch of the matmul2 r117 #33554464 #0 r295 #32 #8 #8
+ 2608    443 x3   bitwise and                        r116 #0 r134 #32 r121 #16
+ 2620  12104 x1   integer (32-bit) -> f32 convert    r131 #0 #5 #0 r118 #16
+ 2630    443 x1   bitwise and                        r121 #0 r134 #32 r117 #16
+ 2634  11079 x1   integer add of an immediate (addre r136 #32 #1 r108 #0
+ 2646  17168 x1   loop compare/branch of the matmul2 r129 #32 #0 r439 #32 #8 #8
+ 2660  12715 x1   move an immediate into a register  r117 #32 #4294967295
+ 2668  12289 x1   integer compare-and-select with an r117 #32 #13 r136 #0 #0 r117 #16 #0
+ 2676    445 x1   ~branch in matmul2d control flow:  r118 #32 r295 #16 #255
+ 2686  17165 x1   bitfield extract (shift-and-mask w r117 #32 #0 r117 #16 #28 #32
+ 2700    443 x1   bitwise and                        r118 #0 r134 #32 r118 #16
+ 2704  17168 x1   loop compare/branch of the matmul2 r126 #67108896 #0 r306 #32 #8 #8
+ 2718    445 x1   ~branch in matmul2d control flow:  r127 #32 r439 #16 #255
+ 2728    443 x2   bitwise and                        r128 #0 r134 #32 r129 #16
+ 2736  11082 x1   integer add, register + register   r117 #32 r136 #32 r117 #16
+ 2748    443 x1   bitwise and                        r119 #0 r134 #32 r126 #16
+ 2752  16957 x1   ~shift right, arithmetic (int), im r117 #0 r117 #24 #4
+ 2764    445 x1   ~branch in matmul2d control flow:  r126 #32 r306 #16 #255
+ 2774  17168 x1   loop compare/branch of the matmul2 r129 #32 #0 r450 #32 #8 #8
+ 2788    443 x1   bitwise and                        r126 #0 r134 #32 r126 #16
+ 2792  17168 x1   loop compare/branch of the matmul2 r132 #134217760 #0 r300 #32 #8 #8
+ 2806    445 x1   ~branch in matmul2d control flow:  r130 #32 r450 #16 #255
+ 2816  17168 x1   loop compare/branch of the matmul2 r133 #32 #0 r444 #32 #8 #8
+ 2830    443 x3   bitwise and                        r129 #0 r134 #32 r129 #16
+ 2842  12605 x1   ?                                  r290 #32 r456 #16 r437 #1024
+ 2854    443 x1   bitwise and                        r133 #0 r134 #32 r133 #16
+ 2858  12411 x1   ?                                  r443 #32 #13 r290 #0 #0 k5:7c8b016a40 #0 #0
+ 2868    445 x1   ~branch in matmul2d control flow:  r135 #32 r444 #16 #255
+ 2878  17195 x1   ~address arithmetic of stack (priv r456 #0 #0 r443 #16 #14 #32
+ 2892    443 x1   bitwise and                        r135 #32 r134 #32 r135 #16
+ 2896    445 x1   ~branch in matmul2d control flow:  r124 #32 r300 #16 #255
+ 2906  12104 x1   integer (32-bit) -> f32 convert    r137 #32 #5 #0 r135 #16
+ 2916    443 x1   bitwise and                        r124 #32 r134 #16 r124 #16
+ 2920  12104 x1   integer (32-bit) -> f32 convert    r134 #32 #5 #0 r133 #16
+ 2930   3313 x1   ~f32 multiply with a 16-bit (half) r123 #32 r125 #16 r299 #16
+ 2936  12104 x1   integer (32-bit) -> f32 convert    r125 #32 #5 #0 r124 #16
+ 2946   2276 x1   ?                                  r444 #0 r115 #32 r137 #16 r123 #34
+ 2954  12104 x1   integer (32-bit) -> f32 convert    r137 #32 #5 #0 r132 #16
+ 2964   2276 x1   ?                                  r300 #0 r115 #32 r134 #16 r123 #34
+ 2972  12104 x1   integer (32-bit) -> f32 convert    r140 #32 #5 #0 r130 #16
+ 2982   2276 x1   ?                                  r445 #0 r115 #32 r125 #16 r123 #34
+ 2990  12104 x1   integer (32-bit) -> f32 convert    r134 #32 #5 #0 r129 #16
+ 3000   2276 x1   ?                                  r301 #0 r115 #32 r137 #16 r123 #34
+ 3008  12104 x1   integer (32-bit) -> f32 convert    r137 #32 #5 #0 r126 #16
+ 3018   2276 x1   ?                                  r446 #0 r115 #32 r140 #16 r123 #34
+ 3026  12104 x1   integer (32-bit) -> f32 convert    r119 #32 #5 #0 r119 #16
+ 3036   2276 x1   ?                                  r302 #0 r115 #32 r134 #16 r123 #34
+ 3044  12104 x1   integer (32-bit) -> f32 convert    r134 #32 #5 #0 r127 #16
+ 3054   2276 x1   ?                                  r447 #0 r115 #32 r137 #16 r123 #34
+ 3062  12104 x1   integer (32-bit) -> f32 convert    r128 #32 #5 #0 r128 #16
+ 3072   2276 x1   ?                                  r303 #0 r115 #32 r119 #16 r123 #34
+ 3080  12104 x1   integer (32-bit) -> f32 convert    r119 #32 #5 #0 r118 #16
+ 3090   2276 x1   ?                                  r438 #0 r115 #32 r134 #16 r123 #34
+ 3098  12104 x1   integer (32-bit) -> f32 convert    r134 #32 #5 #0 r121 #16
+ 3108   2276 x1   ?                                  r294 #0 r115 #32 r128 #16 r123 #34
+ 3116  12104 x1   integer (32-bit) -> f32 convert    r128 #32 #5 #0 r120 #16
+ 3126   2276 x1   ?                                  r439 #32 r115 #32 r119 #16 r123 #34
+ 3134  12104 x1   integer (32-bit) -> f32 convert    r116 #32 #5 #0 r116 #16
+ 3144   2276 x3   ?                                  r295 #32 r115 #32 r134 #16 r123 #34
+ 3168  11095 x1   ?                                  r297 #32 r290 #32 r456 #16
+ 3180   2276 x1   ?                                  r441 #0 r115 #32 r116 #16 r123 #34
+ 3188  16969 x1   ?                                  r436 #32 r297 #24 #2
+ 3200  11172 x1   ?                                  r75 #0 #13 r290 #32 #8
+ 3210    454 x1   bitwise and with an immediate, 16- r290 #32 r290 #16 #3
+ 3220   2276 x1   ?                                  r297 #0 r115 #16 r122 #16 r123 #18
+ 3228  17195 x1   ~address arithmetic of stack (priv r291 #32 #0 r290 #0 #1 #32
+ 3242  11089 x1   ~integer add of an immediate, 16-b r435 #32 #0 r436 #256
+ 3254  11086 x1   ?                                  r115 #0 r291 #16 r435 #24
+ 3266  14245 x2   ?                                  r2872 #16 #536873202 r499 #0 r434 #0 #0 #2
+ 3286    602 x1   ~control flow (branch or loop), pa #0 r75 #1
+ 3290    482 x1   ~control flow (loop), part         #0 #76
+ 3300  11721 x1   ~64-bit multiply-add of a 32-bit v r2469 #0 r117 #8 #144 r2456 #0
+ 3312  13519 x2   device load, 16-bit (half)         r292 #8388608 #536870928 r2469 #0 r115 #0 #4 #1
+ 3332    454 x2   bitwise and with an immediate, 16- r291 #2147483680 r292 #16 #63
+ 3352  15359 x1   ?                                  r435 #32 r291 #16 r435 #16 #8 #8
+ 3366    595 x1   ?                                  #2276332666880 r3 #1
+ 3370    482 x1   ~control flow (loop), part         #0 #166
+ 3380  11721 x1   ~64-bit multiply-add of a 32-bit v r2469 #0 r117 #8 #144 r2456 #0
+ 3392  12591 x1   integer subtract with an immediate r121 #0 r115 #32 #4
+ 3404  11079 x1   integer add of an immediate (addre r118 #0 #4 r115 #0
+ 3416  13519 x3   device load, 16-bit (half)         r292 #8388608 #536872976 r2469 #0 r121 #16 #4 #1
+ 3446  17195 x3   ~address arithmetic of stack (priv r291 #2147483680 #0 r292 #16 #6 #32
+ 3488    454 x1   bitwise and with an immediate, 16- r438 #32 r438 #16 #15
+ 3498  11095 x2   ?                                  r291 #32 r438 #16 r291 #1040
+ 3522  15359 x1   ?                                  r435 #32 r291 #16 r435 #16 #8 #8
+ 3536    597 x1   ~control flow (branch or loop), pa #2276332666880 #1
+ 3540  11721 x1   ~64-bit multiply-add of a 32-bit v r2467 #32 r117 #24 #144 r2456 #0
+ 3552  11080 x1   ?                                  r116 #32 #0 r436 #280
+ 3564  11079 x1   integer add of an immediate (addre r116 #0 #0 r116 #1040
+ 3576  13534 x1   ?                                  r134 #8388608 #536873009 r2467 #0 #0 #0 #1
+ 3584  13528 x4   ?                                  r122 #1048576 #536871152 r2467 #0 r116 #0 #44 #1
+ 3628  12105 x1   narrow integer (8/16-bit) -> f32 c r117 #0 #0 #1 r435 #0
+ 3638    886 x1   f16 multiply by an immediate       r291 #2147483680 #4 r454 #32
+ 3648  17195 x1   ~address arithmetic of stack (priv r435 #32 #0 r435 #16 #8 #32
+ 3662  12412 x1   ?                                  r291 #32 #12 r290 #32 #1 r454 #16 r291 #16
+ 3672  17168 x1   loop compare/branch of the matmul2 r116 #16777248 #0 r298 #32 #8 #8
+ 3686   3316 x1   ?                                  r119 #0 r291 #16 r117 #16
+ 3692  12317 x1   ?                                  r133 #32 #12 r290 #16 #1 #15 #240
+ 3702  12105 x1   narrow integer (8/16-bit) -> f32 c r126 #0 #0 #1 r435 #16
+ 3712    443 x1   bitwise and                        r117 #0 r133 #32 r116 #16
+ 3716  17168 x1   loop compare/branch of the matmul2 r120 #33554432 #0 r299 #32 #8 #8
+ 3730    445 x1   ~branch in matmul2d control flow:  r125 #32 r298 #16 #255
+ 3740  17168 x1   loop compare/branch of the matmul2 r116 #32 #0 r442 #32 #8 #8
+ 3754    443 x1   bitwise and                        r115 #32 r133 #0 r125 #16
+ 3758    445 x1   ~branch in matmul2d control flow:  r122 #32 r442 #16 #255
+ 3768  12104 x1   integer (32-bit) -> f32 convert    r118 #0 #5 #0 r115 #16
+ 3778    443 x2   bitwise and                        r115 #32 r133 #32 r122 #16
+ 3786  12104 x1   integer (32-bit) -> f32 convert    r130 #0 #5 #0 r115 #16
+ 3796    443 x1   bitwise and                        r120 #0 r133 #32 r120 #16
+ 3800  17168 x1   loop compare/branch of the matmul2 r128 #32 #0 r443 #32 #8 #8
+ 3814    445 x1   ~branch in matmul2d control flow:  r125 #32 r299 #16 #255
+ 3824  17168 x1   loop compare/branch of the matmul2 r122 #67108896 #0 r297 #32 #8 #8
+ 3838    443 x1   bitwise and                        r125 #0 r133 #32 r125 #16
+ 3842    445 x1   ~branch in matmul2d control flow:  r123 #32 r443 #16 #255
+ 3852    443 x3   bitwise and                        r127 #0 r133 #32 r128 #16
+ 3864    445 x1   ~branch in matmul2d control flow:  r122 #32 r297 #16 #255
+ 3874  17168 x1   loop compare/branch of the matmul2 r129 #32 #0 r441 #32 #8 #8
+ 3888    443 x1   bitwise and                        r123 #0 r133 #32 r122 #16
+ 3892  17168 x1   loop compare/branch of the matmul2 r135 #134217760 #0 r307 #32 #8 #8
+ 3906    445 x1   ~branch in matmul2d control flow:  r122 #32 r441 #16 #255
+ 3916  17168 x1   loop compare/branch of the matmul2 r132 #32 #0 r451 #32 #8 #8
+ 3930    443 x3   bitwise and                        r129 #0 r133 #32 r129 #16
+ 3942    445 x1   ~branch in matmul2d control flow:  r135 #32 r451 #16 #255
+ 3952    443 x2   bitwise and                        r132 #32 r133 #32 r132 #16
+ 3960    445 x1   ~branch in matmul2d control flow:  r131 #32 r307 #16 #255
+ 3970  12104 x1   integer (32-bit) -> f32 convert    r121 #32 #5 #0 r121 #16
+ 3980    443 x1   bitwise and                        r131 #32 r133 #16 r131 #16
+ 3984  12104 x1   integer (32-bit) -> f32 convert    r133 #32 #5 #0 r132 #16
+ 3994   3313 x1   ~f32 multiply with a 16-bit (half) r126 #32 r126 #16 r310 #16
+ 4000  12104 x1   integer (32-bit) -> f32 convert    r136 #32 #5 #0 r131 #16
+ 4010   2276 x1   ?                                  r441 #0 r119 #32 r121 #16 r126 #34
+ 4018  12104 x1   integer (32-bit) -> f32 convert    r124 #32 #5 #0 r124 #16
+ 4028   2276 x1   ?                                  r297 #0 r119 #32 r133 #16 r126 #34
+ 4036  12104 x1   integer (32-bit) -> f32 convert    r133 #32 #5 #0 r122 #16
+ 4046   2276 x1   ?                                  r442 #0 r119 #32 r136 #16 r126 #34
+ 4054  12104 x1   integer (32-bit) -> f32 convert    r136 #32 #5 #0 r129 #16
+ 4064   2276 x1   ?                                  r298 #0 r119 #32 r124 #16 r126 #34
+ 4072  12104 x1   integer (32-bit) -> f32 convert    r124 #32 #5 #0 r123 #16
+ 4082   2276 x1   ?                                  r443 #0 r119 #32 r133 #16 r126 #34
+ 4090  12104 x1   integer (32-bit) -> f32 convert    r133 #32 #5 #0 r128 #16
+ 4100   2276 x1   ?                                  r299 #0 r119 #32 r136 #16 r126 #34
+ 4108  12104 x1   integer (32-bit) -> f32 convert    r115 #32 #5 #0 r115 #16
+ 4118   2276 x1   ?                                  r444 #0 r119 #32 r124 #16 r126 #34
+ 4126  12104 x1   integer (32-bit) -> f32 convert    r127 #32 #5 #0 r127 #16
+ 4136   2276 x1   ?                                  r300 #0 r119 #32 r133 #16 r126 #34
+ 4144  12104 x1   integer (32-bit) -> f32 convert    r136 #32 #5 #0 r125 #16
+ 4154   2276 x1   ?                                  r435 #32 r119 #32 r115 #16 r126 #34
+ 4162  12104 x1   integer (32-bit) -> f32 convert    r133 #32 #5 #0 r120 #16
+ 4172   2276 x1   ?                                  r291 #32 r119 #32 r127 #16 r126 #34
+ 4180  12104 x1   integer (32-bit) -> f32 convert    r127 #32 #5 #0 r116 #16
+ 4190   2276 x1   ?                                  r436 #32 r119 #32 r136 #16 r126 #2
+ 4198  12104 x1   integer (32-bit) -> f32 convert    r120 #32 #5 #0 r117 #16
+ 4208   2276 x5   ?                                  r292 #32 r119 #32 r133 #16 r126 #34
+ 4248  14245 x2   ?                                  r2869 #16 #536873202 r499 #0 r434 #0 #32 #2
+ 4268  11079 x1   integer add of an immediate (addre r114 #32 #0 r108 #1040
+ 4280    415 x1   ?                                  r108 #32 r114 #32 #31
+ 4290  12715 x1   move an immediate into a register  r116 #32 #4294967295
+ 4298  15230 x1   ?                                  r115 #32 #0 r108 #32 #1 #32
+ 4312  12289 x1   integer compare-and-select with an r114 #32 #13 r114 #16 #0 r116 #16 #0
+ 4322  15311 x1   ?                                  r108 #32 #0 r108 #16 #1 #32
+ 4336    443 x1   bitwise and                        r114 #32 r114 #16 k5:7c8b016a88 #0
+ 4346  11169 x1   ?                                  r75 #0 #12 r109 #16 #0
+ 4356  15320 x1   ?                                  r109 #32 r115 #16 r114 #16 #1 #32
+ 4370  11067 x1   ?                                  r2458 #0 k5:7c8b016ad0 #0 r2458 #16
+ 4382    602 x1   ~control flow (branch or loop), pa #0 r75 #1
+ 4386    482 x1   ~control flow (loop), part         #0 #900
+ 4396  14982 x64  ~a constant-buffer (uniform) value r130 #8388608 #2 #0 #8388624
+ 4716  11083 x1   ?                                  r189 #32 r180 #0 r503 #0
+ 4728  11756 x1   integer multiply-add (imul, imad)  r185 #68719476768 k5:7c8b016b18 #0 r189 #32 #0
+ 4742  11086 x1   ?                                  r187 #32 r501 #0 r502 #0
+ 4754  11082 x1   integer add, register + register   r188 #32 r185 #16 r187 #544
+ 4766  11721 x1   ~64-bit multiply-add of a 32-bit v r2535 #0 r188 #8 #2 r2458 #0
+ 4778  13547 x2   MXU left-operand (A, tokens) load  r2572 #8388608 #536871153 r2458 #0 r188 #0 #0 #2 #15
+ 4802  11079 x2   integer add of an immediate (addre r189 #32 #0 r189 #272
+ 4826  11082 x1   integer add, register + register   r230 #0 r189 #16 r187 #528
+ 4838  13547 x6   MXU left-operand (A, tokens) load  r2564 #2097152 #536871153 r2535 #0 k5:7c8b016ba8 #0 #0 #2 #1
+ 4910  13226 x4   MXU right-operand (B) load from th r2576 #8388608 #536873201 r498 #0 r550 #0 #0 #2 #15
+ 4970  13547 x8   MXU left-operand (A, tokens) load  r2568 #2097152 #536871153 r2458 #16 r188 #16 #32 #2 #15
+ 5066  13226 x2   MXU right-operand (B) load from th r2536 #2097152 #536873201 r498 #0 r550 #0 #32 #2 #15
+ 5094   5697 x8   MXU 16x16x16 multiply-accumulate,  r3436 #2147483680 #1 r2970 #0 #2 r2974 #0 #34 r3436 #0 #1
+ 5174  13226 x2   MXU right-operand (B) load from th r2536 #2097152 #536873201 r498 #0 r550 #0 #1056 #2 #15
+ 5206   5697 x8   MXU 16x16x16 multiply-accumulate,  r3452 #16777248 #1 r2970 #16 #2 r2942 #0 #34 r3452 #0 #1
+ 5286    595 x1   ?                                  #2345052143616 r3 #1
+ 5290    482 x1   ~control flow (loop), part         #0 #908
+ 5300  14982 x64  ~a constant-buffer (uniform) value r130 #8388608 #2 #0 #8388624
+ 5620  11083 x1   ?                                  r189 #32 r180 #0 r503 #0
+ 5632  11756 x1   integer multiply-add (imul, imad)  r185 #68719476768 k5:7c8b016f50 #0 r189 #32 #0
+ 5646  11086 x1   ?                                  r187 #32 r501 #0 r502 #0
+ 5658  11082 x1   integer add, register + register   r188 #32 r185 #16 r187 #544
+ 5670  11721 x1   ~64-bit multiply-add of a 32-bit v r2535 #0 r188 #8 #2 r2458 #0
+ 5682  13547 x2   MXU left-operand (A, tokens) load  r2572 #8388608 #536871153 r2458 #0 r188 #0 #0 #2 #15
+ 5706  11079 x2   integer add of an immediate (addre r189 #32 #0 r189 #272
+ 5730  11082 x1   integer add, register + register   r230 #0 r189 #16 r187 #528
+ 5742  13547 x6   MXU left-operand (A, tokens) load  r2564 #2097152 #536871153 r2535 #0 k5:7c8b017008 #0 #0 #2 #1
+ 5814  13226 x4   MXU right-operand (B) load from th r2576 #8388608 #536873201 r498 #0 r550 #0 #2048 #2 #15
+ 5878  13547 x8   MXU left-operand (A, tokens) load  r2568 #2097152 #536871153 r2458 #16 r188 #16 #32 #2 #15
+ 5974  13226 x2   MXU right-operand (B) load from th r2536 #2097152 #536873201 r498 #0 r550 #0 #2080 #2 #15
+ 6006   5697 x8   MXU 16x16x16 multiply-accumulate,  r3436 #2147483680 #1 r2970 #0 #2 r2974 #0 #34 r3436 #0 #1
+ 6086  13226 x2   MXU right-operand (B) load from th r2536 #2097152 #536873201 r498 #0 r550 #0 #3104 #2 #15
+ 6118   5697 x8   MXU 16x16x16 multiply-accumulate,  r3452 #16777248 #1 r2970 #16 #2 r2942 #0 #34 r3452 #0 #1
+ 6198    597 x1   ~control flow (branch or loop), pa #2345052143616 #1
+ 6202    615 x20  private (stack) memory access: one #2 #0 #1048576 r130 #16
+ 6358  11079 x1   integer add of an immediate (addre r112 #32 #1 r112 #16
+ 6370    615 x4   private (stack) memory access: one #42 #0 #7340032 r118 #16
+ 6402  11170 x1   ?                                  r75 #0 #12 r112 #0 r113 #0
+ 6412    615 x40  private (stack) memory access: one #50 #0 #7340032 r122 #16
+ 6732    599 x1   ?                                  #4278190080 r75 #2
+ 6738    478 x1   ?                                  #0 #-4854
+ 6748    597 x2   ~control flow (branch or loop), pa #2345052143616 #2
+ 6756  11172 x1   ?                                  r75 #0 #12 r504 #0 #0
+ 6766    466 x1   threadgroup barrier                #0 #4372 #0
+ 6772    603 x1   ?                                  #0 r75 #1
+ 6776    482 x1   ~control flow (loop), part         #0 #1104
+ 6786  11089 x2   ~integer add of an immediate, 16-b r426 #32 #0 r504 #528
+ 6810  12603 x1   ?                                  r427 #0 r426 #16 #64
+ 6822    574 x1   ~control flow (branch or loop), pa r106 #32
+ 6826    602 x1   ~control flow (branch or loop), pa #0 r3 #2
+ 6830  11079 x3   integer add of an immediate (addre r112 #2345052143616 #1 r106 #32
+ 6866  12947 x4   ~address arithmetic of stack (priv r137 #1048576 #1073752113 #0 r426 #0 #4 #4
+ 6898  11079 x7   integer add of an immediate (addre r130 #0 #4 r106 #32
+ 6982  12947 x7   ~address arithmetic of stack (priv r126 #6291456 #1073752113 #0 r450 #0 #4 #4
+ 7038  11095 x2   ?                                  r305 #0 r426 #32 r427 #32
+ 7062  11079 x5   integer add of an immediate (addre r118 #32 #11 r106 #32
+ 7122  11095 x2   ?                                  r291 #32 r429 #16 r427 #32
+ 7146  12947 x5   ~address arithmetic of stack (priv r114 #5242880 #1073752113 #0 r438 #0 #4 #4
+ 7186  11089 x2   ~integer add of an immediate, 16-b r294 #32 #0 r305 #272
+ 7210  11095 x2   ?                                  r296 #0 r430 #32 r294 #1040
+ 7234  11089 x2   ~integer add of an immediate, 16-b r291 #32 #0 r291 #272
+ 7258  11095 x2   ?                                  r293 #0 r430 #32 r291 #1040
+ 7282  14209 x4   threadgroup store                  r137 #16777232 #536872978 k5:7c8b0173b0 #0 r296 #16 #0 #4
+ 7314  11095 x6   ?                                  r296 #0 r456 #16 r427 #32
+ 7386  11089 x1   ~integer add of an immediate, 16-b r303 #32 #0 r297 #272
+ 7398  11095 x2   ?                                  r297 #32 r447 #16 r427 #32
+ 7422  11089 x2   ~integer add of an immediate, 16-b r297 #32 #0 r297 #272
+ 7446  11095 x2   ?                                  r297 #0 r430 #32 r297 #1040
+ 7470  11089 x2   ~integer add of an immediate, 16-b r283 #32 #0 r283 #272
+ 7494  11095 x2   ?                                  r283 #32 r430 #32 r283 #1040
+ 7518  11089 x2   ~integer add of an immediate, 16-b r293 #32 #0 r293 #272
+ 7542  11095 x2   ?                                  r293 #0 r430 #32 r293 #1040
+ 7566  14209 x7   threadgroup store                  r126 #536870928 #536872978 k5:7c8b0174d0 #0 r447 #16 #0 #4
+ 7624  11095 x4   ?                                  r292 #32 r441 #16 r427 #32
+ 7672  11089 x1   ~integer add of an immediate, 16-b r291 #32 #0 r291 #272
+ 7684  11095 x2   ?                                  r435 #32 r435 #16 r427 #0
+ 7708  11089 x2   ~integer add of an immediate, 16-b r435 #32 #0 r435 #272
+ 7732  11095 x2   ?                                  r435 #0 r430 #32 r435 #1040
+ 7756  11169 x1   ?                                  r76 #0 #9 r106 #32 #48
+ 7762  11089 x2   ~integer add of an immediate, 16-b r437 #32 #0 r436 #272
+ 7786  11095 x2   ?                                  r436 #0 r430 #32 r437 #1040
+ 7810  14209 x2   threadgroup store                  r114 #268435472 #536872978 k5:7c8b0176c8 #0 r291 #16 #0 #4
+ 7826  11079 x1   integer add of an immediate (addre r106 #0 #16 r106 #16
+ 7838  14209 x3   threadgroup store                  r112 #134217744 #536872978 k5:7c8b017758 #0 r292 #16 #0 #4
+ 7862    598 x1   ?                                  #33554432 r76 #2
+ 7866    478 x1   ?                                  #0 #-1036
+ 7876    597 x2   ~control flow (branch or loop), pa #2345052143616 #2
+ 7884    466 x1   threadgroup barrier                #0 #4372 #0
+ 7890    602 x1   ~control flow (branch or loop), pa #0 r75 #1
+ 7894    482 x1   ~control flow (loop), part         #0 #1222
+ 7904    574 x2   ~control flow (branch or loop), pa r106 #0
+ 7912    602 x1   ~control flow (branch or loop), pa #0 r3 #2
+ 7916  11079 x1   integer add of an immediate (addre r108 #2345052143648 #1 r107 #32
+ 7928  11169 x1   ?                                  r75 #0 #12 r108 #0 #3
+ 7938    574 x1   ~control flow (branch or loop), pa r109 #32
+ 7942    602 x1   ~control flow (branch or loop), pa #68719476736 r3 #2
+ 7946  11089 x1   ~integer add of an immediate, 16-b r283 #2276332666912 #0 r427 #512
+ 7958  11095 x1   ?                                  r432 #32 r429 #32 r283 #1056
+ 7970  11089 x1   ~integer add of an immediate, 16-b r432 #32 #0 r432 #272
+ 7982  11095 x1   ?                                  r432 #32 r430 #0 r432 #1040
+ 7994  13237 x1   threadgroup load, 32-bit (computed r113 #137447342080 #536872978 k5:7c8b017830 #0 r432 #16 #0 #
+ 8008  12947 x1   ~address arithmetic of stack (priv r114 #8388608 #1073748017 #0 r429 #0 #4 #4
+ 8016  11079 x1   integer add of an immediate (addre r112 #32 #1 r109 #0
+ 8028  11095 x1   ?                                  r288 #68719476768 r432 #0 r283 #1024
+ 8040  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8052   1020 x1   f32 add, register + register       r113 #2147483680 r114 #16 r113 #16
+ 8064  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8076  17685 x1   ?                                  r113 #16 #1073748017 #0 r429 #0 #4 #4
+ 8084  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b017878 #0 r288 #16 #0 #
+ 8098  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r432 #0 #4 #4
+ 8106  11079 x1   integer add of an immediate (addre r113 #32 #2 r109 #0
+ 8118  11095 x1   ?                                  r288 #68719476768 r433 #0 r283 #1024
+ 8130  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8142   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8154  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8166  17685 x1   ?                                  r114 #16 #1073748017 #0 r432 #16 #4 #4
+ 8174  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b0178c0 #0 r288 #16 #0 #
+ 8188  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r433 #0 #4 #4
+ 8196  11079 x1   integer add of an immediate (addre r112 #32 #3 r109 #0
+ 8208  11095 x1   ?                                  r288 #68719476768 r432 #0 r283 #1024
+ 8220  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8232   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8244  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8256  17685 x1   ?                                  r114 #16 #1073748017 #0 r433 #16 #4 #4
+ 8264  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b017908 #0 r288 #16 #0 #
+ 8278  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r432 #0 #4 #4
+ 8286  11079 x1   integer add of an immediate (addre r113 #32 #4 r109 #0
+ 8298  11095 x1   ?                                  r288 #68719476768 r433 #0 r283 #1024
+ 8310  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8322   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8334  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8346  17685 x1   ?                                  r114 #16 #1073748017 #0 r432 #16 #4 #4
+ 8354  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b017950 #0 r288 #16 #0 #
+ 8368  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r433 #0 #4 #4
+ 8376  11079 x1   integer add of an immediate (addre r112 #32 #5 r109 #0
+ 8388  11095 x1   ?                                  r288 #68719476768 r432 #0 r283 #1024
+ 8400  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8412   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8424  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8436  17685 x1   ?                                  r114 #16 #1073748017 #0 r433 #16 #4 #4
+ 8444  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b017998 #0 r288 #16 #0 #
+ 8458  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r432 #0 #4 #4
+ 8466  11079 x1   integer add of an immediate (addre r113 #32 #6 r109 #0
+ 8478  11095 x1   ?                                  r288 #68719476768 r433 #0 r283 #1024
+ 8490  11089 x1   ~integer add of an immediate, 16-b r288 #0 #0 r288 #272
+ 8502   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8514  11095 x1   ?                                  r288 #32 r430 #0 r288 #1040
+ 8526  17685 x1   ?                                  r114 #16 #1073748017 #0 r432 #16 #4 #4
+ 8534  13237 x1   threadgroup load, 32-bit (computed r114 #137447342080 #536872978 k5:7c8b0179e0 #0 r288 #16 #0 #
+ 8548  12947 x1   ~address arithmetic of stack (priv r115 #8388608 #1073748017 #0 r433 #0 #4 #4
+ 8556  11079 x1   integer add of an immediate (addre r112 #32 #7 r109 #0
+ 8568  11095 x1   ?                                  r283 #68719476768 r432 #0 r283 #1040
+ 8580  11089 x1   ~integer add of an immediate, 16-b r283 #0 #0 r283 #272
+ 8592   1020 x1   f32 add, register + register       r114 #2147483648 r115 #16 r114 #16
+ 8604  11095 x1   ?                                  r283 #0 r430 #0 r283 #1040
+ 8616  17685 x1   ?                                  r114 #16 #1073748017 #0 r433 #16 #4 #4
+ 8624  13237 x1   threadgroup load, 32-bit (computed r113 #137447342080 #536872978 k5:7c8b017a28 #0 r283 #16 #0 #
+ 8638  12947 x1   ~address arithmetic of stack (priv r114 #8388608 #1073748017 #0 r432 #0 #4 #4
+ 8646  11169 x1   ?                                  r76 #0 #9 r109 #0 #56
+ 8652   1020 x1   f32 add, register + register       r113 #2147483680 r114 #16 r113 #16
+ 8664  11079 x1   integer add of an immediate (addre r109 #32 #8 r109 #16
+ 8676  17685 x1   ?                                  r113 #16 #1073748017 #0 r432 #16 #4 #4
+ 8684    598 x1   ?                                  #16777216 r76 #2
+ 8688    478 x1   ?                                  #0 #-742
+ 8698    597 x1   ~control flow (branch or loop), pa #2345052143616 #2
+ 8702    606 x1   ~control flow (loop), part         r107 #32 r108 #16
+ 8706    599 x1   ?                                  #0 r75 #2
+ 8710    478 x1   ?                                  #0 #-794
+ 8720    597 x1   ~control flow (branch or loop), pa #2345052143616 #2
+ 8724  17168 x2   loop compare/branch of the matmul2 r106 #32 #0 r430 #32 #2 #32
+ 8752    574 x1   ~control flow (branch or loop), pa r108 #32
+ 8756    454 x1   bitwise and with an immediate, 16- r430 #32 r430 #16 #1
+ 8766    442 x1   bitwise and with an immediate (32- r109 #32 r106 #32 #4
+ 8776    602 x1   ~control flow (branch or loop), pa #0 r3 #2
+ 8780    454 x1   bitwise and with an immediate, 16- r282 #2345052143648 r426 #0 #2
+ 8790  11095 x1   ?                                  r288 #32 r282 #16 r430 #0
+ 8802  11089 x1   ~integer add of an immediate, 16-b r282 #32 #0 r428 #288
+ 8814    454 x2   bitwise and with an immediate, 16- r432 #32 r428 #32 #3
+ 8834  11095 x1   ?                                  r432 #32 r432 #16 r288 #528
+ 8846    427 x1   ?                                  r433 #32 r428 #32 #15
+ 8856  11095 x1   ?                                  r285 #32 r432 #16 r285 #16
+ 8868  11083 x1   ?                                  r112 #32 r107 #0 r429 #0
+ 8880    454 x1   bitwise and with an immediate, 16- r282 #32 r282 #16 #8
+ 8890  11083 x1   ?                                  r113 #32 r112 #16 r433 #16
+ 8902  11085 x1   part of a 64-bit integer add (with r112 #32 r285 #16 r111 #1024
+ 8914  11083 x1   ?                                  r113 #32 r113 #16 r282 #16
+ 8926  12387 x1   part of a 64-bit integer add: the  r282 #32 #13 r112 #0 k5:7c8b017a70 #0 #1 #0
+ 8936  12239 x1   ?                                  r76 #0 #13 r113 #0 k5:7c8b017ab8 #0 r282 #16 #0
+ 8946  11172 x1   ?                                  r75 #0 #9 r428 #32 #63
+ 8952    602 x1   ~control flow (branch or loop), pa #0 r76 #1
+ 8956    482 x1   ~control flow (loop), part         #0 #126
+ 8966  11079 x1   integer add of an immediate (addre r115 #32 #4 r108 #512
+ 8978  12715 x1   move an immediate into a register  r116 #32 #4
+ 8986  12340 x1   ~lane-index arithmetic inside a co r114 #32 #12 r428 #0 k5:7c8b017b00 #0 r116 #16 r115 #16
+ 8996  12946 x1   ?                                  r115 #8388608 #1073748017 #0 r114 #16 #0 #1
+ 9004  11724 x1   ~integer compare for a loop or bra r2463 #32 r113 #16 k5:7c8b017b48 #8 #0
+ 9016  15230 x1   ?                                  r116 #32 #0 r113 #32 #2 #32
+ 9030  15311 x1   ?                                  r113 #32 #0 r113 #16 #2 #32
+ 9044  15320 x1   ?                                  r114 #32 r116 #16 r114 #16 #2 #32
+ 9058  11067 x1   ?                                  r2463 #0 k5:7c8b017b90 #0 r2463 #16
+ 9070  17333 x1   device store, 32-bit               r115 #2147483664 #536870930 r2463 #16 r112 #16 #0 #4
+ 9082    597 x1   ~control flow (branch or loop), pa #2345052143616 #1
+ 9086  11089 x1   ~integer add of an immediate, 16-b r428 #0 #1 r428 #16
+ 9098    598 x1   ?                                  #0 r75 #2
+ 9102    478 x1   ?                                  #0 #-322
+ 9112    597 x2   ~control flow (branch or loop), pa #2345052143616 #2
+ 9120    706 x1   end of program                     #0

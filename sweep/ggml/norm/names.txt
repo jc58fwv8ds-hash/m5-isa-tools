@@ -1,0 +1,15 @@
+00000 kernel_l2_norm_f32_f32_4
+00001 kernel_rms_norm_mul_add_f32_4
+00002 kernel_rms_norm_mul_f32_4
+00003 kernel_l2_norm_f32_f32
+00004 kernel_rms_norm_mul_f32
+00005 kernel_norm_mul_add_f32
+00006 kernel_norm_mul_add_f32_4
+00007 kernel_rms_norm_f32_4
+00008 kernel_rms_norm_f32
+00009 kernel_norm_mul_f32_4
+00010 kernel_norm_f32_4
+00011 kernel_rms_norm_mul_add_f32
+00012 kernel_group_norm_f32
+00013 kernel_norm_mul_f32
+00014 kernel_norm_f32

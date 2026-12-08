@@ -1,0 +1,6 @@
+rem5 ANE: 30 const programs (512 rows) ready in 1.5 s
+rem5 ANE lin: 4096 x 2048 on the Neural Engine, 30 layers
+rem5 ANE: GPU-driven start/join (shared events, no CPU sync)
+rem5 ANE: 40 const programs (512 rows) ready in 2.3 s
+rem5 ANE: FFN channels 0..512 of 512 on the Neural Engine, 40 layers
+rem5 ANE: GPU-driven start/join (shared events, no CPU sync)

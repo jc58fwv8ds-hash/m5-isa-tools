@@ -1,0 +1,3 @@
+00000 kernel_upscale_bicubic_f32
+00001 kernel_upscale_bilinear_f32
+00002 kernel_upscale_nearest_f32

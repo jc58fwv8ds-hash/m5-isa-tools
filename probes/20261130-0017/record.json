@@ -1,0 +1,128 @@
+{
+ "id": "20261130-0017",
+ "item": "op/select_f",
+ "family": "arith",
+ "target": "instruction",
+ "hypothesis": "select_f adds one instruction (or a short sequence) to the base",
+ "how": "base: o[t] = x; v1: o[t] = x < y ? x : y*2.0f; v2 (operands only): o[t] = y < x ? y : x*2.0f",
+ "time": "2026-11-30T01:08:09",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.1,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "d7bac7523ec7"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 124,
+   "body_bytes": 116,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f080302182210400f040302000200c0410080000000290005102a80ac120b011000001002011f05800803200f000302010610400e000000",
+   "body_sha1": "1ef4b1bb0f31"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 126,
+   "body_bytes": 118,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302000200c0410080000000290005102a80ac120b001000001002051f018204032080080f000302010610400e000000",
+   "body_sha1": "b170b1a80757"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.784,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 60,
+     "base": "",
+     "variant_at": 60,
+     "variant": "2f08 0302 1822 1040"
+    },
+    {
+     "op": "replace",
+     "base_at": 64,
+     "base": "1822 10c0",
+     "variant_at": 72,
+     "variant": "0002 00c0"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2900 0510 2a80 ac12 0b01 1000 0010 0201 1f05 8008 0320"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 110,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 4,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.796,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 66,
+     "base": "10c0",
+     "variant_at": 66,
+     "variant": "1040 2f08 0302 0002 00c0"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2900 0510 2a80 ac12 0b00 1000 0010 0205 1f01 8204 0320 8008"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 112,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 116 bytes, 4 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 118 bytes, 3 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

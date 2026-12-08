@@ -1,0 +1,10 @@
+00000 kernel_repeat_i16
+00001 kernel_repeat_i32
+00002 kernel_repeat_bf16
+00003 kernel_repeat_f16
+00004 kernel_bin_fuse_f32_f32_f32
+00005 kernel_add_id
+00006 kernel_bin_fuse_f16_f16_f16_4
+00007 kernel_bin_fuse_f16_f16_f16
+00008 kernel_repeat_f32
+00009 kernel_bin_fuse_f32_f32_f32_4

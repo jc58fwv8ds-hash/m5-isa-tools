@@ -1,0 +1,99 @@
+{
+ "id": "20261207-0002",
+ "items": [
+  "engine/state_save_restore"
+ ],
+ "args": [
+  "statebench",
+  "plamo-3-translate-0.8b-Q4_K_M.gguf",
+  "32,128,512,2048"
+ ],
+ "scope": "harness validation on a 0.8B model (llama_state_seq_* of the hooked copy runtime/src, production defaults: REM5_*/APPLLAMA_* absent). The production model run waits for port 8088 to be free (rt_state.sh).",
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.001001303181913,
+  "run1_us": 1374.6250187978148,
+  "run2_us": 1373.249979224056
+ },
+ "verified": true,
+ "result": {
+  "cmd": "statebench",
+  "model": "plamo-3-translate-0.8b-Q4_K_M.gguf",
+  "load_ms": 327.246875,
+  "n_ctx": 2112,
+  "runs": [
+   {
+    "n": 32,
+    "state_bytes": 263352,
+    "file_bytes": 263484,
+    "recompute_ms": 26.312,
+    "get_size_ms": 0.016,
+    "get_data_ms": 0.019,
+    "save_file_ms": 0.37,
+    "set_data_ms": 0.032,
+    "load_file_ms": 0.099,
+    "set_ok": 1,
+    "load_ok": 1,
+    "tokens_back": 32,
+    "max_abs_logit_diff_ram": 0,
+    "max_abs_logit_diff_disk": 0
+   },
+   {
+    "n": 128,
+    "state_bytes": 1052088,
+    "file_bytes": 1052604,
+    "recompute_ms": 37.609,
+    "get_size_ms": 0.03,
+    "get_data_ms": 0.037,
+    "save_file_ms": 0.408,
+    "set_data_ms": 0.047,
+    "load_file_ms": 0.159,
+    "set_ok": 1,
+    "load_ok": 1,
+    "tokens_back": 128,
+    "max_abs_logit_diff_ram": 0,
+    "max_abs_logit_diff_disk": 0
+   },
+   {
+    "n": 512,
+    "state_bytes": 4207032,
+    "file_bytes": 4209084,
+    "recompute_ms": 128.532,
+    "get_size_ms": 0.055,
+    "get_data_ms": 0.109,
+    "save_file_ms": 5.421,
+    "set_data_ms": 0.164,
+    "load_file_ms": 0.449,
+    "set_ok": 1,
+    "load_ok": 1,
+    "tokens_back": 512,
+    "max_abs_logit_diff_ram": 0,
+    "max_abs_logit_diff_disk": 0
+   },
+   {
+    "n": 2048,
+    "state_bytes": 16826808,
+    "file_bytes": 16835004,
+    "recompute_ms": 377.317,
+    "get_size_ms": 0.12,
+    "get_data_ms": 0.392,
+    "save_file_ms": 8.099,
+    "set_data_ms": 0.519,
+    "load_file_ms": 1.533,
+    "set_ok": 1,
+    "load_ok": 1,
+    "tokens_back": 2048,
+    "max_abs_logit_diff_ram": 0,
+    "max_abs_logit_diff_disk": 0
+   }
+  ]
+ }
+}

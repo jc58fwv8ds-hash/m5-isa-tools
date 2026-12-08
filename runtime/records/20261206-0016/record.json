@@ -1,0 +1,1348 @@
+{
+ "id": "20261206-0016",
+ "items": [
+  "coreml/op_placement"
+ ],
+ "args": "coreml/cmlplan over linear_r1_h256,linear_r1_h1024,linear_r1_h4096,linear_r8_h256,linear_r8_h1024,linear_r8_h4096,linear_r64_h256,linear_r64_h1024,linear_r64_h4096,linear_r512_h256,linear_r512_h1024,linear_r512_h4096,op_softmax,op_layer_norm,op_gelu,op_silu,op_rsqrt,op_exp,op_reduce_sum,op_transpose,op_cumsum,op_topk,op_argmax,op_matmul_xxT,op_erf,op_sin,linear_int8,linear_int4",
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0015155904853505,
+  "run1_us": 1376.7083873972297,
+  "run2_us": 1374.6250187978148
+ },
+ "verified": true,
+ "result": {
+  "linear_r1_h256": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20461.41665649414,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 7594,
+     "median_us": 23.91668701171875,
+     "p10_us": 20.916656494140625,
+     "p90_us": 46.666656494140625
+    },
+    "CPU_AND_NE": {
+     "load_us": 12489.79165649414,
+     "median_us": 22.75,
+     "p10_us": 19.875,
+     "p90_us": 29.333343505859375
+    },
+    "ALL": {
+     "load_us": 14204.375,
+     "median_us": 19.166656494140625,
+     "p10_us": 18.333343505859375,
+     "p90_us": 23.291656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8356.54165649414,
+     "median_us": 19.583343505859375,
+     "p10_us": 19,
+     "p90_us": 29.416656494140625
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 1,
+    "H": 256
+   }
+  },
+  "linear_r1_h1024": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 22653.33334350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 7701.916656494141,
+     "median_us": 25.20831298828125,
+     "p10_us": 22.58331298828125,
+     "p90_us": 28.79168701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 13243.083312988281,
+     "median_us": 26.625,
+     "p10_us": 23.20831298828125,
+     "p90_us": 30.125
+    },
+    "ALL": {
+     "load_us": 15815,
+     "median_us": 26,
+     "p10_us": 22.666656494140625,
+     "p90_us": 37.291656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8826.125,
+     "median_us": 28.875,
+     "p10_us": 24.75,
+     "p90_us": 35.458343505859375
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 1,
+    "H": 1024
+   }
+  },
+  "linear_r1_h4096": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20179.70831298828,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 16353.375,
+     "median_us": 413.8333435058594,
+     "p10_us": 408.66668701171875,
+     "p90_us": 462.9166564941406
+    },
+    "CPU_AND_NE": {
+     "load_us": 23866.08334350586,
+     "median_us": 412.75,
+     "p10_us": 401.29168701171875,
+     "p90_us": 456.04168701171875
+    },
+    "ALL": {
+     "load_us": 29630.29165649414,
+     "median_us": 414.95831298828125,
+     "p10_us": 403.625,
+     "p90_us": 449.70831298828125
+    },
+    "CPU_AND_GPU": {
+     "load_us": 21697.79168701172,
+     "median_us": 416.33331298828125,
+     "p10_us": 405.4166564941406,
+     "p90_us": 432.4583435058594
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 1,
+    "H": 4096
+   }
+  },
+  "linear_r8_h256": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 21070.45834350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 6766.583312988281,
+     "median_us": 22.625,
+     "p10_us": 20.291656494140625,
+     "p90_us": 27.95831298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 12324.541687011719,
+     "median_us": 23.416656494140625,
+     "p10_us": 20.708343505859375,
+     "p90_us": 25.541656494140625
+    },
+    "ALL": {
+     "load_us": 13465.95834350586,
+     "median_us": 23.875,
+     "p10_us": 20.625,
+     "p90_us": 29.958343505859375
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8287.33334350586,
+     "median_us": 27,
+     "p10_us": 22.291656494140625,
+     "p90_us": 39.08331298828125
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 8,
+    "H": 256
+   }
+  },
+  "linear_r8_h1024": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20615.625,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 7382.833312988281,
+     "median_us": 45.291656494140625,
+     "p10_us": 44.5,
+     "p90_us": 47.95831298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 11972.16665649414,
+     "median_us": 45,
+     "p10_us": 43.291656494140625,
+     "p90_us": 52.083343505859375
+    },
+    "ALL": {
+     "load_us": 13775.875,
+     "median_us": 44.41668701171875,
+     "p10_us": 42.291656494140625,
+     "p90_us": 46
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9244.20834350586,
+     "median_us": 44.208343505859375,
+     "p10_us": 42.75,
+     "p90_us": 47.541656494140625
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 8,
+    "H": 1024
+   }
+  },
+  "linear_r8_h4096": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "GPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20536,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 23595.66668701172,
+     "median_us": 448.75,
+     "p10_us": 442.04168701171875,
+     "p90_us": 459.91668701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 53714.20831298828,
+     "median_us": 1726.2916564941406,
+     "p10_us": 1660.875,
+     "p90_us": 1821.2916564941406
+    },
+    "ALL": {
+     "load_us": 34889.66665649414,
+     "median_us": 568.875,
+     "p10_us": 525.5416564941406,
+     "p90_us": 1450.25
+    },
+    "CPU_AND_GPU": {
+     "load_us": 25981.58334350586,
+     "median_us": 598.8333129882812,
+     "p10_us": 551.1666870117188,
+     "p90_us": 1137.3333435058594
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 8,
+    "H": 4096
+   }
+  },
+  "linear_r64_h256": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20961,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 7690.833343505859,
+     "median_us": 26.333343505859375,
+     "p10_us": 23.25,
+     "p90_us": 28.41668701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 34662.79165649414,
+     "median_us": 137.04165649414062,
+     "p10_us": 96.29165649414062,
+     "p90_us": 143.75
+    },
+    "ALL": {
+     "load_us": 35479.54165649414,
+     "median_us": 150.66665649414062,
+     "p10_us": 114.75,
+     "p90_us": 162.875
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8891.458312988281,
+     "median_us": 26.95831298828125,
+     "p10_us": 23.333343505859375,
+     "p90_us": 33.708343505859375
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 64,
+    "H": 256
+   }
+  },
+  "linear_r64_h1024": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 21023.125,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 10110.625,
+     "median_us": 62.58331298828125,
+     "p10_us": 62.041656494140625,
+     "p90_us": 65.5
+    },
+    "CPU_AND_NE": {
+     "load_us": 33102.45834350586,
+     "median_us": 170.45834350585938,
+     "p10_us": 163.79165649414062,
+     "p90_us": 178.58334350585938
+    },
+    "ALL": {
+     "load_us": 37573.75,
+     "median_us": 160.75,
+     "p10_us": 143.58334350585938,
+     "p90_us": 178.54165649414062
+    },
+    "CPU_AND_GPU": {
+     "load_us": 40862.54168701172,
+     "median_us": 272.0833435058594,
+     "p10_us": 245.875,
+     "p90_us": 690.375
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "linear_r64_h4096": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20725.29168701172,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 20325.875,
+     "median_us": 717.5833129882812,
+     "p10_us": 712.4166564941406,
+     "p90_us": 740.0416564941406
+    },
+    "CPU_AND_NE": {
+     "load_us": 50460.5,
+     "median_us": 1785.4583435058594,
+     "p10_us": 1689.2916564941406,
+     "p90_us": 1834.375
+    },
+    "ALL": {
+     "load_us": 57454.91665649414,
+     "median_us": 1752.5833129882812,
+     "p10_us": 1652.25,
+     "p90_us": 1835.25
+    },
+    "CPU_AND_GPU": {
+     "load_us": 57222.04165649414,
+     "median_us": 631.6666870117188,
+     "p10_us": 587.3333435058594,
+     "p90_us": 1015.0833435058594
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 64,
+    "H": 4096
+   }
+  },
+  "linear_r512_h256": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20541.5,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 7343.5,
+     "median_us": 48.958343505859375,
+     "p10_us": 46.625,
+     "p90_us": 58.791656494140625
+    },
+    "CPU_AND_NE": {
+     "load_us": 31556.75,
+     "median_us": 154.45831298828125,
+     "p10_us": 122.625,
+     "p90_us": 164.625
+    },
+    "ALL": {
+     "load_us": 50741.54165649414,
+     "median_us": 151.75,
+     "p10_us": 118.625,
+     "p90_us": 163.625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8486.5,
+     "median_us": 47.166656494140625,
+     "p10_us": 46.625,
+     "p90_us": 48.58331298828125
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 512,
+    "H": 256
+   }
+  },
+  "linear_r512_h1024": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20564.58334350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 9632.875,
+     "median_us": 311.125,
+     "p10_us": 307.5416564941406,
+     "p90_us": 316.41668701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 52991.04168701172,
+     "median_us": 224.45834350585938,
+     "p10_us": 214.83331298828125,
+     "p90_us": 235.625
+    },
+    "ALL": {
+     "load_us": 37426.375,
+     "median_us": 216.29165649414062,
+     "p10_us": 206.91668701171875,
+     "p90_us": 241.54165649414062
+    },
+    "CPU_AND_GPU": {
+     "load_us": 48657.125,
+     "median_us": 558.375,
+     "p10_us": 286,
+     "p90_us": 959.9166870117188
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 512,
+    "H": 1024
+   }
+  },
+  "linear_r512_h4096": {
+   "ops": [
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20961.83331298828,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 23097.75,
+     "median_us": 4454.708312988281,
+     "p10_us": 4421,
+     "p90_us": 4532.041687011719
+    },
+    "CPU_AND_NE": {
+     "load_us": 71297.91668701172,
+     "median_us": 2615.3333435058594,
+     "p10_us": 2588.3333129882812,
+     "p90_us": 2635.5833129882812
+    },
+    "ALL": {
+     "load_us": 74839.16668701172,
+     "median_us": 2610.5,
+     "p10_us": 2584.9583129882812,
+     "p90_us": 2655
+    },
+    "CPU_AND_GPU": {
+     "load_us": 54055.45834350586,
+     "median_us": 1549.8333435058594,
+     "p10_us": 1521.0833129882812,
+     "p90_us": 1617.375
+    }
+   },
+   "desc": {
+    "op": "linear",
+    "R": 512,
+    "H": 4096
+   }
+  },
+  "op_softmax": {
+   "ops": [
+    {
+     "op": "ios18.softmax",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19998,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8026.75,
+     "median_us": 79.625,
+     "p10_us": 76.33334350585938,
+     "p90_us": 94.25
+    },
+    "CPU_AND_NE": {
+     "load_us": 13682.916687011719,
+     "median_us": 78.83334350585938,
+     "p10_us": 75.75,
+     "p90_us": 80.33334350585938
+    },
+    "ALL": {
+     "load_us": 15379,
+     "median_us": 80,
+     "p10_us": 76.91665649414062,
+     "p90_us": 101.25
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9111.95834350586,
+     "median_us": 80.25,
+     "p10_us": 79.33331298828125,
+     "p90_us": 82.83334350585938
+    }
+   },
+   "desc": {
+    "op": "softmax",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_layer_norm": {
+   "ops": [
+    {
+     "op": "ios18.layer_norm",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 21529.5,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8825.625,
+     "median_us": 121.375,
+     "p10_us": 117.5,
+     "p90_us": 139.625
+    },
+    "CPU_AND_NE": {
+     "load_us": 13526.20834350586,
+     "median_us": 118.45831298828125,
+     "p10_us": 115.625,
+     "p90_us": 125.41668701171875
+    },
+    "ALL": {
+     "load_us": 16111.875,
+     "median_us": 120.33334350585938,
+     "p10_us": 116.95831298828125,
+     "p90_us": 123.25
+    },
+    "CPU_AND_GPU": {
+     "load_us": 10006.5,
+     "median_us": 124.5,
+     "p10_us": 120.29165649414062,
+     "p90_us": 134.33331298828125
+    }
+   },
+   "desc": {
+    "op": "layer_norm",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_gelu": {
+   "ops": [
+    {
+     "op": "ios18.gelu",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19910.33334350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 6778.25,
+     "median_us": 29.791656494140625,
+     "p10_us": 28.583343505859375,
+     "p90_us": 35.79168701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 13157.04165649414,
+     "median_us": 38.125,
+     "p10_us": 30.75,
+     "p90_us": 48
+    },
+    "ALL": {
+     "load_us": 13163.83334350586,
+     "median_us": 29.208343505859375,
+     "p10_us": 28.625,
+     "p90_us": 41.291656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8190.875,
+     "median_us": 37.41668701171875,
+     "p10_us": 29.25,
+     "p90_us": 42.875
+    }
+   },
+   "desc": {
+    "op": "gelu",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_silu": {
+   "ops": [
+    {
+     "op": "ios18.silu",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20768.45831298828,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8217,
+     "median_us": 92.16665649414062,
+     "p10_us": 89.91665649414062,
+     "p90_us": 94.08331298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 13495.20834350586,
+     "median_us": 92,
+     "p10_us": 88.75,
+     "p90_us": 94.125
+    },
+    "ALL": {
+     "load_us": 14101.375,
+     "median_us": 91.95831298828125,
+     "p10_us": 88.75,
+     "p90_us": 93.95831298828125
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9200.58334350586,
+     "median_us": 92.16668701171875,
+     "p10_us": 89.45831298828125,
+     "p90_us": 94.41665649414062
+    }
+   },
+   "desc": {
+    "op": "silu",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_rsqrt": {
+   "ops": [
+    {
+     "op": "ios18.rsqrt",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19827.95834350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8087.541687011719,
+     "median_us": 57.75,
+     "p10_us": 55.333343505859375,
+     "p90_us": 61.25
+    },
+    "CPU_AND_NE": {
+     "load_us": 13691.958312988281,
+     "median_us": 59.5,
+     "p10_us": 56.791656494140625,
+     "p90_us": 61.75
+    },
+    "ALL": {
+     "load_us": 14192.041687011719,
+     "median_us": 56.75,
+     "p10_us": 55.875,
+     "p90_us": 58.958343505859375
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9111.70834350586,
+     "median_us": 56.666656494140625,
+     "p10_us": 55.16668701171875,
+     "p90_us": 60.791656494140625
+    }
+   },
+   "desc": {
+    "op": "rsqrt",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_exp": {
+   "ops": [
+    {
+     "op": "ios18.exp",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19933,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8396.375,
+     "median_us": 60.54168701171875,
+     "p10_us": 57.166656494140625,
+     "p90_us": 62.5
+    },
+    "CPU_AND_NE": {
+     "load_us": 13261.41665649414,
+     "median_us": 60.208343505859375,
+     "p10_us": 56,
+     "p90_us": 72
+    },
+    "ALL": {
+     "load_us": 13881.708312988281,
+     "median_us": 56.666656494140625,
+     "p10_us": 55.833343505859375,
+     "p90_us": 58.583343505859375
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8766.75,
+     "median_us": 57.416656494140625,
+     "p10_us": 55.875,
+     "p90_us": 61.83331298828125
+    }
+   },
+   "desc": {
+    "op": "exp",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_reduce_sum": {
+   "ops": [
+    {
+     "op": "ios16.reduce_sum",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19887.875,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8262.58334350586,
+     "median_us": 29.833343505859375,
+     "p10_us": 28.166656494140625,
+     "p90_us": 37.875
+    },
+    "CPU_AND_NE": {
+     "load_us": 13467.041687011719,
+     "median_us": 29.625,
+     "p10_us": 28.75,
+     "p90_us": 33
+    },
+    "ALL": {
+     "load_us": 13951.541687011719,
+     "median_us": 29.833343505859375,
+     "p10_us": 29.083343505859375,
+     "p90_us": 41.166656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8966.458312988281,
+     "median_us": 30.54168701171875,
+     "p10_us": 29,
+     "p90_us": 33.25
+    }
+   },
+   "desc": {
+    "op": "reduce_sum",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_transpose": {
+   "ops": [
+    {
+     "op": "ios18.transpose",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19583.66668701172,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 6535.083343505859,
+     "median_us": 23.833343505859375,
+     "p10_us": 21.45831298828125,
+     "p90_us": 34.125
+    },
+    "CPU_AND_NE": {
+     "load_us": 12028.916687011719,
+     "median_us": 24.125,
+     "p10_us": 21.708343505859375,
+     "p90_us": 36.791656494140625
+    },
+    "ALL": {
+     "load_us": 12702.54165649414,
+     "median_us": 24.375,
+     "p10_us": 21.833343505859375,
+     "p90_us": 35.208343505859375
+    },
+    "CPU_AND_GPU": {
+     "load_us": 7790.208312988281,
+     "median_us": 23.333343505859375,
+     "p10_us": 21.166656494140625,
+     "p90_us": 26.458343505859375
+    }
+   },
+   "desc": {
+    "op": "transpose",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_cumsum": {
+   "ops": [
+    {
+     "op": "ios16.cumsum",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20417.83334350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8321.75,
+     "median_us": 130.16665649414062,
+     "p10_us": 128.83334350585938,
+     "p90_us": 220.66665649414062
+    },
+    "CPU_AND_NE": {
+     "load_us": 13200.25,
+     "median_us": 129.58334350585938,
+     "p10_us": 125.08334350585938,
+     "p90_us": 219.45834350585938
+    },
+    "ALL": {
+     "load_us": 14100.33334350586,
+     "median_us": 127.20831298828125,
+     "p10_us": 123.95834350585938,
+     "p90_us": 216.83334350585938
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9140.375,
+     "median_us": 130.16665649414062,
+     "p10_us": 127.91665649414062,
+     "p90_us": 220.29168701171875
+    }
+   },
+   "desc": {
+    "op": "cumsum",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_topk": {
+   "ops": [
+    {
+     "op": "ios18.topk",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 20007.66665649414,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 9534.208312988281,
+     "median_us": 83,
+     "p10_us": 81.83331298828125,
+     "p90_us": 90.45834350585938
+    },
+    "CPU_AND_NE": {
+     "load_us": 18001.45831298828,
+     "median_us": 92.125,
+     "p10_us": 91.41665649414062,
+     "p90_us": 100.33334350585938
+    },
+    "ALL": {
+     "load_us": 19249.20834350586,
+     "median_us": 115.70834350585938,
+     "p10_us": 102.20834350585938,
+     "p90_us": 127.41668701171875
+    },
+    "CPU_AND_GPU": {
+     "load_us": 10223.08334350586,
+     "median_us": 90.95834350585938,
+     "p10_us": 83.79168701171875,
+     "p90_us": 97.41665649414062
+    }
+   },
+   "desc": {
+    "op": "topk",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_argmax": {
+   "ops": [
+    {
+     "op": "ios18.reduce_argmax",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU"
+     ],
+     "cost": 0.9970846587760122
+    },
+    {
+     "op": "ios18.cast",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU"
+     ],
+     "cost": 0.002915341223987792
+    }
+   ],
+   "compile_us": 20128.16668701172,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8427.83334350586,
+     "median_us": 30,
+     "p10_us": 28.95831298828125,
+     "p90_us": 35.70831298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 13377.125,
+     "median_us": 33.291656494140625,
+     "p10_us": 30.083343505859375,
+     "p90_us": 36.66668701171875
+    },
+    "ALL": {
+     "load_us": 14331.08334350586,
+     "median_us": 32.041656494140625,
+     "p10_us": 29.91668701171875,
+     "p90_us": 40.083343505859375
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9298.958312988281,
+     "median_us": 31.583343505859375,
+     "p10_us": 29.70831298828125,
+     "p90_us": 43.375
+    }
+   },
+   "desc": {
+    "op": "argmax",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_matmul_xxT": {
+   "ops": [
+    {
+     "op": "ios18.matmul",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19807.83334350586,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 6919.958312988281,
+     "median_us": 29.75,
+     "p10_us": 26.04168701171875,
+     "p90_us": 38.79168701171875
+    },
+    "CPU_AND_NE": {
+     "load_us": 12319.54165649414,
+     "median_us": 29.625,
+     "p10_us": 25.83331298828125,
+     "p90_us": 42.458343505859375
+    },
+    "ALL": {
+     "load_us": 13439,
+     "median_us": 30.541656494140625,
+     "p10_us": 26.25,
+     "p90_us": 37.166656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 7753.625,
+     "median_us": 30.08331298828125,
+     "p10_us": 26.416656494140625,
+     "p90_us": 39.79168701171875
+    }
+   },
+   "desc": {
+    "op": "matmul_xxT",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_erf": {
+   "ops": [
+    {
+     "op": "ios18.erf",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19718.70831298828,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8176.333312988281,
+     "median_us": 128.625,
+     "p10_us": 126.95834350585938,
+     "p90_us": 139.20834350585938
+    },
+    "CPU_AND_NE": {
+     "load_us": 12949.33334350586,
+     "median_us": 127.54165649414062,
+     "p10_us": 123.33334350585938,
+     "p90_us": 136.375
+    },
+    "ALL": {
+     "load_us": 13945.791687011719,
+     "median_us": 127.66668701171875,
+     "p10_us": 124.41668701171875,
+     "p90_us": 135.04165649414062
+    },
+    "CPU_AND_GPU": {
+     "load_us": 9236.208312988281,
+     "median_us": 130.91668701171875,
+     "p10_us": 128,
+     "p90_us": 140.66665649414062
+    }
+   },
+   "desc": {
+    "op": "erf",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "op_sin": {
+   "ops": [
+    {
+     "op": "ios18.sin",
+     "device": "CPU",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 1
+    }
+   ],
+   "compile_us": 19527.79165649414,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8126.916656494141,
+     "median_us": 57.04168701171875,
+     "p10_us": 54.33331298828125,
+     "p90_us": 59.166656494140625
+    },
+    "CPU_AND_NE": {
+     "load_us": 13224.79165649414,
+     "median_us": 56.08331298828125,
+     "p10_us": 53.70831298828125,
+     "p90_us": 60.75
+    },
+    "ALL": {
+     "load_us": 14128.25,
+     "median_us": 54.625,
+     "p10_us": 53.833343505859375,
+     "p90_us": 61.541656494140625
+    },
+    "CPU_AND_GPU": {
+     "load_us": 8871.33334350586,
+     "median_us": 57.958343505859375,
+     "p10_us": 55.125,
+     "p90_us": 67.66668701171875
+    }
+   },
+   "desc": {
+    "op": "sin",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "linear_int8": {
+   "ops": [
+    {
+     "op": "ios18.constexpr_blockwise_shift_scale",
+     "device": "none",
+     "supported": [],
+     "cost": null
+    },
+    {
+     "op": "ios18.linear",
+     "device": "ANE",
+     "supported": [
+      "CPU",
+      "GPU",
+      "ANE"
+     ],
+     "cost": 0.370449087709544
+    }
+   ],
+   "compile_us": 20326,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 13219.958312988281,
+     "median_us": 64.16665649414062,
+     "p10_us": 63.625,
+     "p90_us": 66.58331298828125
+    },
+    "CPU_AND_NE": {
+     "load_us": 36097.79168701172,
+     "median_us": 146.54168701171875,
+     "p10_us": 121.5,
+     "p90_us": 159.58334350585938
+    },
+    "ALL": {
+     "load_us": 36858.75,
+     "median_us": 153.08334350585938,
+     "p10_us": 126.08334350585938,
+     "p90_us": 168.45831298828125
+    },
+    "CPU_AND_GPU": {
+     "load_us": 39232.54165649414,
+     "median_us": 394.7916564941406,
+     "p10_us": 355.75,
+     "p90_us": 579.4583435058594
+    }
+   },
+   "desc": {
+    "op": "linear int8",
+    "R": 64,
+    "H": 1024
+   }
+  },
+  "linear_int4": {
+   "ops": [
+    {
+     "op": "ios18.constexpr_blockwise_shift_scale",
+     "device": "none",
+     "supported": [],
+     "cost": null
+    },
+    {
+     "op": "ios18.linear",
+     "device": "GPU",
+     "supported": [
+      "CPU",
+      "GPU"
+     ],
+     "cost": 0.4573470142250702
+    }
+   ],
+   "compile_us": 21128.875,
+   "latency": {
+    "CPU_ONLY": {
+     "load_us": 8337.291687011719,
+     "median_us": 62.58331298828125,
+     "p10_us": 62.041656494140625,
+     "p90_us": 64.5
+    },
+    "CPU_AND_NE": {
+     "load_us": 15369.91665649414,
+     "median_us": 62.625,
+     "p10_us": 61.875,
+     "p90_us": 64.29165649414062
+    },
+    "ALL": {
+     "load_us": 16118.708312988281,
+     "median_us": 369.33331298828125,
+     "p10_us": 196.83331298828125,
+     "p90_us": 746.2916564941406
+    },
+    "CPU_AND_GPU": {
+     "load_us": 11200.70834350586,
+     "median_us": 204.33334350585938,
+     "p10_us": 184.70831298828125,
+     "p90_us": 228.08334350585938
+    }
+   },
+   "desc": {
+    "op": "linear int4",
+    "R": 64,
+    "H": 1024
+   }
+  }
+ },
+ "env_before": {
+  "time": "2026-12-06T21:45:39",
+  "swap": "total = 3072.00M  used = 2132.94M  free = 939.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=14 \"Device Utilization %\"=14 \"In use system memory\"=442302464",
+  "heavy": [],
+  "load": "{ 2.84 2.13 1.87 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T21:45:48",
+  "swap": "total = 3072.00M  used = 2124.94M  free = 947.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=13 \"Device Utilization %\"=76 \"In use system memory\"=352174080",
+  "heavy": [],
+  "load": "{ 2.77 2.12 1.87 }"
+ }
+}

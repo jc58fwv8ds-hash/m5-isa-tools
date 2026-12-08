@@ -1,0 +1,6 @@
+#include <metal_stdlib>
+using namespace metal;
+
+kernel void base(device uint * o [[buffer(0)]], device const uint * a [[buffer(1)]], threadgroup atomic_uint * s [[threadgroup(0)]], uint t [[thread_position_in_grid]], uint l [[thread_index_in_threadgroup]]) { o[t] = a[t]; }
+kernel void v1(device uint * o [[buffer(0)]], device const uint * a [[buffer(1)]], threadgroup atomic_uint * s [[threadgroup(0)]], uint t [[thread_position_in_grid]], uint l [[thread_index_in_threadgroup]]) { atomic_store_explicit(&s[0], 0u, memory_order_relaxed); threadgroup_barrier(mem_flags::mem_threadgroup); atomic_fetch_add_explicit(&s[0], a[t], memory_order_relaxed); threadgroup_barrier(mem_flags::mem_threadgroup); o[t] = atomic_load_explicit(&s[0], memory_order_relaxed); }
+kernel void v2(device uint * o [[buffer(0)]], device const uint * a [[buffer(1)]], threadgroup atomic_uint * s [[threadgroup(0)]], uint t [[thread_position_in_grid]], uint l [[thread_index_in_threadgroup]]) { atomic_store_explicit(&s[0], 0u, memory_order_relaxed); threadgroup_barrier(mem_flags::mem_threadgroup); atomic_fetch_add_explicit(&s[0], a[t], memory_order_seq_cst); threadgroup_barrier(mem_flags::mem_threadgroup); o[t] = atomic_load_explicit(&s[0], memory_order_relaxed); }

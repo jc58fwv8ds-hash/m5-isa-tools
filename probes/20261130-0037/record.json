@@ -1,0 +1,128 @@
+{
+ "id": "20261130-0037",
+ "item": "op/hmul",
+ "family": "arith",
+ "target": "instruction",
+ "hypothesis": "hmul: the half form of the float instruction",
+ "how": "base: o[t] = p; v1: p * q; v2: q * (p+1.0h)",
+ "time": "2026-11-30T01:08:12",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.1,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000ca010061704030018221080c10080000000170003000106108080200e000000",
+   "body_sha1": "fb48a24b8d3d"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 116,
+   "body_bytes": 108,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000ca0100617040300182210808000170803001c021080c10080000000380305022220a4028400170003000106108080000e000000",
+   "body_sha1": "2c3a756931b0"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 122,
+   "body_bytes": 114,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000ca01006170403001c22108080001708230000020080c10080000000380004632ea0a802010810021d030020170003000106108080000e000000",
+   "body_sha1": "194ec444c4d3"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.878,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 68,
+     "base": "",
+     "variant_at": 68,
+     "variant": "8000 1708 0300 1c02 1080"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 84,
+     "variant": "3803 0502 2220 a402 8400"
+    },
+    {
+     "op": "replace",
+     "base_at": 82,
+     "base": "8020",
+     "variant_at": 102,
+     "variant": "8000"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.832,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 64,
+     "base": "1822",
+     "variant_at": 64,
+     "variant": "1c22"
+    },
+    {
+     "op": "insert",
+     "base_at": 68,
+     "base": "",
+     "variant_at": 68,
+     "variant": "8000 1708 2300 0002 0080"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 84,
+     "variant": "3800 0463 2ea0 a802 0108 1002 1d03 0020"
+    },
+    {
+     "op": "replace",
+     "base_at": 82,
+     "base": "8020",
+     "variant_at": 108,
+     "variant": "8000"
+    }
+   ],
+   "n_spans": 4,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 108 bytes, 3 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 114 bytes, 4 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

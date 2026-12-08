@@ -1,0 +1,63 @@
+{
+ "id": "20261206-0009",
+ "items": [
+  "sync/shared_event_gpu_cpu"
+ ],
+ "args": [
+  "event",
+  "200"
+ ],
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0000605490761043,
+  "run1_us": 1376.7083291895688,
+  "run2_us": 1376.6249758191407
+ },
+ "verified": true,
+ "result": {
+  "device": "Apple M5",
+  "gpu_end_to_spin_us": {
+   "p10": 21.0833204947412,
+   "mean": 22.660816763136538,
+   "p90": 22.87498899549246,
+   "n": 200,
+   "median": 22.166671127080917
+  },
+  "cmd": "event",
+  "gpu_end_to_listener_us": {
+   "p10": 36.20833874680102,
+   "mean": 47.39915233523585,
+   "p90": 49.7083201892674,
+   "n": 200,
+   "median": 42.83331487700343
+  },
+  "note": "GPUEndTime (host clock) to the CPU seeing the signal; the event signal is encoded after the kernel in the same command buffer"
+ },
+ "sec": 0.13,
+ "env_before": {
+  "time": "2026-12-06T20:57:27",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 123,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=313049088",
+  "heavy": [],
+  "load": "{ 2.64 2.20 1.96 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T20:57:28",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 123,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=12 \"Device Utilization %\"=90 \"In use system memory\"=312885248",
+  "heavy": [],
+  "load": "{ 2.64 2.20 1.96 }"
+ }
+}

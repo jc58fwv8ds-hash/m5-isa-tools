@@ -1,0 +1,128 @@
+{
+ "id": "20261130-0124",
+ "item": "ctl/loop_forms",
+ "family": "control",
+ "target": "instruction",
+ "hypothesis": "constant-trip vs dynamic-trip loop bodies",
+ "how": "base: straight line; v1: for loop, constant 4 trips; v2: for loop, trip count from data",
+ "time": "2026-11-30T07:01:19",
+ "env": {
+  "free_gb": 77.5,
+  "swap": "total = 5120.00M  used = 3493.69M  free = 1626.31M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.11,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 114,
+   "body_bytes": 106,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302180210c04100800000002900041a2220a002040812000f000302010610400e000000",
+   "body_sha1": "67d6ec376f42"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 108,
+   "body_bytes": 100,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c0410080000000290005d02280ac020b00200000100f000302010610400e000000",
+   "body_sha1": "126236d7cd26"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 244,
+   "body_bytes": 236,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 464,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000ca010063f080300182210403f8204122980a902088300303700003a2e00a1027880003400003702041a2900a302a88020013702043a2d00a202888021000a0323800600070200002b0000001e00020e3e50190e0000000000003f040300180210c04100800000005b0000009e60010e0020178200220a808f1a08003701041a2d00a312a08221000a0b220305002907120ffe00000e5e7ff91e1f00ffc7ff7fbe03400e3e03400e2f000300010610400e000000",
+   "body_sha1": "9cb066f63f6c"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.854,
+   "spans": [
+    {
+     "op": "delete",
+     "base_at": 66,
+     "base": "1040 2f08 0302 1802",
+     "variant_at": 66,
+     "variant": ""
+    },
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "041a 2220 a002 0408 1200",
+     "variant_at": 76,
+     "variant": "05d0 2280 ac02 0b00 2000 0010"
+    }
+   ],
+   "n_spans": 2,
+   "meta": {
+    "size": [
+     456,
+     384
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.48,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 56,
+     "base": "1ca0",
+     "variant_at": 56,
+     "variant": "0ca0"
+    },
+    {
+     "op": "replace",
+     "base_at": 60,
+     "base": "0f04 0302",
+     "variant_at": 60,
+     "variant": "3f08 0300"
+    },
+    {
+     "op": "replace",
+     "base_at": 68,
+     "base": "2f08 0302",
+     "variant_at": 68,
+     "variant": "3f82 0412 2980 a902 0883 0030 3700 003a 2e00 a102 7880 0034 0000 3702 041a 2900 a302 a880 2001 3702 043a 2d00 a202 8880 2100 0a03 2380 0600 0702 0000 2b00 0000 1e00 020e 3e50 190e 0000 0000 0000 3f04 0300"
+    },
+    {
+     "op": "replace",
+     "base_at": 82,
+     "base": "2900",
+     "variant_at": 160,
+     "variant": "5b00 0000 9e60 010e 0020 1782 0022 0a80 8f1a 0800 3701"
+    },
+    {
+     "op": "replace",
+     "base_at": 86,
+     "base": "2220 a002 0408 1200 0f00 0302",
+     "variant_at": 184,
+     "variant": "2d00 a312 a082 2100 0a0b 2203 0500 2907 120f fe00 000e 5e7f f91e 1f00 ffc7 ff7f be03 400e 3e03 400e 2f00 0300"
+    }
+   ],
+   "n_spans": 5,
+   "meta": {
+    "size": [
+     456,
+     464
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 106 -> 100 bytes, 2 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 106 -> 236 bytes, 5 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

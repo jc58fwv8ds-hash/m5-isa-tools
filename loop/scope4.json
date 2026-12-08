@@ -1,0 +1,189 @@
+[
+ {
+  "item": "dispatch/empty_same_encoder",
+  "family": "dispatch",
+  "status": "観測済み",
+  "records": [
+   "20261206-0001"
+  ]
+ },
+ {
+  "item": "dispatch/empty_new_encoder",
+  "family": "dispatch",
+  "status": "観測済み",
+  "records": [
+   "20261206-0001"
+  ]
+ },
+ {
+  "item": "dispatch/empty_new_cmdbuf",
+  "family": "dispatch",
+  "status": "観測済み",
+  "records": [
+   "20261206-0001"
+  ]
+ },
+ {
+  "item": "dispatch/memory_barrier",
+  "family": "dispatch",
+  "status": "観測済み",
+  "records": [
+   "20261206-0002"
+  ]
+ },
+ {
+  "item": "dispatch/concurrent_overlap",
+  "family": "dispatch",
+  "status": "観測済み",
+  "records": [
+   "20261206-0003"
+  ]
+ },
+ {
+  "item": "sync/commit_latency",
+  "family": "sync",
+  "status": "観測済み",
+  "records": [
+   "20261206-0008"
+  ]
+ },
+ {
+  "item": "sync/wait_vs_handler",
+  "family": "sync",
+  "status": "観測済み",
+  "records": [
+   "20261206-0008"
+  ]
+ },
+ {
+  "item": "sync/shared_event_gpu_cpu",
+  "family": "sync",
+  "status": "観測済み",
+  "records": [
+   "20261206-0009"
+  ]
+ },
+ {
+  "item": "sync/shared_event_gpu_ane",
+  "family": "sync",
+  "status": "観測済み",
+  "note": "GPU→リスナー→ANE（Core ML）→完了イベント→GPU の受け渡しを公開 API で再現（runtime/evane.m）。GPU 終了→リスナー 45〜60 µs、完了の合図→GPU 再開と終了 75〜90 µs（評価が ms 級だと 260 µs）、受け渡しの上乗せ 120〜150 µs（ms 級では 320〜360 µs）。本番エンジンは _ANEClient を直接呼ぶので評価そのものの時間は異なる",
+  "records": [
+   "20261207-0001"
+  ]
+ },
+ {
+  "item": "sync/forward_counts_8",
+  "family": "sync",
+  "status": "観測済み",
+  "note": "5,221 ノード・21 コマンドバッファ・2,338 ディスパッチ・1,466 バリア・待ち 1・エンコード 2.2 ms（温まった後）。3 回とも同じ数",
+  "records": [
+   "forward-20261206-2233"
+  ]
+ },
+ {
+  "item": "sync/forward_counts_16",
+  "family": "sync",
+  "status": "観測済み",
+  "note": "2,735 ディスパッチ・1,871 バリア、他は同じ",
+  "records": [
+   "forward-20261206-2233"
+  ]
+ },
+ {
+  "item": "sync/forward_counts_32",
+  "family": "sync",
+  "status": "観測済み",
+  "note": "2,969 ディスパッチ・1,976 バリア、他は同じ",
+  "records": [
+   "forward-20261206-2233"
+  ]
+ },
+ {
+  "item": "driver/first_touch",
+  "family": "driver",
+  "status": "観測済み",
+  "records": [
+   "20261206-0004"
+  ]
+ },
+ {
+  "item": "driver/residency_set",
+  "family": "driver",
+  "status": "観測済み",
+  "records": [
+   "20261206-0005"
+  ]
+ },
+ {
+  "item": "driver/pipeline_compile_cache",
+  "family": "driver",
+  "status": "観測済み",
+  "records": [
+   "20261206-0007"
+  ]
+ },
+ {
+  "item": "driver/thermal_clock_drift",
+  "family": "driver",
+  "status": "観測済み",
+  "records": [
+   "20261206-0014"
+  ]
+ },
+ {
+  "item": "coreml/op_placement",
+  "family": "coreml",
+  "status": "観測済み",
+  "records": [
+   "20261206-0016"
+  ]
+ },
+ {
+  "item": "coreml/boundary_copy",
+  "family": "coreml",
+  "status": "観測済み",
+  "records": [
+   "20261206-0017"
+  ]
+ },
+ {
+  "item": "engine/ane_ffn_breakdown",
+  "family": "engine",
+  "status": "観測済み",
+  "note": "512 トークンでは ANE を使う（FFN 512/512 チャンネル×40 層＋線形 4096×2048×30 層、GPU 駆動のイベントで開始と合流）。1 フォワードあたり評価 69 回（ev_signal=69）、1 回の中央値 0.68 ms、評価の合計は約 50 ms で、フォワード 713 ms の約 7%",
+  "records": [
+   "forward-20261206-2233",
+   "forward512-20261207-0457"
+  ]
+ },
+ {
+  "item": "engine/i8_ring_hits",
+  "family": "engine",
+  "status": "観測済み",
+  "note": "512 トークンのプリフィル（本番の既定値、pp512 = 718 t/s）でも i8_lookup・i8_slot・i8_convert はすべて 0。既定値では int8 の経路は使われない",
+  "records": [
+   "forward-20261206-2233",
+   "forward512-20261207-0457"
+  ]
+ },
+ {
+  "item": "engine/state_save_restore",
+  "family": "engine",
+  "status": "観測済み",
+  "note": "本番モデル：状態は 512 トークンで 79 MB（2048 で 119 MB、0 トークンでも約 66 MB の固定分）。RAM へ取り出し 4.4 ms、RAM から戻す 1.6 ms、ディスクへ保存 22 ms、ディスクから戻す 5.5 ms、再計算 1,228 ms。戻したあとの次のトークンのロジットは完全一致",
+  "records": [
+   "20261207-0002",
+   "state-20261207-0457"
+  ]
+ },
+ {
+  "item": "driver/clock_ramp",
+  "family": "driver",
+  "status": "観測済み",
+  "note": "added 12-06: idle-to-busy clock ramp (found by the entry check)",
+  "records": [
+   "20261206-0006"
+  ]
+ }
+]

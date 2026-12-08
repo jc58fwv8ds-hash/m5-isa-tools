@@ -1,0 +1,188 @@
+{
+ "id": "20261130-0101",
+ "item": "mm/m16_n16_k32_half",
+ "family": "matrix",
+ "target": "instruction",
+ "hypothesis": "the matmul2d run differs from 16x32x32 half only where m16_n16_k32_half differs",
+ "how": "base: matmul2d 16x32x32 half->float; v1: 16x16x32 half->float",
+ "time": "2026-11-30T07:01:15",
+ "env": {
+  "free_gb": 77.5,
+  "swap": "total = 5120.00M  used = 3493.69M  free = 1626.31M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.24,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 486,
+   "body_bytes": 422,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 532,
+   "body_hex": "b48201382800a022930060012786009a2a80a102b880003400003782009a2a80a102788000340020230007803830a30a0281230007803830a30284803702041a2900a302280121002302078a5830a30a40803700041a2d00a302a08024002700041a2900a302200121003700041a2d00a302a08020002702041a2900a30228802500470007000800780a10808000670007000800780a1080810000000002470047000800600a00848000670047000800600a0084810000000002830041000708070008007a0a108080002708073008007a0a1080810000000002070847300800620a00848000270847300800620a0084810000000002af0005102a02a4420a000708073008006a0a00808100000000042708073008006a0a0080810000000006a70405112202a4420808070847300800620a0084810000000004270847300800620e0084c10080000006270805102a00a4420a00270425112202a4420808891338119911381589133817891138199911381b8913381d8911381f09113801090138031901380509033807090138091901380b0903380d0901180f0f040332010610400e000000",
+   "body_sha1": "ec6447b7119f"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 370,
+   "body_bytes": 306,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 532,
+   "body_hex": "248201382800a022030060012784001a2a80a102b880003400003780001a2a80a102788000340020230007803830a30a0281230007803830a30284803702041a2900a30228012100230007885830a30a40803700041a2d00a302a08024002700041a2900a302200121003700041a2d00a302a08020002702041a2900a30228802500470007000800780a10808000670007000800780a1080810000000002c70007000800600a00848000e70007000800600a0084810000000002a30001000708070008007a0a108080002708071408007a0a1080810000000002870807140800620a00848000a70807140800620a0084c100800000022f0005102a00a4420a00270425122202a4420804090338011901380509033807090138091901380b0903380d0901180f0f040320010610400e000000",
+   "body_sha1": "e25ff5ca08d8"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.703,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 0,
+     "base": "b482",
+     "variant_at": 0,
+     "variant": "2482"
+    },
+    {
+     "op": "replace",
+     "base_at": 8,
+     "base": "9300",
+     "variant_at": 8,
+     "variant": "0300"
+    },
+    {
+     "op": "replace",
+     "base_at": 12,
+     "base": "2786 009a",
+     "variant_at": 12,
+     "variant": "2784 001a"
+    },
+    {
+     "op": "replace",
+     "base_at": 26,
+     "base": "3782 009a",
+     "variant_at": 26,
+     "variant": "3780 001a"
+    },
+    {
+     "op": "replace",
+     "base_at": 72,
+     "base": "2302 078a",
+     "variant_at": 72,
+     "variant": "2300 0788"
+    },
+    {
+     "op": "replace",
+     "base_at": 158,
+     "base": "4700 4700",
+     "variant_at": 158,
+     "variant": "c700 0700"
+    },
+    {
+     "op": "replace",
+     "base_at": 170,
+     "base": "6700 4700",
+     "variant_at": 170,
+     "variant": "e700 0700"
+    },
+    {
+     "op": "replace",
+     "base_at": 186,
+     "base": "8300 4100",
+     "variant_at": 186,
+     "variant": "a300 0100"
+    },
+    {
+     "op": "replace",
+     "base_at": 204,
+     "base": "0730",
+     "variant_at": 204,
+     "variant": "0714"
+    },
+    {
+     "op": "replace",
+     "base_at": 218,
+     "base": "0708 4730",
+     "variant_at": 218,
+     "variant": "8708 0714"
+    },
+    {
+     "op": "replace",
+     "base_at": 230,
+     "base": "2708 4730",
+     "variant_at": 230,
+     "variant": "a708 0714"
+    },
+    {
+     "op": "delete",
+     "base_at": 240,
+     "base": "8100 0000 0002 af00 0510 2a02 a442 0a00 0708 0730 0800 6a0a 0080 8100 0000 0004 2708 0730 0800 6a0a 0080 8100 0000 0006 a704 0511 2202 a442 0808 0708 4730 0800 620a 0084 8100 0000 0004 2708 4730 0800 620e 0084",
+     "variant_at": 240,
+     "variant": ""
+    },
+    {
+     "op": "replace",
+     "base_at": 328,
+     "base": "0006 2708",
+     "variant_at": 244,
+     "variant": "0002 2f00"
+    },
+    {
+     "op": "replace",
+     "base_at": 342,
+     "base": "2511",
+     "variant_at": 258,
+     "variant": "2512"
+    },
+    {
+     "op": "replace",
+     "base_at": 348,
+     "base": "0808 8913 3811 9911 3815 8913 3817 8911 3819 9911 381b 8913 381d 8911 381f 0911",
+     "variant_at": 264,
+     "variant": "0804 0903"
+    },
+    {
+     "op": "delete",
+     "base_at": 382,
+     "base": "0901 3803",
+     "variant_at": 270,
+     "variant": ""
+    },
+    {
+     "op": "replace",
+     "base_at": 412,
+     "base": "0332",
+     "variant_at": 296,
+     "variant": "0320"
+    }
+   ],
+   "n_spans": 17,
+   "meta": {
+    "words": [
+     [
+      236,
+      96,
+      64
+     ],
+     [
+      240,
+      64,
+      32
+     ],
+     [
+      248,
+      26,
+      17
+     ]
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 422 -> 306 bytes, 17 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

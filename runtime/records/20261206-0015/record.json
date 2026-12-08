@@ -1,0 +1,44 @@
+{
+ "id": "20261206-0015",
+ "items": [
+  "sync/forward_counts (smoke: plamo-3 0.8B, not the production model)"
+ ],
+ "args": "RTCOUNT=1 llama-bench -p 8,16,32 -n 0 -r 1 -ngl 99 (hooked copy runtime/src)",
+ "verified": false,
+ "note": "hook smoke test on a small model; graphs 0-1 are pp8 warm-up and run, the rest pp16/pp32; production counts need rt_forward.sh with the server stopped",
+ "result": {
+  "rtcount": [
+   "rtcount graph=0 nodes=583 cmdbufs=3 encoders=3 dispatches=276 barriers=240 ev_wait=0 ev_signal=0 waits_before=0 encode_us=1671 i8_lookup=0 i8_slot=0 i8_convert=0",
+   "rtcount graph=1 nodes=583 cmdbufs=3 encoders=3 dispatches=276 barriers=240 ev_wait=0 ev_signal=0 waits_before=1 encode_us=291 i8_lookup=0 i8_slot=0 i8_convert=0",
+   "rtcount graph=2 nodes=583 cmdbufs=3 encoders=3 dispatches=338 barriers=317 ev_wait=0 ev_signal=0 waits_before=1 encode_us=583 i8_lookup=0 i8_slot=0 i8_convert=0",
+   "rtcount graph=3 nodes=583 cmdbufs=3 encoders=3 dispatches=338 barriers=317 ev_wait=0 ev_signal=0 waits_before=1 encode_us=303 i8_lookup=0 i8_slot=0 i8_convert=0",
+   "rtcount graph=4 nodes=583 cmdbufs=3 encoders=3 dispatches=338 barriers=317 ev_wait=0 ev_signal=0 waits_before=1 encode_us=564 i8_lookup=0 i8_slot=0 i8_convert=0",
+   "rtcount graph=5 nodes=583 cmdbufs=3 encoders=3 dispatches=338 barriers=317 ev_wait=0 ev_signal=0 waits_before=1 encode_us=281 i8_lookup=0 i8_slot=0 i8_convert=0"
+  ],
+  "bench": [
+   "| plamo3 ?B Q4_K - Medium        | 544.09 MiB |   890.34 M | MTL,BLAS   |       4 |             pp8 |       1137.97 ± 0.00 |",
+   "| plamo3 ?B Q4_K - Medium        | 544.09 MiB |   890.34 M | MTL,BLAS   |       4 |            pp16 |       1952.04 ± 0.00 |",
+   "| plamo3 ?B Q4_K - Medium        | 544.09 MiB |   890.34 M | MTL,BLAS   |       4 |            pp32 |       3815.77 ± 0.00 |",
+   "",
+   "build: 734b274 (46)"
+  ]
+ },
+ "env_before": {
+  "time": "2026-12-06T21:02:43",
+  "swap": "total = 4096.00M  used = 2641.94M  free = 1454.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=11 \"Device Utilization %\"=23 \"In use system memory\"=323682304",
+  "heavy": [],
+  "load": "{ 4.74 3.78 2.73 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T21:02:43",
+  "swap": "total = 4096.00M  used = 2641.94M  free = 1454.06M  (encrypted)",
+  "free_gb": 117,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=2 \"Device Utilization %\"=50 \"In use system memory\"=379240448",
+  "heavy": [],
+  "load": "{ 4.74 3.78 2.73 }"
+ }
+}

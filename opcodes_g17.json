@@ -1,0 +1,3665 @@
+[
+ {
+  "opcode": 13555,
+  "meaning": "device load, 32-bit",
+  "status": "confirmed",
+  "evidence": [
+   "op/fadd",
+   "op/iadd",
+   "op/and",
+   "mem/load_constant_table"
+  ]
+ },
+ {
+  "opcode": 13519,
+  "meaning": "device load, 16-bit (half)",
+  "status": "confirmed",
+  "evidence": [
+   "op/hadd",
+   "op/hmul",
+   "op/hfma",
+   "mem/load_u8"
+  ]
+ },
+ {
+  "opcode": 13546,
+  "meaning": "device load, 64-bit (half4)",
+  "status": "confirmed",
+  "evidence": [
+   "mem/load_h4",
+   "mem/store_h4"
+  ]
+ },
+ {
+  "opcode": 13564,
+  "meaning": "device load, 64-bit (2 x 32), uniform base + register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float pa[t]",
+   "gram/addr_float2 o[ix]="
+  ]
+ },
+ {
+  "opcode": 13582,
+  "meaning": "device load, 128-bit (float4)",
+  "status": "confirmed",
+  "evidence": [
+   "mem/load_f4",
+   "mem/store_f4"
+  ]
+ },
+ {
+  "opcode": 17333,
+  "meaning": "device store, 32-bit",
+  "status": "confirmed",
+  "evidence": [
+   "atomic/add",
+   "mem/store_f4"
+  ]
+ },
+ {
+  "opcode": 17324,
+  "meaning": "device store, 64-bit (half4)",
+  "status": "confirmed",
+  "evidence": [
+   "mem/store_h4",
+   "site/mul_mm:1561"
+  ]
+ },
+ {
+  "opcode": 17360,
+  "meaning": "device store, 128-bit (float4/uint4)",
+  "status": "confirmed",
+  "evidence": [
+   "mem/store_f4",
+   "review/zero_reg"
+  ]
+ },
+ {
+  "opcode": 610,
+  "meaning": "move a 16-bit value between registers (16-bit halves); every occurrence is R16 -> R16",
+  "status": "confirmed",
+  "evidence": [
+   "form R16 = R16 (400/400)",
+   "mem/load_constant_table",
+   "mem/load_f4",
+   "mem/load_u8",
+   "site/fa_common:336",
+   "site/fa_common:605"
+  ]
+ },
+ {
+  "opcode": 11079,
+  "meaning": "integer add of an immediate (address offset such as t+3)",
+  "status": "confirmed",
+  "evidence": [
+   "mem/load_strided",
+   "op/and",
+   "op/or",
+   "op/xor"
+  ]
+ },
+ {
+  "opcode": 1020,
+  "meaning": "f32 add, register + register",
+  "status": "confirmed",
+  "evidence": [
+   "op/fadd",
+   "op/fsub",
+   "mem/load_f4"
+  ]
+ },
+ {
+  "opcode": 1028,
+  "meaning": "f32 add with a short float immediate (seen: 0.25 0.5 1 2.5 3.25 7 17 31 -2); other constants use 1021 (exact in half) or a 32-bit constant operand of 1020 (0.1, 1/3, 1e10)",
+  "status": "confirmed",
+  "evidence": [
+   "op/fmul",
+   "op/fmin",
+   "op/fdiv",
+   "imm/fadd_magnitudes",
+   "review/fadd_imm"
+  ]
+ },
+ {
+  "opcode": 2214,
+  "meaning": "f32 fused multiply-add with an immediate addend",
+  "status": "confirmed",
+  "evidence": [
+   "op/fma"
+  ]
+ },
+ {
+  "opcode": 2220,
+  "meaning": "f32 fused multiply-add with an immediate multiplier",
+  "status": "confirmed",
+  "evidence": [
+   "xop/fma_float",
+   "op/fadd",
+   "op/fsub"
+  ]
+ },
+ {
+  "opcode": 3312,
+  "meaning": "f32 multiply, register x register",
+  "status": "confirmed",
+  "evidence": [
+   "op/fmul",
+   "op/exp",
+   "op/log",
+   "op/sqrt"
+  ]
+ },
+ {
+  "opcode": 3320,
+  "meaning": "f32 multiply by an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "op/select_f",
+   "ctl/branch",
+   "ctl/loop_forms"
+  ]
+ },
+ {
+  "opcode": 3680,
+  "meaning": "f32 reciprocal (division = multiply by reciprocal)",
+  "status": "confirmed",
+  "evidence": [
+   "op/fdiv"
+  ]
+ },
+ {
+  "opcode": 3872,
+  "meaning": "f32 reciprocal square root",
+  "status": "confirmed",
+  "evidence": [
+   "op/rsqrt"
+  ]
+ },
+ {
+  "opcode": 4000,
+  "meaning": "f32 square-root step (sqrt = x * this)",
+  "status": "likely",
+  "evidence": [
+   "op/sqrt"
+  ]
+ },
+ {
+  "opcode": 1294,
+  "meaning": "f32 exp2 (exp = exp2 of x*log2 e)",
+  "status": "confirmed",
+  "evidence": [
+   "op/exp2",
+   "op/exp"
+  ]
+ },
+ {
+  "opcode": 2592,
+  "meaning": "f32 log2 (log = log2 x * ln 2)",
+  "status": "confirmed",
+  "evidence": [
+   "op/log"
+  ]
+ },
+ {
+  "opcode": 3808,
+  "meaning": "f32 floor",
+  "status": "confirmed",
+  "evidence": [
+   "op/floor"
+  ]
+ },
+ {
+  "opcode": 3792,
+  "meaning": "f32 round to nearest even (rint)",
+  "status": "confirmed",
+  "evidence": [
+   "op/rint"
+  ]
+ },
+ {
+  "opcode": 416,
+  "meaning": "f32 absolute value",
+  "status": "confirmed",
+  "evidence": [
+   "op/fabs"
+  ]
+ },
+ {
+  "opcode": 10605,
+  "meaning": "f32 compare-and-select (min, max, ?:)",
+  "status": "confirmed",
+  "evidence": [
+   "op/fmin",
+   "op/fmax",
+   "op/select_f"
+  ]
+ },
+ {
+  "opcode": 1026,
+  "meaning": "f16 -> f32 convert",
+  "status": "confirmed",
+  "evidence": [
+   "op/f_to_h_to_f",
+   "review/cvt_dir2 v1",
+   "review/cvt_dir2 v2"
+  ]
+ },
+ {
+  "opcode": 1038,
+  "meaning": "f32 -> f16 convert (corrected 12-06: was listed as the reverse)",
+  "status": "confirmed",
+  "evidence": [
+   "op/f_to_h_to_f",
+   "review/cvt_dir v1",
+   "mm/m16_n32_k32_half_dhalf"
+  ]
+ },
+ {
+  "opcode": 10225,
+  "meaning": "f32 -> integer convert",
+  "status": "confirmed",
+  "evidence": [
+   "op/f_to_i_to_f",
+   "op/udiv"
+  ]
+ },
+ {
+  "opcode": 12104,
+  "meaning": "integer (32-bit) -> f32 convert",
+  "status": "confirmed",
+  "evidence": [
+   "op/f_to_i_to_f",
+   "op/udiv"
+  ]
+ },
+ {
+  "opcode": 12105,
+  "meaning": "narrow integer (8/16-bit) -> f32 convert",
+  "status": "confirmed",
+  "evidence": [
+   "op/f_to_u8_to_f",
+   "mem/load_u8",
+   "mem/load_u16"
+  ]
+ },
+ {
+  "opcode": 11082,
+  "meaning": "integer add, register + register",
+  "status": "confirmed",
+  "evidence": [
+   "op/iadd"
+  ]
+ },
+ {
+  "opcode": 12592,
+  "meaning": "integer subtract, register - register",
+  "status": "confirmed",
+  "evidence": [
+   "op/isub",
+   "review/isub_forms v1",
+   "review/isub_forms v2"
+  ]
+ },
+ {
+  "opcode": 11756,
+  "meaning": "integer multiply, no addend (imul); with an addend register it is 11757",
+  "status": "confirmed",
+  "evidence": [
+   "op/imul",
+   "review/imad_uniform"
+  ]
+ },
+ {
+  "opcode": 442,
+  "meaning": "bitwise and with an immediate (32-bit)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/and_uint",
+   "op/shl",
+   "atomic/add"
+  ]
+ },
+ {
+  "opcode": 15312,
+  "meaning": "shift left, register amount",
+  "status": "confirmed",
+  "evidence": [
+   "op/shl",
+   "xop/shl_uint"
+  ]
+ },
+ {
+  "opcode": 17166,
+  "meaning": "shift right, logical (uint), register amount; also bitfield extract at a register offset ((a >> b) & m, extract_bits)",
+  "status": "confirmed",
+  "evidence": [
+   "op/shr",
+   "review/shr_forms v2",
+   "review/bitfield_var",
+   "review/extract2"
+  ]
+ },
+ {
+  "opcode": 443,
+  "meaning": "bitwise and",
+  "status": "confirmed",
+  "evidence": [
+   "op/and"
+  ]
+ },
+ {
+  "opcode": 14496,
+  "meaning": "bitwise or",
+  "status": "confirmed",
+  "evidence": [
+   "op/or"
+  ]
+ },
+ {
+  "opcode": 17880,
+  "meaning": "bitwise xor",
+  "status": "confirmed",
+  "evidence": [
+   "op/xor",
+   "mem/load_u64"
+  ]
+ },
+ {
+  "opcode": 485,
+  "meaning": "popcount",
+  "status": "confirmed",
+  "evidence": [
+   "op/popcount"
+  ]
+ },
+ {
+  "opcode": 17165,
+  "meaning": "bitfield extract (shift-and-mask with constant position and width; extract_bits; x >> 24)",
+  "status": "confirmed",
+  "evidence": [
+   "op/extract_byte",
+   "review/extract_forms v1",
+   "review/extract_forms v3",
+   "review/extract_forms v4",
+   "review/extract_forms v5"
+  ]
+ },
+ {
+  "opcode": 12300,
+  "meaning": "integer compare-and-select (umin, ?:)",
+  "status": "confirmed",
+  "evidence": [
+   "op/umin",
+   "op/select_i"
+  ]
+ },
+ {
+  "opcode": 796,
+  "meaning": "f16 add",
+  "status": "confirmed",
+  "evidence": [
+   "op/hadd",
+   "mem/load_h4"
+  ]
+ },
+ {
+  "opcode": 822,
+  "meaning": "f16 fused multiply-add with an immediate multiplier",
+  "status": "confirmed",
+  "evidence": [
+   "xop/fma_half",
+   "op/hadd"
+  ]
+ },
+ {
+  "opcode": 884,
+  "meaning": "f16 multiply",
+  "status": "confirmed",
+  "evidence": [
+   "op/hmul"
+  ]
+ },
+ {
+  "opcode": 821,
+  "meaning": "f16 fused multiply-add with an immediate addend",
+  "status": "confirmed",
+  "evidence": [
+   "op/hfma"
+  ]
+ },
+ {
+  "opcode": 466,
+  "meaning": "threadgroup barrier",
+  "status": "confirmed",
+  "evidence": [
+   "sync/threadgroup_barrier"
+  ]
+ },
+ {
+  "opcode": 14209,
+  "meaning": "threadgroup store",
+  "status": "confirmed",
+  "evidence": [
+   "mem/threadgroup_store_load"
+  ]
+ },
+ {
+  "opcode": 14981,
+  "meaning": "read a 16-bit special register into a register: thread_index_in_threadgroup (sr25), thread_index_in_simdgroup (sr46), simdgroup_index_in_threadgroup (sr47); was mislabelled threadgroup load (that probe forwarded the stored value, no load)",
+  "status": "confirmed",
+  "evidence": [
+   "review/sreg",
+   "mem/threadgroup_store_load"
+  ]
+ },
+ {
+  "opcode": 16994,
+  "meaning": "simd_sum, f32 (one instruction)",
+  "status": "confirmed",
+  "evidence": [
+   "simd/shuffle",
+   "review/simd_red v1"
+  ]
+ },
+ {
+  "opcode": 10914,
+  "meaning": "device atomic read-modify-write (add/min/max/xchg/and/or/xor share the opcode)",
+  "status": "confirmed",
+  "evidence": [
+   "atomic/add",
+   "atomic/max",
+   "atomic/min",
+   "atomic/exchange",
+   "atomic/and",
+   "atomic/or",
+   "atomic/xor"
+  ]
+ },
+ {
+  "opcode": 14404,
+  "meaning": "padding (2 bytes, 0x0006)",
+  "status": "confirmed",
+  "evidence": [
+   "all records"
+  ]
+ },
+ {
+  "opcode": 706,
+  "meaning": "end of program",
+  "status": "confirmed",
+  "evidence": [
+   "all records"
+  ]
+ },
+ {
+  "opcode": 615,
+  "meaning": "stack store (spill): one per element of a private array or cooperative tensor spilled to the stack; read back with 14982",
+  "status": "confirmed",
+  "evidence": [
+   "regs/live_052",
+   "regs/live_056",
+   "regs/live_060",
+   "regs/live_064",
+   "regs/live_080"
+  ]
+ },
+ {
+  "opcode": 17195,
+  "meaning": "16-bit shift right / bitfield extract by an immediate (ushort >> 3, (x >> 2) & 3); in the stack probes it splits 16-bit slot indices",
+  "status": "confirmed",
+  "evidence": [
+   "review/u16_forms v5",
+   "review/u16_forms v9",
+   "regs/live_052"
+  ]
+ },
+ {
+  "opcode": 12947,
+  "meaning": "stack (private array) load, 32-bit, computed address: base slot + 16-bit index register x element size",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_float_64 v2",
+   "gram/stk_uint_64 v2",
+   "gram/stk_float_64 v3",
+   "gram/stk_float_64 v5"
+  ]
+ },
+ {
+  "opcode": 574,
+  "meaning": "set a register to zero (loop counters, zero vector elements; a nonzero constant is 12715)",
+  "status": "confirmed",
+  "evidence": [
+   "review/zero_reg",
+   "review/loop_count"
+  ]
+ },
+ {
+  "opcode": 597,
+  "meaning": "end of a divergent region (if/else, loop): restores the lanes saved by the matching 602/598/595 (#1 = one level)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/ctl if",
+   "gram/alu_float a<b?a:c",
+   "gram/alu_char a==b?a:c"
+  ]
+ },
+ {
+  "opcode": 602,
+  "meaning": "begin a divergent region: lanes whose predicate (r75) is false are switched off (if, early return, loop guard); depth 1",
+  "status": "confirmed",
+  "evidence": [
+   "gram/ctl if",
+   "gram/ctl early return",
+   "gram/ctl while"
+  ]
+ },
+ {
+  "opcode": 606,
+  "meaning": "copy a uniform register into a register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float a[u]",
+   "gram/mem_float k[3]",
+   "gram/opu_uint abs(v)"
+  ]
+ },
+ {
+  "opcode": 482,
+  "meaning": "forward branch past a loop when no lane enters it (offset always positive; absent in do-while)",
+  "status": "confirmed",
+  "evidence": [
+   "ctl/loop_forms",
+   "review/loop_count"
+  ]
+ },
+ {
+  "opcode": 11724,
+  "meaning": "widening integer multiply, 32 x 32 -> 64 (signed or unsigned by operand modifier); mulhi and 64-bit address products",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int mulhi",
+   "gram/alu_uint mulhi",
+   "gram/opu_int mulhi(a,v)",
+   "gram/alu_long a*b"
+  ]
+ },
+ {
+  "opcode": 2216,
+  "meaning": "f32 fused multiply-add with a 16-bit (half) source as the second operand, converted inside the instruction",
+  "status": "confirmed",
+  "evidence": [
+   "review/fma_mixed_half",
+   "review/ffma_half"
+  ]
+ },
+ {
+  "opcode": 2228,
+  "meaning": "f32 fused multiply-add with a 16-bit (half) source as the first operand",
+  "status": "confirmed",
+  "evidence": [
+   "review/fma_mixed_half",
+   "review/ffma_half"
+  ]
+ },
+ {
+  "opcode": 3313,
+  "meaning": "f32 multiply with one 16-bit (half) source operand",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed float(h)*a",
+   "gram/mixed dot(float4(h4),f4)"
+  ]
+ },
+ {
+  "opcode": 11085,
+  "meaning": "part of a 64-bit integer add (with 11082 and 12387)",
+  "status": "confirmed",
+  "evidence": [
+   "review/iadd_64 v1",
+   "review/iadd_64 v2"
+  ]
+ },
+ {
+  "opcode": 12387,
+  "meaning": "part of a 64-bit integer add: the carry between the halves (with 11082 and 11085)",
+  "status": "confirmed",
+  "evidence": [
+   "review/iadd_64 v1",
+   "review/iadd_64 v2"
+  ]
+ },
+ {
+  "opcode": 11721,
+  "meaning": "64-bit multiply-add: 32-bit register x immediate + 64-bit register (address arithmetic)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/wide a*12+b",
+   "gram/wide b+(a<<4)",
+   "gram/wide b+a*3+7"
+  ]
+ },
+ {
+  "opcode": 11729,
+  "meaning": "64-bit multiply-add of a 32-bit value by an immediate, second form",
+  "status": "likely",
+  "evidence": [
+   "review/imad_64"
+  ]
+ },
+ {
+  "opcode": 12715,
+  "meaning": "move an immediate into a register",
+  "status": "confirmed",
+  "evidence": [
+   "review/mov_imm v1",
+   "review/mov_imm v2"
+  ]
+ },
+ {
+  "opcode": 478,
+  "meaning": "loop back-edge: backward branch, one per loop (nested, sequential, do-while); offset always negative",
+  "status": "confirmed",
+  "evidence": [
+   "ctl/loop_forms",
+   "review/loop_count"
+  ]
+ },
+ {
+  "opcode": 599,
+  "meaning": "lanes leave a loop: one per exit condition (a break adds one)",
+  "status": "confirmed",
+  "evidence": [
+   "ctl/loop_forms",
+   "review/loop_count"
+  ]
+ },
+ {
+  "opcode": 603,
+  "meaning": "else: switches the active lanes to the other side of the current divergent region",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a==b?a:c",
+   "gram/alu_float a<b?a:c",
+   "gram/opu_float a<v?a:c"
+  ]
+ },
+ {
+  "opcode": 11169,
+  "meaning": "integer compare with an immediate into the predicate register (loop guard, break condition)",
+  "status": "confirmed",
+  "evidence": [
+   "ctl/loop_forms",
+   "review/loop_count"
+  ]
+ },
+ {
+  "opcode": 11170,
+  "meaning": "integer compare of two registers into the predicate register r75 (condition code field: 12 ==, 13 < signed, 9 < unsigned)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int a<b",
+   "gram/alu_int a==b",
+   "gram/alu_uint a<b",
+   "gram/opu_int a<v"
+  ]
+ },
+ {
+  "opcode": 17342,
+  "meaning": "device store, 64-bit (uint2/float2)",
+  "status": "confirmed",
+  "evidence": [
+   "review/zero_reg"
+  ]
+ },
+ {
+  "opcode": 2213,
+  "meaning": "f32 fused multiply-add with a 16-bit (half) addend (fma(x, scale, (float) half))",
+  "status": "confirmed",
+  "evidence": [
+   "review/ffma_half",
+   "site/fa_vec_common:399"
+  ]
+ },
+ {
+  "opcode": 2232,
+  "meaning": "f32 fused multiply-add of two 16-bit (half) multiplicands with an f32 addend",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed fma(float(h),float(k),a)",
+   "gram/mixed dot(float4(h4),float4(k4))",
+   "gram/mixed h*k+h*k"
+  ]
+ },
+ {
+  "opcode": 2233,
+  "meaning": "f32 fused multiply-add with all three sources 16-bit (half)",
+  "status": "likely",
+  "evidence": [
+   "review/ffma_half"
+  ]
+ },
+ {
+  "opcode": 3317,
+  "meaning": "f32 multiply of two 16-bit (half) sources",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed float(h)*float(k)",
+   "gram/mixed float(h*k)",
+   "gram/mixed dot"
+  ]
+ },
+ {
+  "opcode": 11757,
+  "meaning": "integer multiply-add with an addend register (a*b+c, a*u+b, t*u+a)",
+  "status": "confirmed",
+  "evidence": [
+   "review/imad_uniform",
+   "op/imad"
+  ]
+ },
+ {
+  "opcode": 12290,
+  "meaning": "integer compare with an immediate, then select (?: with a constant test; cond field 15 = bit test, 12 = equal)",
+  "status": "confirmed",
+  "evidence": [
+   "review/cond_neg",
+   "review/cond_neg2"
+  ]
+ },
+ {
+  "opcode": 14980,
+  "meaning": "read a 32-bit special register into a register: thread_position_in_grid (sr62), threadgroup_position_in_grid (sr55)",
+  "status": "confirmed",
+  "evidence": [
+   "review/sreg",
+   "mem/threadgroup_store_load"
+  ]
+ },
+ {
+  "opcode": 12382,
+  "meaning": "select between a 16-bit value and its negation (or another) on a bit test or compare of a 32-bit register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/bitsel_half (q&8)?-a:a",
+   "gram/alu_long a<3?b:c"
+  ]
+ },
+ {
+  "opcode": 12392,
+  "meaning": "compare two registers, then select, 16-bit values",
+  "status": "likely",
+  "evidence": [
+   "review/half_select"
+  ]
+ },
+ {
+  "opcode": 612,
+  "meaning": "copy a register into a uniform register (preamble only)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_float copysign",
+   "gram/allu_float u<v",
+   "gram/allu_float median3"
+  ]
+ },
+ {
+  "opcode": 11095,
+  "meaning": "16-bit integer add, register + register (second operand optionally shifted left: #272 = <<1)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a+b",
+   "gram/alu_char a*3",
+   "gram/alu_char a+u",
+   "review/u16_forms v1"
+  ]
+ },
+ {
+  "opcode": 12605,
+  "meaning": "16-bit integer subtract, register - register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a-b",
+   "gram/alu_short a-b",
+   "gram/alu_uchar a-b",
+   "gram/allu_short -u"
+  ]
+ },
+ {
+  "opcode": 11795,
+  "meaning": "16-bit integer multiply",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a*b",
+   "gram/alu_char a*u",
+   "review/u16_forms v4"
+  ]
+ },
+ {
+  "opcode": 17170,
+  "meaning": "16-bit shift right by a register amount",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_uchar a>>b",
+   "gram/alu_ushort a>>u",
+   "gram/opu_ushort a>>v"
+  ]
+ },
+ {
+  "opcode": 14509,
+  "meaning": "16-bit bitwise or",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a|b",
+   "gram/opu_char a|v",
+   "review/u16_forms v8"
+  ]
+ },
+ {
+  "opcode": 15311,
+  "meaning": "shift left by an immediate, 32-bit result (fields: amount, width); low word of a 64-bit shift; char->int sign extension (<<24 then 16957 >>24)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_char_int",
+   "gram/cvt_char_uint",
+   "gram/alu_long a<<3"
+  ]
+ },
+ {
+  "opcode": 15230,
+  "meaning": "64-bit shift left by an immediate: the low word part (with 15311/15320)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long a<<3",
+   "gram/alu_ulong a<<3",
+   "gram/wide a*4096",
+   "gram/allu_long u<<3"
+  ]
+ },
+ {
+  "opcode": 719,
+  "meaning": "funnel shift right by an immediate: 32-bit rotate, low word of a 64-bit shift right",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int rotate(a,3)",
+   "gram/alu_uint rotate(a,3)",
+   "gram/alu_ulong a>>3"
+  ]
+ },
+ {
+  "opcode": 720,
+  "meaning": "funnel shift by a register amount: part of a 64-bit shift right by a register, 64-bit extract_bits",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_ulong a>>b",
+   "gram/alu_ulong extract_bits",
+   "review/u64_forms v7"
+  ]
+ },
+ {
+  "opcode": 11720,
+  "meaning": "64-bit multiply by an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long a*3",
+   "gram/alu_ulong a*3",
+   "gram/allu_long u*3"
+  ]
+ },
+ {
+  "opcode": 14982,
+  "meaning": "load from a slot-addressed space into a register: the stack fill paired with 615 (n-1 per n spilled values) in the main program, the uniform/constant-buffer read in the preamble",
+  "status": "confirmed",
+  "evidence": [
+   "regs/live_056",
+   "regs/live_060",
+   "regs/live_064",
+   "review/uniform_load",
+   "prod/i8d_kloop"
+  ]
+ },
+ {
+  "opcode": 11762,
+  "meaning": "integer multiply of a 16-bit register by an immediate, 32-bit result",
+  "status": "confirmed",
+  "evidence": [
+   "review/bitfield_var",
+   "site/dequantize.h:568",
+   "site/mul_mv_mma:48"
+  ]
+ },
+ {
+  "opcode": 2212,
+  "meaning": "f32 fused multiply-add, all registers",
+  "status": "confirmed",
+  "evidence": [
+   "xop/fma_float",
+   "op/sin"
+  ]
+ },
+ {
+  "opcode": 10626,
+  "meaning": "f32 compare-and-select with an immediate (min, max, ?:)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/min_float",
+   "xop/max_float",
+   "xop/cmp_select_float"
+  ]
+ },
+ {
+  "opcode": 798,
+  "meaning": "f16 add with an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "xop/add_half",
+   "xop/sub_half"
+  ]
+ },
+ {
+  "opcode": 886,
+  "meaning": "f16 multiply by an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "xop/mul_half"
+  ]
+ },
+ {
+  "opcode": 820,
+  "meaning": "f16 fused multiply-add, all registers",
+  "status": "confirmed",
+  "evidence": [
+   "xop/fma_half"
+  ]
+ },
+ {
+  "opcode": 10737,
+  "meaning": "f16 compare-and-select (min, max, ?:)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/min_half",
+   "xop/max_half",
+   "xop/cmp_select_half"
+  ]
+ },
+ {
+  "opcode": 10748,
+  "meaning": "f16 compare-and-select with an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "xop/min_half",
+   "xop/max_half",
+   "xop/cmp_select_half"
+  ]
+ },
+ {
+  "opcode": 11753,
+  "meaning": "integer multiply by an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "xop/mul_uint"
+  ]
+ },
+ {
+  "opcode": 12289,
+  "meaning": "integer compare-and-select with an immediate (umin, ?:)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/min_uint",
+   "xop/max_uint",
+   "xop/cmp_select_uint"
+  ]
+ },
+ {
+  "opcode": 17879,
+  "meaning": "bitwise xor with an immediate (32-bit)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/xor_uint"
+  ]
+ },
+ {
+  "opcode": 12591,
+  "meaning": "integer subtract with an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "xop/sub_uint"
+  ]
+ },
+ {
+  "opcode": 456,
+  "meaning": "bitwise and, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "xop/and_ushort"
+  ]
+ },
+ {
+  "opcode": 454,
+  "meaning": "bitwise and with an immediate, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "xop/and_ushort",
+   "xop/shl_ushort"
+  ]
+ },
+ {
+  "opcode": 17893,
+  "meaning": "bitwise xor, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "xop/xor_ushort"
+  ]
+ },
+ {
+  "opcode": 17891,
+  "meaning": "bitwise xor with an immediate, 16-bit (thread index ^ 1 in the threadgroup forms)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/xor_ushort",
+   "xop/add_float"
+  ]
+ },
+ {
+  "opcode": 15343,
+  "meaning": "shift left, 16-bit",
+  "status": "likely",
+  "evidence": [
+   "xop/shl_ushort"
+  ]
+ },
+ {
+  "opcode": 11089,
+  "meaning": "16-bit integer add of an immediate, also the 16-bit shift left by an immediate (the 16-bit sibling of 11079)",
+  "status": "confirmed",
+  "evidence": [
+   "review/u16_forms v2",
+   "review/u16_forms v6",
+   "xop/shl_ushort"
+  ]
+ },
+ {
+  "opcode": 13237,
+  "meaning": "threadgroup load, 32-bit (computed address)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/add_float",
+   "xop/add_uint",
+   "xop/mul_float"
+  ]
+ },
+ {
+  "opcode": 13189,
+  "meaning": "threadgroup load, 16-bit (computed address)",
+  "status": "confirmed",
+  "evidence": [
+   "xop/add_half",
+   "xop/mul_half",
+   "xop/fma_half"
+  ]
+ },
+ {
+  "opcode": 5698,
+  "meaning": "MXU 16x16x16 multiply, 16-bit operands (half/bf16), first K chunk (no accumulate)",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k16_half",
+   "mm/m16_n16_k32_half",
+   "mm/m16_n128_k32_half"
+  ]
+ },
+ {
+  "opcode": 5697,
+  "meaning": "MXU 16x16x16 multiply-accumulate, 16-bit operands (half/bf16), later K chunks",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k64_half",
+   "mm/m16_n64_k32_half",
+   "mm/m32_n32_k32_half"
+  ]
+ },
+ {
+  "opcode": 13547,
+  "meaning": "MXU left-operand (A, tokens) load from device, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m32_n32_k32_half",
+   "mm/m16_n32_k16_half"
+  ]
+ },
+ {
+  "opcode": 13226,
+  "meaning": "MXU right-operand (B) load from threadgroup memory, 16-bit (one per 16x16 block of B)",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n64_k32_half",
+   "mm/m16_n128_k32_half",
+   "mm/m16_n16_k32_half"
+  ]
+ },
+ {
+  "opcode": 11189,
+  "meaning": "MXU 16x16x16 multiply, int8 operands, first K chunk",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k32_int8",
+   "review/mmsweep i8_m16_n32_k32",
+   "review/mmsweep i8_m32_n32_k32",
+   "review/mmsweep i8_m16_n64_k32"
+  ]
+ },
+ {
+  "opcode": 11188,
+  "meaning": "MXU 16x16x16 multiply-accumulate, int8 operands",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k32_int8",
+   "mm/m16_n32_k64_int8"
+  ]
+ },
+ {
+  "opcode": 13529,
+  "meaning": "device load into a 32-bit register (4 x 8-bit or 2 x 16-bit), base (uniform or 64-bit register) + register index + immediate; int8 MXU operand loads and non-transposed simdgroup_load rows both use it",
+  "status": "confirmed",
+  "evidence": [
+   "ablate/fa notrans 16->48",
+   "mm/m16_n32_k32_int8",
+   "mm/m16_n32_k64_int8",
+   "site/fa_common:512-513"
+  ]
+ },
+ {
+  "opcode": 13202,
+  "meaning": "MXU right-operand load from threadgroup memory, int8",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k32_int8",
+   "mm/m16_n32_k64_int8"
+  ]
+ },
+ {
+  "opcode": 13565,
+  "meaning": "left-operand load from device, f32 (2 x the count of the half load 13547)",
+  "status": "confirmed",
+  "evidence": [
+   "mm/m16_n32_k32_float",
+   "review/mmsweep f_m16_n32_k32",
+   "review/mmsweep f_m32_n32_k32"
+  ]
+ },
+ {
+  "opcode": 2864,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, float x float -> float",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "gram/sgm2 v8",
+   "review/sgmat v3"
+  ]
+ },
+ {
+  "opcode": 2866,
+  "meaning": "simdgroup_matrix 8x8 multiply, float x float -> half or float, first",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "review/sgmat v3"
+  ]
+ },
+ {
+  "opcode": 445,
+  "meaning": "bitwise and with an immediate of up to 8 bits, 16-bit source widened to 32 bits (lane & 1 in the matmul2d loop form; uint(ushort) & 255); a wider immediate is 447",
+  "status": "confirmed",
+  "evidence": [
+   "review/u16_wide v2",
+   "review/u16_and",
+   "mm/m16_n32_k64_half"
+  ]
+ },
+ {
+  "opcode": 447,
+  "meaning": "bitwise and of a 16-bit register with a wide immediate or uniform mask, 32-bit result (q & 511)",
+  "status": "confirmed",
+  "evidence": [
+   "review/u16_and v4",
+   "site/dequantize.h:543",
+   "site/dequantize.h:548"
+  ]
+ },
+ {
+  "opcode": 17168,
+  "meaning": "bitfield extract from a 16-bit source into 32 bits (shift, width): (lane >> 1) & 3, lane >> 2 in the matmul2d loop form; was mislabelled the loop branch (the loop is 599/478/597)",
+  "status": "confirmed",
+  "evidence": [
+   "review/lane_bits",
+   "review/u16_wide v1",
+   "mm/m16_n32_k64_half"
+  ]
+ },
+ {
+  "opcode": 3336,
+  "meaning": "f32 multiply by an immediate whose result is written as f16 (convert fused into the multiply)",
+  "status": "confirmed",
+  "evidence": [
+   "review/cvt_dir v2",
+   "review/lt_halfmul v2"
+  ]
+ },
+ {
+  "opcode": 1021,
+  "meaning": "f32 add with a 16-bit (half) second source: a half register, or an immediate exact in half (100.0, 65504.0)",
+  "status": "confirmed",
+  "evidence": [
+   "imm/fadd_magnitudes",
+   "review/fadd_imm v2",
+   "review/fadd_imm v3",
+   "mm/m16_n32_k32_half_dhalf"
+  ]
+ },
+ {
+  "opcode": 1025,
+  "meaning": "f32 add with both sources 16-bit (half)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed float(h)+float(k)",
+   "review/lt_ptr v1"
+  ]
+ },
+ {
+  "opcode": 10891,
+  "meaning": "count-leading-zeros core (clz = imm - this via 12589; clz(0) fixed up by 12288)",
+  "status": "confirmed",
+  "evidence": [
+   "op/clz",
+   "review/clz_parts v1",
+   "review/clz_parts v2"
+  ]
+ },
+ {
+  "opcode": 12589,
+  "meaning": "integer subtract from an immediate (imm - x; 0u - x, 31 - msb in clz)",
+  "status": "confirmed",
+  "evidence": [
+   "op/clz",
+   "review/isub_forms v3",
+   "review/clz_parts v1"
+  ]
+ },
+ {
+  "opcode": 12288,
+  "meaning": "integer compare-and-select, form used for the zero case of clz/ctz",
+  "status": "likely",
+  "evidence": [
+   "op/clz",
+   "review/clz_parts v3"
+  ]
+ },
+ {
+  "opcode": 14495,
+  "meaning": "bitwise or with an immediate (32-bit)",
+  "status": "likely",
+  "evidence": [
+   "review/clz_parts v2"
+  ]
+ },
+ {
+  "opcode": 14968,
+  "meaning": "bit reverse (reverse_bits)",
+  "status": "likely",
+  "evidence": [
+   "review/clz_parts v4"
+  ]
+ },
+ {
+  "opcode": 11760,
+  "meaning": "integer multiply-subtract / multiply-add with a uniform: U x 16-bit register + 32-bit register (division remainder b - q*d)",
+  "status": "confirmed",
+  "evidence": [
+   "op/isub",
+   "review/isub_forms v4",
+   "site/fa_common:132",
+   "site/fa_vec_common"
+  ]
+ },
+ {
+  "opcode": 16959,
+  "meaning": "shift right, arithmetic (int), register amount",
+  "status": "likely",
+  "evidence": [
+   "review/shr_forms v1"
+  ]
+ },
+ {
+  "opcode": 16957,
+  "meaning": "arithmetic shift right by an immediate, 32-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int a>>3",
+   "gram/vec_int2 a>>2",
+   "gram/cvt_char_int"
+  ]
+ },
+ {
+  "opcode": 15203,
+  "meaning": "simd_shuffle_down",
+  "status": "confirmed",
+  "evidence": [
+   "simd/more_forms",
+   "review/simd_forms v1"
+  ]
+ },
+ {
+  "opcode": 15215,
+  "meaning": "simd_shuffle_up",
+  "status": "likely",
+  "evidence": [
+   "review/simd_forms v2"
+  ]
+ },
+ {
+  "opcode": 15077,
+  "meaning": "simd_broadcast (fixed lane); also broadcasts the old value of a SIMD-reduced threadgroup atomic",
+  "status": "confirmed",
+  "evidence": [
+   "simd/more_forms",
+   "review/simd_forms v3",
+   "atomic/tg_add"
+  ]
+ },
+ {
+  "opcode": 15089,
+  "meaning": "simd_shuffle_xor",
+  "status": "confirmed",
+  "evidence": [
+   "simd/more_forms",
+   "review/simd_forms v4"
+  ]
+ },
+ {
+  "opcode": 15078,
+  "meaning": "step of a simd_shuffle with a computed lane index (4 per shuffle, with 12340 x3, 11089 x3)",
+  "status": "confirmed",
+  "evidence": [
+   "simd/shuffle",
+   "review/simd_forms v5",
+   "review/simd_forms v6"
+  ]
+ },
+ {
+  "opcode": 12340,
+  "meaning": "lane-index arithmetic inside a computed-index simd_shuffle",
+  "status": "confirmed",
+  "evidence": [
+   "gram/simd_float shuffle(a,u)",
+   "gram/simd_float shuffle(a,l^3)",
+   "review/simd_forms v5"
+  ]
+ },
+ {
+  "opcode": 16990,
+  "meaning": "simd_sum, f16",
+  "status": "likely",
+  "evidence": [
+   "review/simd_red v4"
+  ]
+ },
+ {
+  "opcode": 17010,
+  "meaning": "simd_max, f32",
+  "status": "confirmed",
+  "evidence": [
+   "gram/simd_float simd_max",
+   "review/simd_red v2"
+  ]
+ },
+ {
+  "opcode": 17018,
+  "meaning": "simd_min, f32",
+  "status": "likely",
+  "evidence": [
+   "review/simd_red v3"
+  ]
+ },
+ {
+  "opcode": 16993,
+  "meaning": "simd_prefix_exclusive_sum, f32 (inclusive = this + x)",
+  "status": "confirmed",
+  "evidence": [
+   "review/simd_red v5",
+   "review/simd_red v6"
+  ]
+ },
+ {
+  "opcode": 17026,
+  "meaning": "simd_sum, 32-bit integer (also the pre-reduction of a threadgroup atomic add)",
+  "status": "confirmed",
+  "evidence": [
+   "review/simd_red v7",
+   "review/tg_atomic v4",
+   "atomic/tg_add"
+  ]
+ },
+ {
+  "opcode": 17025,
+  "meaning": "simd_prefix_exclusive_sum, 32-bit integer (per-lane old value of a SIMD-reduced atomic add)",
+  "status": "likely",
+  "evidence": [
+   "atomic/tg_add",
+   "atomic/tg_add2",
+   "atomic/tg_add3"
+  ]
+ },
+ {
+  "opcode": 17058,
+  "meaning": "simd_max, uint (pre-reduction of a threadgroup atomic max)",
+  "status": "likely",
+  "evidence": [
+   "review/tg_atomic v1"
+  ]
+ },
+ {
+  "opcode": 17050,
+  "meaning": "simd_min, int (pre-reduction of a threadgroup atomic min)",
+  "status": "likely",
+  "evidence": [
+   "review/tg_atomic_i v1"
+  ]
+ },
+ {
+  "opcode": 17034,
+  "meaning": "simd_or, uint (pre-reduction of a threadgroup atomic or)",
+  "status": "likely",
+  "evidence": [
+   "review/tg_atomic v5"
+  ]
+ },
+ {
+  "opcode": 15103,
+  "meaning": "SIMD vote (ballot, any, all)",
+  "status": "confirmed",
+  "evidence": [
+   "review/simd_misc v2",
+   "review/simd_misc v3",
+   "review/simd_misc v4"
+  ]
+ },
+ {
+  "opcode": 14865,
+  "meaning": "quad_shuffle_xor",
+  "status": "likely",
+  "evidence": [
+   "review/simd_misc v5"
+  ]
+ },
+ {
+  "opcode": 14778,
+  "meaning": "quad_sum",
+  "status": "likely",
+  "evidence": [
+   "review/simd_misc v6"
+  ]
+ },
+ {
+  "opcode": 13240,
+  "meaning": "threadgroup atomic read-modify-write, computed address (add/max/min/or/exchange/compare-exchange share it)",
+  "status": "confirmed",
+  "evidence": [
+   "atomic/tg_add",
+   "atomic/tg_add2",
+   "review/tg_atomic",
+   "review/tg_atomic_i"
+  ]
+ },
+ {
+  "opcode": 13234,
+  "meaning": "threadgroup atomic read-modify-write, static address (threadgroup variable declared in the body)",
+  "status": "confirmed",
+  "evidence": [
+   "atomic/tg_add3"
+  ]
+ },
+ {
+  "opcode": 12638,
+  "meaning": "part of every threadgroup atomic sequence (12639 for compare-exchange); role not isolated",
+  "status": "likely",
+  "evidence": [
+   "review/tg_atomic"
+  ]
+ },
+ {
+  "opcode": 14212,
+  "meaning": "threadgroup store, 32-bit, immediate address (also the atomic_store form)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float g[5]=",
+   "review/tg_atomic"
+  ]
+ },
+ {
+  "opcode": 575,
+  "meaning": "set a 16-bit register half to zero (zero extension, bf16->f32 low half)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_uchar_int",
+   "gram/cvt_uchar_long",
+   "gram/cvt_bfloat_float"
+  ]
+ },
+ {
+  "opcode": 5691,
+  "meaning": "MXU 16x16x16 multiply-accumulate with an f32 left operand (relaxed_precision matmul2d only; without it f32 lowers to 8x8 simdgroup-matrix ops 2868/2870 and no MXU)",
+  "status": "confirmed",
+  "evidence": [
+   "prod kernel_mul_mm_q8_0_f32",
+   "review/mixed fh_dyn_relaxed",
+   "review/mmconf f32A_rel",
+   "review/mmconf f32A_rel_dyn",
+   "review/mmconf f32A_strict (absent)"
+  ]
+ },
+ {
+  "opcode": 2886,
+  "meaning": "simdgroup_matrix 8x8 multiply, half x half -> float, first (C known zero)",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "review/sgmat v1",
+   "gram/sgm2 v1"
+  ]
+ },
+ {
+  "opcode": 2884,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, half x half -> float",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "review/sgmat v5",
+   "gram/sgm2 v12"
+  ]
+ },
+ {
+  "opcode": 861,
+  "meaning": "simdgroup_matrix 8x8 multiply, half x half -> half, first (C known zero)",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "review/sgmat v4"
+  ]
+ },
+ {
+  "opcode": 17343,
+  "meaning": "simdgroup_store of a float 8x8 matrix to device memory",
+  "status": "likely",
+  "evidence": [
+   "review/sgmat v1",
+   "review/sgmat v5"
+  ]
+ },
+ {
+  "opcode": 11067,
+  "meaning": "64-bit integer add, 64-bit register + 64-bit register or uniform (pointer arithmetic)",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_ptr v5",
+   "review/lt_ptr2 v4",
+   "review/lt_ptr2 v5",
+   "review/lt_ptr2 v6"
+  ]
+ },
+ {
+  "opcode": 13552,
+  "meaning": "device load, 64-bit (half4), 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_ptr v2",
+   "review/lt_ptr2 v1"
+  ]
+ },
+ {
+  "opcode": 13588,
+  "meaning": "device load, 128-bit, 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_ptr2 v2",
+   "review/lt_ptr2 v3"
+  ]
+ },
+ {
+  "opcode": 13525,
+  "meaning": "device load, 16-bit, 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_ptr v5",
+   "review/lt_ptr2 v4",
+   "review/lt_ptr2 v6"
+  ]
+ },
+ {
+  "opcode": 13561,
+  "meaning": "device load, 32-bit, 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_unif v1",
+   "review/lt_ptr2 v5"
+  ]
+ },
+ {
+  "opcode": 3328,
+  "meaning": "f32 multiply, register x register, result rounded to half",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_halfmul v1",
+   "review/lt_halfmul2 v1",
+   "review/lt_halfmul2 v2"
+  ]
+ },
+ {
+  "opcode": 1036,
+  "meaning": "f32 add, result rounded to half",
+  "status": "likely",
+  "evidence": [
+   "review/lt_halfmul v3"
+  ]
+ },
+ {
+  "opcode": 2276,
+  "meaning": "f32 fused multiply-add, result rounded to half",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed half(a*b+c)",
+   "review/lt_halfmul v4"
+  ]
+ },
+ {
+  "opcode": 12412,
+  "meaning": "half conditional negate on a bit test of a 16-bit register by an immediate mask (x = (s & imm) ? -a : a)",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_bitneg_h v1",
+   "review/lt_bitneg_h2 v1",
+   "review/lt_bitneg_h2 v2",
+   "review/lt_bitneg_h2 v3"
+  ]
+ },
+ {
+  "opcode": 12402,
+  "meaning": "half conditional negate on a bit test by a register mask",
+  "status": "likely",
+  "evidence": [
+   "review/lt_bitneg_h v2"
+  ]
+ },
+ {
+  "opcode": 12320,
+  "meaning": "select on a bit test of a 16-bit register by an immediate mask",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_bitneg v3",
+   "review/lt_bitneg_h v3"
+  ]
+ },
+ {
+  "opcode": 11083,
+  "meaning": "integer add, 32-bit register + 16-bit register widened (optionally shifted left)",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_add16 v1",
+   "review/lt_add16b v1",
+   "review/lt_add16b v3"
+  ]
+ },
+ {
+  "opcode": 11080,
+  "meaning": "integer add of an immediate to a 16-bit register widened to 32 bits (optionally shifted left)",
+  "status": "confirmed",
+  "evidence": [
+   "review/lt_add16 v2",
+   "review/lt_add16 v4",
+   "review/lt_add16 v6"
+  ]
+ },
+ {
+  "opcode": 11086,
+  "meaning": "integer add of two 16-bit registers widened to 32 bits (second optionally shifted)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float pa[s*3+1]",
+   "gram/addr_half pa[s*3+1]",
+   "review/lt_add16 v3"
+  ]
+ },
+ {
+  "opcode": 12593,
+  "meaning": "integer subtract, 32-bit register - 16-bit register widened (division/remainder sequences)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int a%b, a/b",
+   "review/lt_add16b v2",
+   "site/fa_vec_common:105",
+   "site/fa_vec_common:106"
+  ]
+ },
+ {
+  "opcode": 14497,
+  "meaning": "bitwise or, 32-bit register | 16-bit register widened",
+  "status": "likely",
+  "evidence": [
+   "review/lt_add16 v5"
+  ]
+ },
+ {
+  "opcode": 598,
+  "meaning": "begin a divergent region of depth 2 (loop with a nested exit)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/ctl for step 4",
+   "gram/ctl while",
+   "site/mul_mm:1616",
+   "site/mul_mv_mma:543"
+  ]
+ },
+ {
+  "opcode": 595,
+  "meaning": "begin a divergent region from the lane-mask register r3 (switch / multi-way)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/ctl switch",
+   "gram/simd_int simd_product",
+   "site/MPP matmul",
+   "site/dequantize.h"
+  ]
+ },
+ {
+  "opcode": 15320,
+  "meaning": "64-bit shift left by an immediate: the high word (funnel of high and low words)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long a<<3",
+   "gram/alu_ulong a<<3",
+   "gram/allu_long u<<3",
+   "gram/alu_long rotate"
+  ]
+ },
+ {
+  "opcode": 13522,
+  "meaning": "device load, 16-bit, base (uniform or 64-bit register) + 16-bit or 8-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_half pa[s]",
+   "gram/addr_half a[cb]",
+   "gram/addr_half a[s+3]"
+  ]
+ },
+ {
+  "opcode": 13528,
+  "meaning": "device load, 2 x 16-bit (half2), base + 32-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_half2 a[ix]",
+   "gram/addr_half2 pa[ix]",
+   "gram/addr_half2 a[ix-3]"
+  ]
+ },
+ {
+  "opcode": 13531,
+  "meaning": "device load, 2 x 16-bit (half2), base + 16-bit or 8-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_half2 pa[s]",
+   "gram/addr_half2 a[cb]",
+   "gram/addr_half2 a[s+3]"
+  ]
+ },
+ {
+  "opcode": 13549,
+  "meaning": "device load, 4 x 16-bit (half4), base + 16-bit or 8-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_half4 pa[cb]",
+   "gram/addr_half4 pa[s]",
+   "gram/addr_half4 a[cb]"
+  ]
+ },
+ {
+  "opcode": 13558,
+  "meaning": "device load, 32-bit, base + 16-bit or 8-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float pa[cb]",
+   "gram/addr_float pa[s]",
+   "gram/addr_float a[cb]"
+  ]
+ },
+ {
+  "opcode": 13570,
+  "meaning": "device load, 64-bit (2 x 32: float2, ulong), 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float2 pa[0]",
+   "gram/mem_float2 pa[9]",
+   "gram/mem_ulong pa[0]"
+  ]
+ },
+ {
+  "opcode": 13534,
+  "meaning": "device load, 32-bit (2 x 16 or 4 x 8), 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half2 pa[0]",
+   "gram/mem_half2 pa[9]",
+   "gram/mem_uchar4 pa[0]"
+  ]
+ },
+ {
+  "opcode": 13520,
+  "meaning": "device load, 16-bit, 64-bit register base + register index; the transposed simdgroup_load of half from device (FA K tile)",
+  "status": "confirmed",
+  "evidence": [
+   "ablate/fa transposed->non-transposed: 128->0",
+   "gram/sgm2 simdgroup_load(h)",
+   "review/tp b2-b3",
+   "site/fa_common:331-332"
+  ]
+ },
+ {
+  "opcode": 16969,
+  "meaning": "arithmetic shift right by an immediate, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_short a>>3",
+   "gram/vec_short2 a>>2",
+   "gram/cvt_char_short"
+  ]
+ },
+ {
+  "opcode": 14245,
+  "meaning": "threadgroup store, 128-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float4 g[l]=",
+   "gram/mem_uint4 g[l]=",
+   "gram/addr_float4 g[s]="
+  ]
+ },
+ {
+  "opcode": 13273,
+  "meaning": "threadgroup load, 128-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float4 g[5]",
+   "gram/mem_uint4 g[5]",
+   "gram/addr_float4 g[li]"
+  ]
+ },
+ {
+  "opcode": 14221,
+  "meaning": "threadgroup store, 64-bit (2 x 32)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float2 g[l]=",
+   "gram/mem_ulong g[l]=",
+   "gram/addr_float2 g[s]="
+  ]
+ },
+ {
+  "opcode": 13249,
+  "meaning": "threadgroup load, 64-bit (2 x 32)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float2 g[5]",
+   "gram/addr_float2 g[li]",
+   "gram/addr_float2 g[s]"
+  ]
+ },
+ {
+  "opcode": 13225,
+  "meaning": "threadgroup load, 64-bit (4 x 16: half4)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half4 g[5]",
+   "gram/addr_half4 g[li]",
+   "gram/addr_half4 g[s]"
+  ]
+ },
+ {
+  "opcode": 14197,
+  "meaning": "threadgroup store, 64-bit (4 x 16: half4)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half4 g[l]=",
+   "gram/addr_half4 g[li]=",
+   "gram/addr_half4 g[s]="
+  ]
+ },
+ {
+  "opcode": 13201,
+  "meaning": "threadgroup load, 32-bit (2 x 16: half2)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half2 g[5]",
+   "gram/addr_half2 g[li]",
+   "gram/addr_half2 g[s]"
+  ]
+ },
+ {
+  "opcode": 14173,
+  "meaning": "threadgroup store, 32-bit (2 x 16: half2)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half2 g[l]=",
+   "gram/addr_half2 g[li]=",
+   "gram/addr_half2 g[s]="
+  ]
+ },
+ {
+  "opcode": 14161,
+  "meaning": "threadgroup store, 16-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_half g[l]=",
+   "gram/addr_half g[li]=",
+   "gram/addr_half g[s]="
+  ]
+ },
+ {
+  "opcode": 13250,
+  "meaning": "threadgroup load, 64-bit, register address (simdgroup_load of float from threadgroup)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/sgm2 simdgroup_load(tf)",
+   "site/fa_common:472",
+   "site/fa_common:506"
+  ]
+ },
+ {
+  "opcode": 14222,
+  "meaning": "threadgroup store, 64-bit, register address (simdgroup_store of float to threadgroup)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/sgm2 simdgroup_store(C,tf)",
+   "site/fa_common:341",
+   "site/fa_common:532"
+  ]
+ },
+ {
+  "opcode": 17339,
+  "meaning": "device store, 32-bit, 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float pa[5]=",
+   "gram/addr_uint pa[5]=",
+   "gram/mem_float pa[3]="
+  ]
+ },
+ {
+  "opcode": 17348,
+  "meaning": "device store, 64-bit, 64-bit register base + immediate byte offset",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float2 pa[5]=",
+   "gram/addr_uint2 pa[5]=",
+   "gram/addr_ulong pa[5]="
+  ]
+ },
+ {
+  "opcode": 17363,
+  "meaning": "device store, 128-bit, base + 16-bit register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/addr_float4 pa[s]=",
+   "gram/addr_float4 o[s]=",
+   "gram/addr_uint4 pa[s]="
+  ]
+ },
+ {
+  "opcode": 17297,
+  "meaning": "device store, 16-bit, uniform base + register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed oh=h*k+half(a)",
+   "gram/mixed oh=half(a*b+c)",
+   "gram/mixed oh=half(a)*h"
+  ]
+ },
+ {
+  "opcode": 11172,
+  "meaning": "compare a 16-bit register with an immediate into the predicate register r75",
+  "status": "confirmed",
+  "evidence": [
+   "gram/opu_short a<3",
+   "gram/opu_uchar a<3",
+   "gram/opu_ushort a<3"
+  ]
+ },
+ {
+  "opcode": 15341,
+  "meaning": "16-bit bitfield extract at offset 0, width 8 (narrowing to a char)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_bfloat_char",
+   "gram/cvt_bfloat_uchar",
+   "gram/cvt_float_char",
+   "site/mul_mm:2464",
+   "site/mul_mm:2994"
+  ]
+ },
+ {
+  "opcode": 17169,
+  "meaning": "16-bit shift right by a register or uniform amount (8/16-bit types; variable-offset bitfield extract)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_uchar a>>u",
+   "gram/opu_uchar a>>v",
+   "gram/opu_char extract_bits"
+  ]
+ },
+ {
+  "opcode": 10229,
+  "meaning": "f32 -> 16-bit integer convert (mode field: 3 signed, 2 unsigned)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_float_short",
+   "gram/cvt_float_ushort",
+   "gram/cvt_bfloat_short"
+  ]
+ },
+ {
+  "opcode": 11098,
+  "meaning": "integer add of an immediate, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u+3",
+   "gram/allu_uint u+3",
+   "gram/opu_int v+3"
+  ]
+ },
+ {
+  "opcode": 12614,
+  "meaning": "integer subtract of an immediate, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u-3",
+   "gram/allu_uint u-3",
+   "gram/opu_int v-3"
+  ]
+ },
+ {
+  "opcode": 16975,
+  "meaning": "arithmetic shift right by an immediate, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u>>3",
+   "gram/opu_int v>>3"
+  ]
+ },
+ {
+  "opcode": 3688,
+  "meaning": "f32 reciprocal, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_float 1/u",
+   "gram/opu_float 1/v",
+   "gram/opu_float a/v"
+  ]
+ },
+ {
+  "opcode": 11814,
+  "meaning": "integer multiply, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u*u",
+   "gram/allu_int u*v",
+   "gram/allu_int u*v+1"
+  ]
+ },
+ {
+  "opcode": 11106,
+  "meaning": "integer add, register + register, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u+v",
+   "gram/allu_int u*3",
+   "gram/allu_uint u*3"
+  ]
+ },
+ {
+  "opcode": 12616,
+  "meaning": "integer subtract, register - register, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u-v",
+   "gram/allu_uint u-v"
+  ]
+ },
+ {
+  "opcode": 460,
+  "meaning": "bitwise and with an immediate, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u&7",
+   "gram/allu_uint u&7",
+   "gram/allu_uint u%8"
+  ]
+ },
+ {
+  "opcode": 3344,
+  "meaning": "f32 multiply, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_float u*u",
+   "gram/allu_float u*v"
+  ]
+ },
+ {
+  "opcode": 11110,
+  "meaning": "rhadd, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int rhadd",
+   "gram/allu_uint rhadd",
+   "site/fa_common:135"
+  ]
+ },
+ {
+  "opcode": 11107,
+  "meaning": "64-bit bitfield extract, result to a uniform register (preamble)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_long extract_bits",
+   "site/fa_common:131",
+   "site/fa_common:132"
+  ]
+ },
+ {
+  "opcode": 11733,
+  "meaning": "64-bit add of a 16-bit register scaled by an immediate (address arithmetic: base + s * k)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/wide b+ulong(s)*2",
+   "review/i64loop v8"
+  ]
+ },
+ {
+  "opcode": 11068,
+  "meaning": "64-bit add: 64-bit register (or uniform) + sign-extended 32-bit register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/wide b+ulong(int(a))",
+   "site/dequantize.h:658"
+  ]
+ },
+ {
+  "opcode": 11725,
+  "meaning": "64-bit multiply-add: 32-bit register x 32-bit uniform + 64-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/wide a*u+b",
+   "gram/addr_uchar a[t*u+ix]",
+   "gram/addr_uchar (a+t*u)[s]"
+  ]
+ },
+ {
+  "opcode": 444,
+  "meaning": "bitwise and, register & uniform register (wide constants held in uniforms)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int a&0x3F0",
+   "gram/alu_uint a&0x3F0",
+   "gram/alu_long a&0x3F0"
+  ]
+ },
+ {
+  "opcode": 427,
+  "meaning": "16-bit bitwise and with an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a&0xF0",
+   "gram/alu_uchar a&0xF0",
+   "gram/alu_short insert_bits"
+  ]
+ },
+ {
+  "opcode": 415,
+  "meaning": "32-bit bitwise and with an 8-bit immediate (x & 31)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int insert_bits",
+   "gram/alu_int insert_bits",
+   "site/mul_mm:1604",
+   "site/mul_mm:2031"
+  ]
+ },
+ {
+  "opcode": 12716,
+  "meaning": "move a 16-bit immediate into a 16-bit register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u&0x3F0",
+   "gram/allu_uint u&0x3F0",
+   "gram/allu_short u&0x3F0"
+  ]
+ },
+ {
+  "opcode": 3329,
+  "meaning": "f32 multiply with a half source, result rounded to half (also half sqrt as x * rsqrt(x))",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed half(float(h)*a)",
+   "gram/alu_half sqrt",
+   "gram/opu_half sqrt(v)"
+  ]
+ },
+ {
+  "opcode": 3321,
+  "meaning": "f32 multiply of a half source by an immediate (x * 0.25f)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mixed float(h)*3",
+   "site/dequantize.h:542",
+   "site/dequantize.h:617"
+  ]
+ },
+ {
+  "opcode": 3316,
+  "meaning": "f32 multiply of a half source by a 32-bit register (d * sc[0])",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_half exp",
+   "gram/alu_half fast::exp",
+   "site/dequantize.h:444",
+   "site/dequantize.h:445"
+  ]
+ },
+ {
+  "opcode": 12603,
+  "meaning": "16-bit integer subtract of an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a-3",
+   "gram/alu_short a-3",
+   "gram/alu_uchar a-3"
+  ]
+ },
+ {
+  "opcode": 15359,
+  "meaning": "16-bit bitfield insert at offset 8, width 8 (packs two 8-bit lanes)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/vec_char2 -a",
+   "gram/vec_char2 a&b",
+   "gram/vec_char2 a*b+c"
+  ]
+ },
+ {
+  "opcode": 12416,
+  "meaning": "select between two immediates on a bit test of a 16-bit register, half or f32 result (immediates in 8-bit float encoding: #72 = 3.0, #84 = 5.0)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/bitsel_half (cb&8)?3:5",
+   "gram/bitsel_half (s&8)?-1.875:-0.125",
+   "gram/bitsel_float (cb&8)?3:5"
+  ]
+ },
+ {
+  "opcode": 12386,
+  "meaning": "select between two immediates on a bit test of a 32-bit register, half or f32 result",
+  "status": "confirmed",
+  "evidence": [
+   "gram/bitsel_half (q&8)?3:5",
+   "gram/bitsel_float (q&8)?3:5"
+  ]
+ },
+ {
+  "opcode": 12317,
+  "meaning": "select between two immediates on a bit test of a 16-bit register, 32-bit integer result",
+  "status": "confirmed",
+  "evidence": [
+   "gram/bitsel_int (cb&8)?3:5",
+   "gram/bitsel_uint (cb&8)?3:5"
+  ]
+ },
+ {
+  "opcode": 12287,
+  "meaning": "select between two immediates on a bit test of a 32-bit register, 32-bit integer result",
+  "status": "confirmed",
+  "evidence": [
+   "gram/bitsel_int (q&8)?3:5",
+   "gram/bitsel_uint (q&8)?3:5"
+  ]
+ },
+ {
+  "opcode": 12407,
+  "meaning": "compare a 16-bit register with an immediate (bit test); select between two immediates into a 16-bit register",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/bitsel_ushort (cb&8)?3:5",
+   "site/mul_mm:1602",
+   "site/mul_mm:2975"
+  ]
+ },
+ {
+  "opcode": 12377,
+  "meaning": "integer compare of a 32-bit register with an immediate; result 0/1 (or two immediates) in a 16-bit register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u&&v",
+   "gram/bitsel_ushort (q&8)?3:5",
+   "review/tp b1 u64lt_imm",
+   "site/fa_vec_common",
+   "site/mul_mv:819"
+  ]
+ },
+ {
+  "opcode": 12411,
+  "meaning": "16-bit compare with an immediate, then select (min/max/clamp)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_short clamp",
+   "gram/alu_short max(a,0)",
+   "gram/alu_short min(a,3)"
+  ]
+ },
+ {
+  "opcode": 11084,
+  "meaning": "sign-extend a 16-bit register to 32 bits",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_short_int",
+   "gram/cvt_short_uint"
+  ]
+ },
+ {
+  "opcode": 11074,
+  "meaning": "sign-extend a 16-bit register to 64 bits",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_short_long",
+   "gram/cvt_short_ulong"
+  ]
+ },
+ {
+  "opcode": 12590,
+  "meaning": "rotate by a register amount, 32-bit",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_int rotate(a,b)",
+   "gram/allu_int rotate(u,v)",
+   "gram/allu_uint rotate(u,v)"
+  ]
+ },
+ {
+  "opcode": 12577,
+  "meaning": "64-bit integer subtract, register - register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long a-b",
+   "gram/allu_long -u",
+   "gram/allu_ulong -u"
+  ]
+ },
+ {
+  "opcode": 12576,
+  "meaning": "64-bit integer subtract of an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long a-3",
+   "gram/alu_ulong a-3",
+   "gram/allu_long u-3"
+  ]
+ },
+ {
+  "opcode": 12573,
+  "meaning": "64-bit subtract from an immediate (imm - x, negate)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_long -a",
+   "gram/alu_long 3-a",
+   "gram/alu_ulong 3-a"
+  ]
+ },
+ {
+  "opcode": 12240,
+  "meaning": "64-bit compare into the predicate register (long loop counters against a uniform or register bound)",
+  "status": "confirmed",
+  "evidence": [
+   "review/i64loop v1",
+   "review/i64loop v2",
+   "review/ptr_more v4",
+   "gram/alu_long a<b"
+  ]
+ },
+ {
+  "opcode": 12236,
+  "meaning": "64-bit compare with an immediate into the predicate register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/opu_long a<3",
+   "gram/opu_ulong a<3"
+  ]
+ },
+ {
+  "opcode": 5659,
+  "meaning": "f32 compare of two registers into the predicate register (condition field: 1 <, 0 ==)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_float a<b",
+   "gram/alu_float a==b",
+   "gram/opu_float a<v"
+  ]
+ },
+ {
+  "opcode": 5664,
+  "meaning": "compare a 16-bit register or uniform with an immediate into the predicate",
+  "status": "confirmed",
+  "evidence": [
+   "gram/opu_half a<3",
+   "site/dummy",
+   "site/rope:178"
+  ]
+ },
+ {
+  "opcode": 10625,
+  "meaning": "f32 compare with an immediate, then select between two registers",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_float u<3?v:w",
+   "gram/alu_float a<3?b:c",
+   "site/rope:19",
+   "site/unary:169"
+  ]
+ },
+ {
+  "opcode": 12119,
+  "meaning": "16-bit bitwise not",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char ~a",
+   "gram/allu_char ~u",
+   "gram/allu_uchar ~u"
+  ]
+ },
+ {
+  "opcode": 14468,
+  "meaning": "part of a signed 32-bit remainder by a power of two (x % 16, x % 8)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_int u%8",
+   "gram/alu_int a%8",
+   "gram/opu_int v%8",
+   "site/mul_mm:1600",
+   "site/mul_mm:2016"
+  ]
+ },
+ {
+  "opcode": 14480,
+  "meaning": "part of a signed 16-bit remainder by a power of two",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a%8",
+   "gram/alu_short a%8",
+   "site/dequantize.h:603",
+   "site/dequantize.h:718"
+  ]
+ },
+ {
+  "opcode": 11759,
+  "meaning": "integer multiply-add: uniform x 32-bit register + 16-bit register (a*b/c index math)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_char a/3",
+   "gram/opu_char v/3",
+   "site/mul_mm:1597",
+   "site/mul_mm:2014"
+  ]
+ },
+ {
+  "opcode": 12357,
+  "meaning": "compare an immediate with a 32-bit register; two-immediate result (32-bit unsigned division by a uniform)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_uint a%b",
+   "gram/alu_uint a/b",
+   "gram/opu_uint a/v",
+   "site/fa_aux:214",
+   "site/unary:48"
+  ]
+ },
+ {
+  "opcode": 12362,
+  "meaning": "compare an immediate with a 32-bit register; select between two 16-bit registers (32-bit unsigned division by a uniform)",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/alu_uint a%b",
+   "gram/alu_uint a/b",
+   "gram/opu_uint a/v",
+   "site/fa_aux:214",
+   "site/unary:48"
+  ]
+ },
+ {
+  "opcode": 11072,
+  "meaning": "64-bit product of two 32-bit registers (32-bit unsigned division by a uniform: high part)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_uint a%b",
+   "gram/alu_uint a/b",
+   "gram/opu_uint a/v",
+   "site/fa_aux:214",
+   "site/unary:48"
+  ]
+ },
+ {
+  "opcode": 12417,
+  "meaning": "compare a 16-bit register with a 32-bit register; two-immediate result (16-bit division by a register)",
+  "status": "confirmed",
+  "evidence": [
+   "ablate/12338 also removes it",
+   "gram/alu_ushort a%b",
+   "gram/alu_ushort a/b",
+   "site/quantize:437",
+   "site/quantize:448"
+  ]
+ },
+ {
+  "opcode": 12234,
+  "meaning": "integer compare of a 32-bit register with an immediate, combined with a 16-bit condition, into the predicate",
+  "status": "confirmed",
+  "evidence": [
+   "form: P = cmp(R32, imm) & R16",
+   "gram/alu_long a%8",
+   "gram/alu_long a/3",
+   "gram/alu_ulong a/3",
+   "site/MPP matmul",
+   "site/fa_vec_common"
+  ]
+ },
+ {
+  "opcode": 12582,
+  "meaning": "part of the 64-bit division expansion (64-bit product of 32-bit registers)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_ulong a%b",
+   "gram/alu_ulong a/b",
+   "site/mul_mv:2970"
+  ]
+ },
+ {
+  "opcode": 12413,
+  "meaning": "compare a 16-bit register with an immediate; select a 16-bit register or an immediate (64-bit division sequence)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_long u/3",
+   "gram/opu_long v/3",
+   "site/mul_mv:2970"
+  ]
+ },
+ {
+  "opcode": 12299,
+  "meaning": "integer compare of a 32-bit register with a uniform; select a 32-bit register or an immediate",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/simd_int simd_product",
+   "site/mul_mv:753"
+  ]
+ },
+ {
+  "opcode": 12594,
+  "meaning": "integer subtract of an immediate: 32-bit result = ext16(register) - immediate (dequantize.h:431 j-4)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/simd_int simd_product",
+   "site/dequantize.h",
+   "gpu/est16 h_imm16 host, immediates 1/4/8/15 exact",
+   "report/report-m5-est16-20261207"
+  ]
+ },
+ {
+  "opcode": 12319,
+  "meaning": "integer compare of a 16-bit register or uniform with an immediate; select a 32-bit register or uniform (nested ternaries on uniforms)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_ulong subsat",
+   "gram/opu_ulong subsat",
+   "site/quantize:182"
+  ]
+ },
+ {
+  "opcode": 12298,
+  "meaning": "integer compare of a 32-bit register with a uniform; select an immediate or a 32-bit register (division correction, pointer select)",
+  "status": "confirmed",
+  "evidence": [
+   "form R32 = cmp(R32,U) ? imm : R32",
+   "gram/cvt_float_ulong",
+   "site/fa_vec_common:162",
+   "site/unary:48"
+  ]
+ },
+ {
+  "opcode": 12578,
+  "meaning": "part of the 64-bit division expansion (64-bit register x 32-bit). Earlier label \"f32 -> int64 convert\" was wrong",
+  "status": "confirmed",
+  "evidence": [
+   "gram/cvt_float_long",
+   "site/quantize:24",
+   "site/quantize:25"
+  ]
+ },
+ {
+  "opcode": 12397,
+  "meaning": "integer compare of a 32-bit register with a 16-bit register; result two immediates in a 16-bit register (carry/borrow in 64-bit and division sequences)",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/cvt_uchar_long +1",
+   "gram/cvt_uchar_ulong +1",
+   "site/mul_mv:2360",
+   "site/ssm:133"
+  ]
+ },
+ {
+  "opcode": 11726,
+  "meaning": "part of a 64-bit multiply-high (uniform x 32-bit + 32-bit -> 64-bit)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_ulong mulhi",
+   "gram/alu_ulong mulhi",
+   "site/fa_common:61",
+   "site/fa_common:644"
+  ]
+ },
+ {
+  "opcode": 15321,
+  "meaning": "part of a 64-bit shift by a register amount",
+  "status": "confirmed",
+  "evidence": [
+   "gram/allu_long u<<v",
+   "gram/alu_long a<<b",
+   "site/quantize:15",
+   "site/quantize:16"
+  ]
+ },
+ {
+  "opcode": 12378,
+  "meaning": "integer compare of a 32-bit register with an immediate, and-ed with a 16-bit value (a == k && b)",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/allu_int u&&v",
+   "gram/opu_int a&&v",
+   "site/quantize:15",
+   "site/quantize:16"
+  ]
+ },
+ {
+  "opcode": 10742,
+  "meaning": "f16 compare (against immediate, register or uniform) selecting one of two immediates into a 16-bit register; cond #0 ==, #1 <, #2 >, #4 !=, #5 >=, #6 <=",
+  "status": "confirmed",
+  "evidence": [
+   "gram/opu_int a&&v",
+   "gram/opu_uint a&&v",
+   "site/fa_aux:237",
+   "site/mul_mm",
+   "gpu/est16 probe c_hz emits it; all 8 cond codes exact incl. NaN/inf/denormal",
+   "report/report-m5-est16-20261207"
+  ]
+ },
+ {
+  "opcode": 12391,
+  "meaning": "integer compare of a 32-bit register with a 32-bit register (or uniform); select a 16-bit register or an immediate (bounds-checked tensor element)",
+  "status": "confirmed",
+  "evidence": [
+   "form R16 = cmp(R32,R32) ? R16 : imm",
+   "gram/cvt_uint_bfloat",
+   "site/MPP run",
+   "site/mul_mm:154 cT.store"
+  ]
+ },
+ {
+  "opcode": 12388,
+  "meaning": "integer compare of a 32-bit register with a uniform; select an immediate or a 16-bit register (cond ? 1 : 0 chains)",
+  "status": "confirmed",
+  "evidence": [
+   "form",
+   "gram/cvt_uint_bfloat",
+   "site/fa_aux:219"
+  ]
+ },
+ {
+  "opcode": 12436,
+  "meaning": "compare a 16-bit register with a uniform (bit test, x & 0x8000); two-immediate 16-bit result. Not isnan",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_half isnan",
+   "gram/opu_half isnan(v)",
+   "site/dequantize.h:635",
+   "site/mul_mv:2648"
+  ]
+ },
+ {
+  "opcode": 1298,
+  "meaning": "exp2 with a half result (half exp)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_half exp",
+   "gram/alu_half fast::exp",
+   "gram/alu_half powr",
+   "site/fa_tensor:212"
+  ]
+ },
+ {
+  "opcode": 3968,
+  "meaning": "part of f32 sin/cos (32-bit register in and out)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_half cos",
+   "gram/alu_half sin",
+   "site/rope:26",
+   "site/rope:27"
+  ]
+ },
+ {
+  "opcode": 10606,
+  "meaning": "part of the f32 sin/cos range reduction (uniform constant operand)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_float cos",
+   "gram/alu_float sin",
+   "site/rope:26",
+   "site/rope:27"
+  ]
+ },
+ {
+  "opcode": 10615,
+  "meaning": "part of f32 sin",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_float sin",
+   "gram/opu_float sin(v)",
+   "site/rope:27"
+  ]
+ },
+ {
+  "opcode": 10616,
+  "meaning": "part of f32 cos",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_float cos",
+   "gram/opu_float cos(v)",
+   "site/rope:26"
+  ]
+ },
+ {
+  "opcode": 3824,
+  "meaning": "f32 ceil",
+  "status": "confirmed",
+  "evidence": [
+   "gram/alu_float ceil",
+   "site/rope (yarn corr dims)"
+  ]
+ },
+ {
+  "opcode": 17012,
+  "meaning": "simd_max, half",
+  "status": "confirmed",
+  "evidence": [
+   "gram/simd_half simd_max",
+   "site/fa_aux:238",
+   "site/fa_vec_common:285"
+  ]
+ },
+ {
+  "opcode": 17020,
+  "meaning": "simd_min, half",
+  "status": "confirmed",
+  "evidence": [
+   "gram/simd_half simd_min",
+   "site/fa_aux:237"
+  ]
+ },
+ {
+  "opcode": 2882,
+  "meaning": "simdgroup_matrix 8x8 multiply, half x float -> half or float, first",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "gram/sgm2 v2"
+  ]
+ },
+ {
+  "opcode": 11789,
+  "meaning": "integer multiply of a 16-bit register by an immediate, 16-bit result",
+  "status": "confirmed",
+  "evidence": [
+   "gram/mem_float a[(t*7)&255]",
+   "site/mul_mm:2438"
+  ]
+ },
+ {
+  "opcode": 17306,
+  "meaning": "device store, 32-bit (4 x 8, char4), 64-bit register base + register index",
+  "status": "confirmed",
+  "evidence": [
+   "gram/ctab uchar4 store",
+   "site/mul_mm:1098",
+   "site/mul_mm:1118"
+  ]
+ },
+ {
+  "opcode": 860,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, half x half -> half",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2881,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, half x float -> half",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2880,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, half x float -> float",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2870,
+  "meaning": "simdgroup_matrix 8x8 multiply, float x half -> half or float, first",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types",
+   "gram/sgm2 v3"
+  ]
+ },
+ {
+  "opcode": 2869,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, float x half -> half",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2868,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, float x half -> float (flash attention S x V)",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2865,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, float x float -> half",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2926,
+  "meaning": "simdgroup_matrix 8x8 multiply, bfloat x bfloat -> half or float, first",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2925,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, bfloat x bfloat -> half",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 2924,
+  "meaning": "simdgroup_matrix 8x8 multiply-accumulate, bfloat x bfloat -> float",
+  "status": "confirmed",
+  "evidence": [
+   "review/sgm_types"
+  ]
+ },
+ {
+  "opcode": 12946,
+  "meaning": "stack (private array) load, 32-bit, computed address with a 32-bit index register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_float_64 v1",
+   "gram/stk_uint_64 v1",
+   "gram/stk_float_64 v6",
+   "review/stk_store v1"
+  ]
+ },
+ {
+  "opcode": 12944,
+  "meaning": "stack (private array) load, 16-bit, computed address with a 16-bit index register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_half_64 v2",
+   "gram/stk_ushort_64 v2",
+   "gram/stk_uchar_64 v5",
+   "review/stk_store v5"
+  ]
+ },
+ {
+  "opcode": 12943,
+  "meaning": "stack (private array) load, 16-bit, computed address with a 32-bit index register",
+  "status": "confirmed",
+  "evidence": [
+   "review/stk_store v4",
+   "gram/stk uchar x[64]"
+  ]
+ },
+ {
+  "opcode": 17685,
+  "meaning": "stack (private array) store, 32-bit, computed address with a 16-bit index register",
+  "status": "confirmed",
+  "evidence": [
+   "review/stk_store v1",
+   "review/stk_store v2",
+   "review/stk_store v3"
+  ]
+ },
+ {
+  "opcode": 17684,
+  "meaning": "stack (private array) store, 32-bit, computed address with a 32-bit index register",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_float_64 v3",
+   "gram/stk_float_64 v4",
+   "gram/stk_uint_64 v3"
+  ]
+ },
+ {
+  "opcode": 17682,
+  "meaning": "stack (private array) store, 16-bit, computed address with a 16-bit index register",
+  "status": "likely",
+  "evidence": [
+   "review/stk_store v4"
+  ]
+ },
+ {
+  "opcode": 17681,
+  "meaning": "stack (private array) store, 16-bit, computed address with a 32-bit index register",
+  "status": "likely",
+  "evidence": [
+   "review/stk_store v5"
+  ]
+ },
+ {
+  "opcode": 17702,
+  "meaning": "stack (private array) load, 128-bit, immediate offset (vectorised reads of a large private array)",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_float_128",
+   "gram/stk_uint_128",
+   "gram/stk_float4_64"
+  ]
+ },
+ {
+  "opcode": 619,
+  "meaning": "stack store (spill, slot-addressed), 16-bit: the 16-bit twin of 615",
+  "status": "confirmed",
+  "evidence": [
+   "review/stk_store v4",
+   "review/stk_store v5"
+  ]
+ },
+ {
+  "opcode": 14983,
+  "meaning": "slot load into a 16-bit register (stack fill or uniform read): the 16-bit twin of 14982",
+  "status": "confirmed",
+  "evidence": [
+   "gram/stk_half_64 v4",
+   "gram/stk_ushort_64 v4",
+   "gram/stk_half_128 v4"
+  ]
+ },
+ {
+  "opcode": 15314,
+  "meaning": "bitfield deposit: (x & mask(width)) << offset, 16-bit source into 32 bits (fields: offset, width)",
+  "status": "confirmed",
+  "evidence": [
+   "review/bf_more v5",
+   "review/bf_more v6"
+  ]
+ },
+ {
+  "opcode": 17167,
+  "meaning": "bitfield extract from a 32-bit source at an offset held in a 16-bit register (width immediate)",
+  "status": "confirmed",
+  "evidence": [
+   "review/bf_more v7",
+   "review/bf_more v9"
+  ]
+ },
+ {
+  "opcode": 17192,
+  "meaning": "bitfield extract from a 32-bit source into a 16-bit register, immediate offset and width",
+  "status": "confirmed",
+  "evidence": [
+   "review/bf_more v2",
+   "review/bf_more2 v1",
+   "review/bf_more2 v3"
+  ]
+ },
+ {
+  "opcode": 17193,
+  "meaning": "bitfield extract from a 32-bit source into a 16-bit register at an offset held in a 32-bit register",
+  "status": "likely",
+  "evidence": [
+   "review/bf_more v10"
+  ]
+ },
+ {
+  "opcode": 13548,
+  "meaning": "matrix-unit left-operand load from device, 16-bit, bounds-checked (tensor with dynamic extents)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v1",
+   "review/mm_dyn v2",
+   "review/mm_dyn v7"
+  ]
+ },
+ {
+  "opcode": 13583,
+  "meaning": "matrix-unit operand load from device, f32 (in-bounds tile)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_f32 v1",
+   "review/mm_f32 v2",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 13584,
+  "meaning": "matrix-unit operand load from device, f32, bounds-checked (dynamic extents)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_f32 v1",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 13227,
+  "meaning": "matrix-unit right-operand load from threadgroup memory, 16-bit, dynamic extents (the bounds-checked form of 13226)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v2",
+   "review/mm_dyn v7",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 17361,
+  "meaning": "matrix-unit result (cooperative tensor) store to device memory, f32",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v3",
+   "review/mm_dyn v4",
+   "review/mm_dyn v7",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 17362,
+  "meaning": "matrix-unit result store to device memory, f32, bounds-checked part (dynamic extents)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v3",
+   "review/mm_dyn v7",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 14246,
+  "meaning": "matrix-unit result store to threadgroup memory, f32, all elements (destination extents known to cover the tile)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v5",
+   "review/mmconf tg_dyn (in-bounds path)",
+   "review/mmconf tg_static (only 14246 added)"
+  ]
+ },
+ {
+  "opcode": 14247,
+  "meaning": "matrix-unit result store to threadgroup memory, f32, masked (element mask from a valid-element count); used when the destination may be smaller than the tile",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_f32 v4",
+   "review/mmconf tg_dyn (with 637)",
+   "review/mmconf tg_small (with 634)"
+  ]
+ },
+ {
+  "opcode": 637,
+  "meaning": "valid-element count for a bounds-checked tensor access: position (32-bit register) against an extent in a uniform register, 16-bit result",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_dyn v2",
+   "review/mm_dyn v3",
+   "review/mm_dyn v7",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 646,
+  "meaning": "valid-element count for a bounds-checked tensor access, position in a 16-bit register (637 is the 32-bit-position form); extent in a uniform or register",
+  "status": "confirmed",
+  "evidence": [
+   "prod dummy_kernel",
+   "prod kernel_mul_mm_q8_0_f32",
+   "review/mm646 (dummy_kernel + 5 variants: position operand always 16-bit, 637 always 32-bit)",
+   "review/mm_dyn v7",
+   "review/mm_f32 v3"
+  ]
+ },
+ {
+  "opcode": 634,
+  "meaning": "4-bit valid-element mask: bit k (k=0..3) = [0 <= x - a + k < e], x a signed 32-bit register (the 32-bit-source sibling of 643, which reads a 16-bit half; encodings differ only in bit 82; the extension modifier has no effect), a and e 8-bit immediates (not a count); earlier ledger reading: valid-element count for a tensor access against an immediate (compile-time) extent, 16-bit result",
+  "status": "confirmed",
+  "evidence": [
+   "review/mm_f32 v4",
+   "review/mmconf dev_small (static extents 20x12 -> #20 immediate)",
+   "review/mmconf tg_small",
+   "gpu/est16 h_imm16 host with 32-bit load (13519->13555), 21 immediate pairs x 1024 signed 32-bit inputs, all match; 643 on same inputs reads low 16 bits",
+   "report/report-m5-est16-20261207"
+  ]
+ },
+ {
+  "opcode": 5692,
+  "meaning": "MXU 16x16x16 multiply with an f32 left operand, first K chunk (no accumulate; pairs with 5691 as 5698 pairs with 5697)",
+  "status": "confirmed",
+  "evidence": [
+   "review/mmconf f32A_rel",
+   "review/mmconf f32A_rel_dyn"
+  ]
+ },
+ {
+  "opcode": 14249,
+  "meaning": "matrix-unit result store to threadgroup memory through a computed address register (any slice of a threadgroup tensor, constant or runtime offset), all elements; 14246 is the unsliced form",
+  "status": "confirmed",
+  "evidence": [
+   "review/mmconf3 st_pos16tg",
+   "review/mmconf4 tg_dyn_const",
+   "review/mmconf4 tg_dyn_reg",
+   "review/mmconf4 tg_full_const",
+   "review/mmconf4 tg_full_reg"
+  ]
+ },
+ {
+  "opcode": 14250,
+  "meaning": "matrix-unit result store to threadgroup memory through a computed address register, masked by a valid-element count (only with dynamic destination extents); 14247 is the unsliced form",
+  "status": "confirmed",
+  "evidence": [
+   "review/mmconf3 st_pos16tg",
+   "review/mmconf4 tg_dyn_const",
+   "review/mmconf4 tg_dyn_reg",
+   "review/mmconf4 tg_full_* (absent)"
+  ]
+ },
+ {
+  "opcode": 13535,
+  "evidence": [
+   "ablate/fa transposed->non-transposed: 48->80",
+   "site/fa_common:512-514"
+  ],
+  "meaning": "device load, 32-bit (two 16-bit elements), 64-bit register base + immediate offset in 16-byte units; the non-transposed simdgroup_load of half rows with a constant stride (FA V tile)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11071,
+  "evidence": [
+   "ablate/qh[ib32] unchanged (inconclusive)",
+   "site/dequantize.h:591",
+   "site/dequantize.h:632",
+   "gpu/est16 archive patch: sign-extend model exact (#8), zero-extend without #8",
+   "ablate/real-flow iq3 dequant v3_s wrapper produces it",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "64-bit add: 32-bit register, sign-extended when the source modifier has the #8 bit (all production instances), plus a 64-bit register; 32-bit operand first. Byte-array indexing from a computed block pointer",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11075,
+  "evidence": [
+   "site/dequantize.h:396",
+   "site/mul_mv_mma:570",
+   "gpu/est16 transplant into equal-length host, exact match",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "64-bit add: 16-bit register (extension by source modifier; production sign-extended) plus a 64-bit register",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11737,
+  "evidence": [
+   "site/mul_mm:1948",
+   "site/mul_mm:2016",
+   "site/mul_mm:2019",
+   "probe/tp_b5 madd16u: a + (ulong)l*n -> 11737 r426(16-bit) x k5 + k5"
+  ],
+  "meaning": "64-bit integer multiply-add: (16- or 32-bit register, zero-extended) x uniform + 64-bit addend (register pair or uniform); pointer + index x stride",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11741,
+  "evidence": [
+   "site/mul_mm:2414",
+   "gpu/est16 transplant, exact match",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "64-bit multiply-add: 16-bit register (extension by modifier) x low 16 bits of a uniform (zero-extended) + 64-bit register, full product; operand order register, uniform, addend (11737 uses the full 32-bit uniform)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12239,
+  "evidence": [
+   "ablate/12239: removing \"&& r1 < ne11\" removes it",
+   "site/mul_mm:1623",
+   "site/mul_mv:819",
+   "site/mul_mv_mma:105"
+  ],
+  "meaning": "integer compare of a 32-bit register with a uniform, combined (and) with a 16-bit condition, into the predicate (a < U && c)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12238,
+  "evidence": [
+   "review/tp b4 rope_rng",
+   "site/rope:188"
+  ],
+  "meaning": "integer compare of a 32-bit register with a uniform, combined with a 16-bit condition, into the predicate (operand-order variant of 12239)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12235,
+  "evidence": [
+   "site/rope:201",
+   "gpu/est16 host p_k4, truth table exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "predicate <- (32-bit register cond immediate) ? (16-bit register != 0) : (imm8 != 0); imm8 = 0 makes it an AND (rope:201)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12246,
+  "evidence": [
+   "ablate/12246: \"tx == 0\" -> true removes it",
+   "site/fa_tensor:182",
+   "site/mul_mv:818"
+  ],
+  "meaning": "compare a 16-bit register with an immediate, combined with a 16-bit condition, into the predicate",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12247,
+  "evidence": [
+   "review/tp b4 rope_sec",
+   "site/fa_vec_common:625",
+   "site/rope:201"
+  ],
+  "meaning": "compare a 16-bit register with a 16-bit register or immediate, combined with a 16-bit condition, into the predicate",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11178,
+  "evidence": [
+   "review/tp b4 loop256_i",
+   "site/mul_mm:1938",
+   "site/mul_mm:1998"
+  ],
+  "meaning": "compare a 32-bit register with an immediate wider than 8 bits into the predicate",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11181,
+  "evidence": [
+   "review/tp b4 loop256_s",
+   "site/mul_mv_mma:91"
+  ],
+  "meaning": "compare a 16-bit register with an immediate wider than 8 bits into the predicate",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12393,
+  "evidence": [
+   "ablate/12393: 16->0",
+   "site/mul_mm:118"
+  ],
+  "meaning": "integer compare of a 32-bit register with a uniform; select a 16-bit register or zero ((k < K) ? v : 0)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12338,
+  "evidence": [
+   "ablate/12338: 1->0",
+   "site/quantize:437"
+  ],
+  "meaning": "compare two 16-bit registers; select a 32-bit register (16-bit division by a register: tiitg/tptg.x)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12310,
+  "evidence": [
+   "ablate/12310: 1->0",
+   "site/quantize:448"
+  ],
+  "meaning": "compare a 32-bit register with a 16-bit register; select among 32-bit registers (16-bit remainder by a register: tiitg%tptg.x)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11088,
+  "evidence": [
+   "ablate/11088: 1->0",
+   "site/mul_mv_mma:558"
+  ],
+  "meaning": "16-bit result = immediate + shifted 32-bit register (4*g + c)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 13579,
+  "evidence": [
+   "ablate/13579: two fields -> 13561",
+   "site/fa_vec_common:635",
+   "site/mul_mm:1993"
+  ],
+  "meaning": "device/constant load, 96-bit (3 x 32-bit), 64-bit register base + immediate (struct fields loaded together)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 13573,
+  "evidence": [
+   "review/tp b4 ld96_dev",
+   "site/dequantize.h:714"
+  ],
+  "meaning": "device load, 96-bit (3 x 32-bit), base + register index",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11758,
+  "evidence": [
+   "ablate/11758b: 2->1",
+   "site/fa_vec_common:60",
+   "site/gated_delta_net:321"
+  ],
+  "meaning": "integer multiply-add: uniform x 32-bit register + 16-bit register (index x stride + offset)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11761,
+  "evidence": [
+   "review/tp b1 imad16",
+   "site/quantize:13",
+   "site/unary:48"
+  ],
+  "meaning": "integer multiply-add: 32-bit register x 16-bit register + 16-bit register (thread index)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11767,
+  "evidence": [
+   "review/tp b4 imad_a, imad_b",
+   "site/quantize:174",
+   "site/unary:41"
+  ],
+  "meaning": "integer multiply-add: 16-bit register x 32-bit register + 16-bit register (tgpig.x*ntg.x + tpitg.x)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11766,
+  "evidence": [
+   "ablate/12338: 1->0",
+   "site/quantize:437"
+  ],
+  "meaning": "integer multiply-add with 16-bit multiplicands and a 32-bit addend",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11754,
+  "evidence": [
+   "review/tp b4 imad66",
+   "site/mul_mm:1907"
+  ],
+  "meaning": "integer multiply-add: 16-bit register x immediate + 32-bit register",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11765,
+  "evidence": [
+   "ablate/11765: 1->0",
+   "site/gated_delta_net:113"
+  ],
+  "meaning": "integer multiply of a register by a uniform (no addend)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12595,
+  "evidence": [
+   "ablate/12595: 2->1",
+   "site/fa_common:61",
+   "site/fa_vec_common:162",
+   "site/quantize:437",
+   "gpu/est16 transplant, exact match (multiply models fail)",
+   "probe b.metal: (uint)ushort - uniform emits 12595",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "integer subtract: 32-bit result = ext16(register) - 32-bit register or uniform (not a multiply)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 14206,
+  "evidence": [
+   "review/tp b4 tg_scalar",
+   "site/mul_mm:1111",
+   "site/mul_mm:2986"
+  ],
+  "meaning": "threadgroup store, 32-bit, immediate address (a scalar threadgroup variable)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 10629,
+  "evidence": [
+   "review/tp b1 fsel0",
+   "site/fa_aux:387",
+   "site/fa_common:638",
+   "site/fa_tensor:262"
+  ],
+  "meaning": "f32 compare with zero, then select zero or a register (x == 0 ? 0 : y)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 10746,
+  "evidence": [
+   "ablate/10746: 1->0",
+   "site/fa_aux:241"
+  ],
+  "meaning": "f16 compare of two registers with zero, and-ed (a == 0 && b == 0), 16-bit result",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 5669,
+  "evidence": [
+   "ablate/5669: 1->0",
+   "site/fa_vec_common:285"
+  ],
+  "meaning": "f16 compare of a 16-bit register with a uniform into the predicate (simd_max(...) > -MAXHALF)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 10732,
+  "evidence": [
+   "ablate/10732: 1->0 (q2 variant)",
+   "site/fa_vec_common:285"
+  ],
+  "meaning": "f16 compare-and-select of a 16-bit register against a 32-bit register holding -MAXHALF",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 10583,
+  "evidence": [
+   "ablate/10732: 1->0 (q2 variant)",
+   "site/fa_vec_common:285"
+  ],
+  "meaning": "f16 compare of two 16-bit registers combined with a 16-bit condition into a predicate",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 3504,
+  "evidence": [
+   "review/tp b4 powu",
+   "site/rope:223"
+  ],
+  "meaning": "f32 fused multiply-add with a uniform multiplicand (U x a + b), from pow(uniform, x)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 3120,
+  "evidence": [
+   "ablate/3120: 1->0",
+   "site/rope:8"
+  ],
+  "meaning": "f32 min with a uniform operand (min(1.0f, x) with the constant in a uniform)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12717,
+  "evidence": [
+   "site/fa_common:131 preamble",
+   "descriptor: num_defs 0 + STORE flag (0x100000), same as the 12 confirmed uniform-destination preamble ops (11098, 11106, 11814, 3344, ...)",
+   "gpu/est16 production mul_mm_q8_0 host, uniform index from MCExpr (e16/dec3.py), immediates 1..127 exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "move an immediate into a 16-bit uniform register (main-program per-threadgroup uniform; uniform counterpart of 12716)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11111,
+  "evidence": [
+   "ablate/ikv2 division: unchanged, so not that division",
+   "site/fa_common:131 preamble",
+   "descriptor: num_defs 0 + STORE flag (0x100000), same as the 12 confirmed uniform-destination preamble ops (11098, 11106, 11814, 3344, ...)",
+   "gpu/est16 production mul_mm_q8_0 host, (rb + N) mod 65536 exact incl. wraparound; or/max/sub rejected",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "16-bit integer add into a 16-bit uniform register (register + register or uniform; wraps at 16 bits)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 15368,
+  "evidence": [
+   "site/fa_common:131 preamble",
+   "descriptor: num_defs 0 + STORE flag (0x100000), same as the 12 confirmed uniform-destination preamble ops (11098, 11106, 11814, 3344, ...)",
+   "gpu/est16 production mul_mm_q8_0 host, 56/56 (A,B,W) combinations exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "bitfield insert into a uniform register: (A & ~(m<<B)) | ((src & m) << B), m = 2^W - 1; A, B, W immediates (W field 0 = 32, B >= 32 leaves A); production = src << 13",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12043,
+  "evidence": [
+   "ablate/12043: unchanged",
+   "site/unary:298",
+   "descriptor: num_defs 0 + STORE flag (0x100000), same as the 12 confirmed uniform-destination preamble ops (11098, 11106, 11814, 3344, ...)",
+   "gpu/est16 preamble host u_add, immediates 0..129 exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "uniform register <- register x register - immediate (32-bit, low half)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12110,
+  "evidence": [
+   "site/dummy (MPP)",
+   "descriptor: num_defs 0 + STORE flag (0x100000), same as the 12 confirmed uniform-destination preamble ops (11098, 11106, 11814, 3344, ...)",
+   "gpu/est16 probe u_cvt emits it; GPU run signed/unsigned exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "convert 32-bit integer to f32 into a uniform register; type field #5 signed, #4 unsigned",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 17883,
+  "evidence": [
+   "site/dummy (MPP)",
+   "gpu/est16 one-bit change from 14499 in host m_orn, 128/128 on 4 seeds; control 14499 = r | ~u",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "32-bit <- 16-bit register XOR NOT uniform (xnor, r ^ ~u); +2 sibling of 17881 like 444->446 and 14497->14499",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 643,
+  "evidence": [
+   "site/dummy store",
+   "site/fa_tensor:161",
+   "gpu/est16 h_imm16 host, 21 immediate pairs x 2 modifiers, 512/512 each",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "4-bit valid-element mask: bit k (k=0..3) = [0 <= x - a + k < e], x a 16-bit register (extension by modifier), a and e 8-bit immediates (not a count); used by the following MPP f32 store",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12385,
+  "evidence": [
+   "site/dummy (MPP)",
+   "gpu/est16 compact host w_k8, all conds exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "32-bit register compared with an immediate, selecting an immediate or a 16-bit register into a 16-bit register (same as 12378); cond #8/#12 ==, #9 u<, #10 u>, #13 s<, #14 s>, #15 bit test (x & imm != 0)",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 11791,
+  "evidence": [
+   "ablate/11791: unchanged",
+   "site/gated_delta_net:324",
+   "site/gated_delta_net:334",
+   "gpu/est16 probe g.metal emits it; immediate patched to 0/72/76/80/96, read addresses exact",
+   "report/report-m5-est16-20261207"
+  ],
+  "meaning": "16-bit result = 16-bit register x immediate + uniform (threadgroup 2-D array address: row index x row bytes + array base); 11789 is register x imm + imm",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 13537,
+  "evidence": [
+   "site/mul_mv:1602",
+   "site/mul_mv:1606",
+   "debug-line + byte offsets: +16/+80 (q1[0],q2[0]) vs +18/+82 (q1[1],q2[1])",
+   "consumers r473/r474/r476/r478/r479 read with no writer"
+  ],
+  "meaning": "device load, 16-bit element (q1[1]/q2[1] of q4_K, 2 bytes after the 13519/13525 load of q1[0]/q2[0]), #18/#82, base+index; destination named in a separate register view (r1109..r1115) that consumers read through 16-bit high-half names with no other writer",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 13543,
+  "evidence": [
+   "site/mul_mv:1602",
+   "site/mul_mv:1606",
+   "debug-line + byte offsets: +16/+80 (q1[0],q2[0]) vs +18/+82 (q1[1],q2[1])",
+   "consumers r473/r474/r476/r478/r479 read with no writer"
+  ],
+  "meaning": "device load, 16-bit element (q1[1]/q2[1] of q4_K, 2 bytes after the 13519/13525 load of q1[0]/q2[0]), #18/#82, base only; destination named in a separate register view (r1109..r1115) that consumers read through 16-bit high-half names with no other writer",
+  "status": "confirmed"
+ },
+ {
+  "opcode": 12965,
+  "evidence": [
+   "r057g g16/k12-k15, g32/k8-k15 (spills at the 124-register cap)",
+   "site/mul_mm:3040"
+  ],
+  "meaning": "stack load, 128-bit (spill reload); pairs with 17703, the 128-bit stack store",
+  "status": "confirmed"
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "id": "20261130-0004",
+ "item": "op/fma",
+ "family": "arith",
+ "target": "instruction",
+ "hypothesis": "fma adds one instruction (or a short sequence) to the base",
+ "how": "base: o[t] = x; v1: o[t] = fma(x, y, 1.0f); v2 (operands only): o[t] = fma(y, x, 2.0f)",
+ "time": "2026-11-30T01:08:08",
+ "env": {
+  "free_gb": 76.7,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.12,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 96,
+   "body_bytes": 88,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 384,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "d7bac7523ec7"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 118,
+   "body_bytes": 110,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302180210c04100800000002900070a2020a30238016000300600800f000302010610400e000000",
+   "body_sha1": "666901defdcd"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 118,
+   "body_bytes": 110,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 456,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302180210c04100800000002900071a2020a30238006100000600800f000302010610400e000000",
+   "body_sha1": "612900a85ca1"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.848,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 66,
+     "base": "",
+     "variant_at": 66,
+     "variant": "1040 2f08 0302 1802"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2900 070a 2020 a302 3801 6000 3006 0080"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 104,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.848,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 66,
+     "base": "",
+     "variant_at": 66,
+     "variant": "1040 2f08 0302 1802"
+    },
+    {
+     "op": "insert",
+     "base_at": 74,
+     "base": "",
+     "variant_at": 82,
+     "variant": "2900 071a 2020 a302 3800 6100 0006 0080"
+    },
+    {
+     "op": "replace",
+     "base_at": 80,
+     "base": "10c0 0020",
+     "variant_at": 104,
+     "variant": "1040"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     384,
+     456
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 88 -> 110 bytes, 3 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 88 -> 110 bytes, 3 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

@@ -1,0 +1,121 @@
+{
+ "id": "20261130-0113",
+ "item": "atomic/xor",
+ "family": "memory",
+ "target": "instruction",
+ "hypothesis": "a device atomic xor",
+ "how": "base: plain store; v1: atomic_fetch_xor_explicit relaxed; v2 (other address)",
+ "time": "2026-11-30T07:01:17",
+ "env": {
+  "free_gb": 77.5,
+  "swap": "total = 5120.00M  used = 3493.69M  free = 1626.31M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.11,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 82,
+   "body_bytes": 18,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 392,
+   "body_hex": "1ca0100604010f000302012610400e000000",
+   "body_sha1": "e158e2266a87"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 102,
+   "body_bytes": 38,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 396,
+   "body_hex": "0ca01006230407803030a302c4811cff0200020000000f000300200e0cc0800200100e000000",
+   "body_sha1": "a6870d5398d7"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 114,
+   "body_bytes": 50,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 396,
+   "body_hex": "0ca01006270504182d00a30220002100230007803030a302c4811cff0200020000000f000300200e0cc0800200100e000000",
+   "body_sha1": "21c3c5ba467c"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.286,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 0,
+     "base": "1ca0",
+     "variant_at": 0,
+     "variant": "0ca0"
+    },
+    {
+     "op": "replace",
+     "base_at": 4,
+     "base": "0401",
+     "variant_at": 4,
+     "variant": "2304 0780 3030 a302 c481 1cff 0200 0200 0000"
+    },
+    {
+     "op": "replace",
+     "base_at": 8,
+     "base": "0302 0126 1040",
+     "variant_at": 24,
+     "variant": "0300 200e 0cc0 8002 0010"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     392,
+     396
+    ]
+   }
+  },
+  "v2": {
+   "similarity": 0.235,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 0,
+     "base": "1ca0",
+     "variant_at": 0,
+     "variant": "0ca0"
+    },
+    {
+     "op": "replace",
+     "base_at": 4,
+     "base": "0401",
+     "variant_at": 4,
+     "variant": "2705 0418 2d00 a302 2000 2100 2300 0780 3030 a302 c481 1cff 0200 0200 0000"
+    },
+    {
+     "op": "replace",
+     "base_at": 8,
+     "base": "0302 0126 1040",
+     "variant_at": 36,
+     "variant": "0300 200e 0cc0 8002 0010"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "size": [
+     392,
+     396
+    ]
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 18 -> 38 bytes, 3 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 18 -> 50 bytes, 3 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

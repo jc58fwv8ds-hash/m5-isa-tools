@@ -1,0 +1,101 @@
+{
+ "id": "20261130-0045",
+ "item": "sync/threadgroup_barrier",
+ "family": "control",
+ "target": "instruction",
+ "hypothesis": "a threadgroup barrier between a threadgroup store and load",
+ "how": "same store/load, without and with threadgroup_barrier; v2 with simdgroup_barrier",
+ "time": "2026-11-30T01:08:13",
+ "env": {
+  "free_gb": 76.6,
+  "swap": "total = 6144.00M  used = 4595.75M  free = 1548.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.11,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 128,
+   "body_bytes": 120,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 480,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f0403021822104024a71406230506003268a30a40800f080304030611c000200f0803041a0610c04100800000000f000302010610c000200e000000",
+   "body_sha1": "58609b8f4fee"
+  },
+  "v1": {
+   "role": "variant",
+   "code_bytes": 134,
+   "body_bytes": 126,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 480,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f0403021822104024a71406230506003268a30a40800f080304030611c000202751000600000f0803041a0610c04100800000000f000302010610c000200e000000",
+   "body_sha1": "157e44bf9d0c"
+  },
+  "v2": {
+   "role": "variant",
+   "code_bytes": 128,
+   "body_bytes": 120,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 480,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f0403021822104024a710e60f080304030210c00020230006003268a30244800f0803001a0210c04100800000000f000302010610c000200e000000",
+   "body_sha1": "03c3beae8b92"
+  }
+ },
+ "diffs": {
+  "v1": {
+   "similarity": 0.976,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 92,
+     "base": "",
+     "variant_at": 92,
+     "variant": "2751 0006 0000"
+    }
+   ],
+   "n_spans": 1,
+   "meta": {
+    "words": []
+   }
+  },
+  "v2": {
+   "similarity": 0.817,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 70,
+     "base": "1406 2305",
+     "variant_at": 70,
+     "variant": "10e6 0f08 0304 0302 10c0 0020 2300"
+    },
+    {
+     "op": "replace",
+     "base_at": 78,
+     "base": "a30a 4080",
+     "variant_at": 88,
+     "variant": "a302 4480"
+    },
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "0304 0306 11c0 0020 0f08 0304 1a06",
+     "variant_at": 94,
+     "variant": "0300 1a02"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "words": []
+   }
+  }
+ },
+ "facts": [
+  "v1 vs base: body 120 -> 126 bytes, 1 differing spans, regs None -> None, stack None -> None",
+  "v2 vs base: body 120 -> 120 bytes, 3 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

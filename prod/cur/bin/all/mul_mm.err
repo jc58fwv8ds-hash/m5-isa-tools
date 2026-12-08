@@ -1,0 +1,223 @@
+src/mul_mm.metal:1108:9: warning: variable 'shared_scale' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:1115:30: note: uninitialized use occurs here
+    const float inv = 1.0f / shared_scale;
+                             ^~~~~~~~~~~~
+src/mul_mm.metal:1108:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:1093:35: note: initialize the variable 'shared_scale' to silence this warning
+    threadgroup float shared_scale;
+                                  ^
+                                   = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3124:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq2_xxs, (short)16, &dequantize_iq2_xxs>' requested here
+APPL_QW(iq2_xxs, block_iq2_xxs, QK_NL, dequantize_iq2_xxs)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3125:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq2_xs, (short)16, &dequantize_iq2_xs>' requested here
+APPL_QW(iq2_xs,  block_iq2_xs,  QK_NL, dequantize_iq2_xs)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3126:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq2_s, (short)16, &dequantize_iq2_s>' requested here
+APPL_QW(iq2_s,   block_iq2_s,   QK_NL, dequantize_iq2_s)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3127:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq3_xxs, (short)16, &dequantize_iq3_xxs>' requested here
+APPL_QW(iq3_xxs, block_iq3_xxs, QK_NL, dequantize_iq3_xxs)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3128:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq3_s, (short)16, &dequantize_iq3_s>' requested here
+APPL_QW(iq3_s,   block_iq3_s,   QK_NL, dequantize_iq3_s)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3129:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq1_s, (short)16, &dequantize_iq1_s>' requested here
+APPL_QW(iq1_s,   block_iq1_s,   QK_NL, dequantize_iq1_s)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3130:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq1_m, (short)16, &dequantize_iq1_m>' requested here
+APPL_QW(iq1_m,   block_iq1_m,   QK_NL, dequantize_iq1_m)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3131:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_iq4_xs, (short)16, &dequantize_iq4_xs>' requested here
+APPL_QW(iq4_xs,  block_iq4_xs,  QK_NL, dequantize_iq4_xs)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3132:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_q2_K, (short)16, &dequantize_q2_K>' requested here
+APPL_QW(q2_K,    block_q2_K,    QK_NL, dequantize_q2_K)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3133:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_q4_K, (short)16, &dequantize_q4_K>' requested here
+APPL_QW(q4_K,    block_q4_K,    QK_NL, dequantize_q4_K)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+src/mul_mm.metal:2981:9: warning: variable 'shared_inv' is used uninitialized whenever 'if' condition is false [-Wsometimes-uninitialized]
+    if (tid == 0) {
+        ^~~~~~~~
+src/mul_mm.metal:3134:1: note: in instantiation of function template specialization 'kernel_appl_quant_w<block_q8_0, (short)2, &dequantize_q8_0>' requested here
+APPL_QW(q8_0,    block_q8_0,    2,     dequantize_q8_0)
+^
+src/mul_mm.metal:3122:63: note: expanded from macro 'APPL_QW'
+template [[host_name("kernel_appl_quant_w_" #T)]] kernel void kernel_appl_quant_w<BLOCK, NL, DEQ>( \
+                                                              ^
+src/mul_mm.metal:2989:23: note: uninitialized use occurs here
+    const float inv = shared_inv;
+                      ^~~~~~~~~~
+src/mul_mm.metal:2981:5: note: remove the 'if' if its condition is always true
+    if (tid == 0) {
+    ^~~~~~~~~~~~~~
+src/mul_mm.metal:2968:33: note: initialize the variable 'shared_inv' to silence this warning
+    threadgroup float shared_inv;
+                                ^
+                                 = 0.0
+12 warnings generated.

@@ -1,0 +1,59 @@
+src/fa_common.metal:1:63: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_has_mask  [[function_constant(FC_FLASH_ATTN_EXT + 0)]];
+                                                              ^
+src/fa_common.metal:1:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_has_mask  [[function_constant(FC_FLASH_ATTN_EXT + 0)]];
+              ^
+src/fa_common.metal:2:63: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_has_sinks [[function_constant(FC_FLASH_ATTN_EXT + 1)]];
+                                                              ^
+src/fa_common.metal:2:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_has_sinks [[function_constant(FC_FLASH_ATTN_EXT + 1)]];
+              ^
+src/fa_common.metal:3:63: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_has_bias  [[function_constant(FC_FLASH_ATTN_EXT + 2)]];
+                                                              ^
+src/fa_common.metal:3:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_has_bias  [[function_constant(FC_FLASH_ATTN_EXT + 2)]];
+              ^
+src/fa_common.metal:4:63: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_has_scap  [[function_constant(FC_FLASH_ATTN_EXT + 3)]];
+                                                              ^
+src/fa_common.metal:4:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_has_scap  [[function_constant(FC_FLASH_ATTN_EXT + 3)]];
+              ^
+src/fa_common.metal:5:63: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_has_kvpad [[function_constant(FC_FLASH_ATTN_EXT + 4)]];
+                                                              ^
+src/fa_common.metal:5:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_has_kvpad [[function_constant(FC_FLASH_ATTN_EXT + 4)]];
+              ^
+src/fa_common.metal:7:61: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant bool FC_flash_attn_ext_bc_mask [[function_constant(FC_FLASH_ATTN_EXT + 10)]];
+                                                            ^
+src/fa_common.metal:7:15: error: variable in constant address space must be initialized
+constant bool FC_flash_attn_ext_bc_mask [[function_constant(FC_FLASH_ATTN_EXT + 10)]];
+              ^
+src/fa_common.metal:13:61: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant int32_t FC_flash_attn_ext_ns10 [[function_constant(FC_FLASH_ATTN_EXT + 20)]];
+                                                            ^
+src/fa_common.metal:13:18: error: variable in constant address space must be initialized
+constant int32_t FC_flash_attn_ext_ns10 [[function_constant(FC_FLASH_ATTN_EXT + 20)]];
+                 ^
+src/fa_common.metal:14:61: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant int32_t FC_flash_attn_ext_ns20 [[function_constant(FC_FLASH_ATTN_EXT + 21)]];
+                                                            ^
+src/fa_common.metal:14:18: error: variable in constant address space must be initialized
+constant int32_t FC_flash_attn_ext_ns20 [[function_constant(FC_FLASH_ATTN_EXT + 21)]];
+                 ^
+src/fa_common.metal:15:61: error: use of undeclared identifier 'FC_FLASH_ATTN_EXT'
+constant int32_t FC_flash_attn_ext_nsg  [[function_constant(FC_FLASH_ATTN_EXT + 22)]];
+                                                            ^
+src/fa_common.metal:15:18: error: variable in constant address space must be initialized
+constant int32_t FC_flash_attn_ext_nsg  [[function_constant(FC_FLASH_ATTN_EXT + 22)]];
+                 ^
+src/fa_common.metal:48:18: error: unknown type name 'ggml_metal_kargs_flash_attn_ext'
+        constant ggml_metal_kargs_flash_attn_ext & args,
+                 ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.

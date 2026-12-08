@@ -1,0 +1,100 @@
+[
+ {
+  "name": "行列ユニットの命令族（行列演算の実験にだけ現れる命令番号）",
+  "members": [
+   634,
+   637,
+   646,
+   2864,
+   2866,
+   5691,
+   5692,
+   5697,
+   5698,
+   11188,
+   11189,
+   13202,
+   13226,
+   13227,
+   13529,
+   13547,
+   13548,
+   13565,
+   13583,
+   13584,
+   14246,
+   14247,
+   14249,
+   14250,
+   17361,
+   17362
+  ],
+  "source": "probes mm/* − 他の系統",
+  "confirmed_note": "opcode status comes from opcodes_g17.json",
+  "removed": {
+   "445": "16-bit and-immediate (lane-layout offset), not a matrix-unit instruction (review/u16_and)",
+   "17168": "16-bit bitfield extract (lane-layout offset), not a loop branch (review/lane_bits)"
+  },
+  "note_1206": "the K loop of the loop form is the ordinary loop (599 exit, 478 back-edge, 597); 445/17168 compute per-lane offsets from the lane index",
+  "member_status_1207": {
+   "634": "confirmed",
+   "637": "confirmed",
+   "646": "confirmed",
+   "2864": "confirmed",
+   "2866": "confirmed",
+   "5691": "confirmed",
+   "5692": "confirmed",
+   "5697": "confirmed",
+   "5698": "confirmed",
+   "11188": "confirmed",
+   "11189": "confirmed",
+   "13202": "confirmed",
+   "13226": "confirmed",
+   "13227": "confirmed",
+   "13529": "confirmed",
+   "13547": "confirmed",
+   "13548": "confirmed",
+   "13565": "confirmed",
+   "13583": "confirmed",
+   "13584": "confirmed",
+   "14246": "confirmed",
+   "14247": "confirmed",
+   "14249": "confirmed",
+   "14250": "confirmed",
+   "17361": "confirmed",
+   "17362": "confirmed"
+  },
+  "note_1207": "2864/2866 are the 8x8 simdgroup-matrix float ops: matmul2d with float operands on G17 lowers to them and uses no MXU (r057g/v14, r.0.57 absent). Matrix-unit multiplies are 5697/5698 (16-bit), 11188/11189 (int8), 5691 (f32 left operand). Operand loads 13547/13548 (device, 16-bit, plain/bounds-checked), 13226/13227 (threadgroup B, static/dynamic extents), 13529/13202 (int8), 13583/13584 (f32 device), result stores 17361/17362 (device) and 14246/14247 (threadgroup), valid-element counts 637/646/634.",
+  "status_1207": "all 26 members confirmed"
+ },
+ {
+  "name": "メタデータの欄（実験間で値が変わった語の位置）",
+  "members": [
+   180,
+   184,
+   236,
+   240,
+   248,
+   352
+  ],
+  "source": "probes の meta 差分",
+  "confirmed": [
+   180,
+   184,
+   236,
+   240,
+   248,
+   352
+  ],
+  "meaning": {
+   "180": "r.0.0 register count (in kernels with a 384-byte blob)",
+   "184": "r.0.0 register count (504-byte blob)",
+   "248": "r.0.0 register count (matmul blob)",
+   "240": "r.0.56 = peak per-lane bytes of accumulator values held in registers: 4 x max over program points of the hardware registers live there whose value was written by a matrix-unit multiply on every path, or whose next use is as a multiply's accumulator input (plus the multiply's own destination at that instruction). Equals M x N x 4 / 32 only when every accumulator stays resident; less when the compiler consumes or spills accumulators. Matches 180/180 kernels (supervision/work/r056lv6.py). Stored as a 32-bit little-endian word.",
+   "352": "r.0.4[1].1 buffer index of the second binding",
+   "236": "r.0.57 = peak per-lane bytes of matrix-unit data held in registers: 4 x max over program points of the hardware registers live there whose value was written on every path by a matrix-unit operand load or multiply, or whose next use is a matrix-unit multiply operand or the data operand of a matrix-unit result store (store addresses do not count). Independent of other register pressure (r057x: constant 96 while r.0.0 goes 26->98). Present exactly when the kernel contains a matrix-unit multiply. Matches 191/191 kernels incl. held-out shapes/types/simdgroup counts (supervision/work/r057lv6.py, r057val.py). The earlier 'absent' cases were a parser error: the walker read the value 128 as an offset; meta_fb.py now treats r.0.57 as a scalar."
+  },
+  "register_map_1207": "hardware register index: 32-bit 106+i; 16-bit low 282+i, high 426+i; 64-bit pair 2456+i (regs i,i+1); 128-bit 2854+i (i..i+3); 8-register tuple 3412+i (i..i+7)",
+  "status_1207": "all 6 fields confirmed"
+ }
+]

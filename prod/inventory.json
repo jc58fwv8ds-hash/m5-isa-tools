@@ -1,0 +1,3419 @@
+{
+ "kernels": {
+  "dummy_kernel": {
+   "instrs": 381,
+   "distinct": 70,
+   "undecoded": 0,
+   "regs": 3,
+   "stack": 48,
+   "labelled_instrs": 294
+  },
+  "kernel_appl_act16": {
+   "instrs": 37,
+   "distinct": 22,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 35
+  },
+  "kernel_appl_mul_mm_i8d_64_128_128_4": {
+   "instrs": 529,
+   "distinct": 74,
+   "undecoded": 0,
+   "regs": 116,
+   "stack": 528,
+   "labelled_instrs": 484
+  },
+  "kernel_appl_quant_act": {
+   "instrs": 177,
+   "distinct": 59,
+   "undecoded": 0,
+   "regs": 16,
+   "stack": 0,
+   "labelled_instrs": 143
+  },
+  "kernel_appl_quant_w_iq1_m": {
+   "instrs": 481,
+   "distinct": 83,
+   "undecoded": 0,
+   "regs": 33,
+   "stack": 0,
+   "labelled_instrs": 372
+  },
+  "kernel_appl_quant_w_iq1_s": {
+   "instrs": 443,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 33,
+   "stack": 0,
+   "labelled_instrs": 350
+  },
+  "kernel_appl_quant_w_iq2_s": {
+   "instrs": 429,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 29,
+   "stack": 0,
+   "labelled_instrs": 313
+  },
+  "kernel_appl_quant_w_iq2_xs": {
+   "instrs": 413,
+   "distinct": 81,
+   "undecoded": 0,
+   "regs": 29,
+   "stack": 0,
+   "labelled_instrs": 316
+  },
+  "kernel_appl_quant_w_iq2_xxs_t32": {
+   "instrs": 409,
+   "distinct": 78,
+   "undecoded": 0,
+   "regs": 31,
+   "stack": 16,
+   "labelled_instrs": 320
+  },
+  "kernel_appl_quant_w_iq3_s": {
+   "instrs": 461,
+   "distinct": 83,
+   "undecoded": 0,
+   "regs": 27,
+   "stack": 0,
+   "labelled_instrs": 327
+  },
+  "kernel_appl_quant_w_iq3_xxs": {
+   "instrs": 417,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 29,
+   "stack": 0,
+   "labelled_instrs": 315
+  },
+  "kernel_appl_quant_w_iq4_xs": {
+   "instrs": 412,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 35,
+   "stack": 0,
+   "labelled_instrs": 325
+  },
+  "kernel_appl_quant_w_q2_K": {
+   "instrs": 459,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 33,
+   "stack": 0,
+   "labelled_instrs": 364
+  },
+  "kernel_appl_quant_w_q4_K": {
+   "instrs": 485,
+   "distinct": 80,
+   "undecoded": 0,
+   "regs": 36,
+   "stack": 0,
+   "labelled_instrs": 398
+  },
+  "kernel_appl_sg16_iq1_m_4_r1": {
+   "instrs": 649,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 519
+  },
+  "kernel_appl_sg16_iq1_m_4_r2": {
+   "instrs": 793,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 667
+  },
+  "kernel_appl_sg16_iq1_m_4_r4": {
+   "instrs": 999,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 869
+  },
+  "kernel_appl_sg16_iq1_s_4_r1": {
+   "instrs": 610,
+   "distinct": 88,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 494
+  },
+  "kernel_appl_sg16_iq1_s_4_r2": {
+   "instrs": 754,
+   "distinct": 87,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 642
+  },
+  "kernel_appl_sg16_iq1_s_4_r4": {
+   "instrs": 960,
+   "distinct": 88,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 844
+  },
+  "kernel_appl_sg16_iq2_s_4_r1": {
+   "instrs": 608,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 462
+  },
+  "kernel_appl_sg16_iq2_s_4_r2": {
+   "instrs": 752,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 610
+  },
+  "kernel_appl_sg16_iq2_s_4_r4": {
+   "instrs": 958,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 812
+  },
+  "kernel_appl_sg16_iq2_xs_4_r1": {
+   "instrs": 609,
+   "distinct": 95,
+   "undecoded": 0,
+   "regs": 52,
+   "stack": 80,
+   "labelled_instrs": 475
+  },
+  "kernel_appl_sg16_iq2_xs_4_r2": {
+   "instrs": 753,
+   "distinct": 94,
+   "undecoded": 0,
+   "regs": 76,
+   "stack": 144,
+   "labelled_instrs": 623
+  },
+  "kernel_appl_sg16_iq2_xs_4_r4": {
+   "instrs": 959,
+   "distinct": 95,
+   "undecoded": 0,
+   "regs": 126,
+   "stack": 272,
+   "labelled_instrs": 825
+  },
+  "kernel_appl_sg16_iq3_s_4_r1": {
+   "instrs": 653,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 476
+  },
+  "kernel_appl_sg16_iq3_s_4_r2": {
+   "instrs": 797,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 624
+  },
+  "kernel_appl_sg16_iq3_s_4_r4": {
+   "instrs": 1003,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 826
+  },
+  "kernel_appl_sg16_iq3_xxs_4_r1": {
+   "instrs": 613,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 472
+  },
+  "kernel_appl_sg16_iq3_xxs_4_r2": {
+   "instrs": 757,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 620
+  },
+  "kernel_appl_sg16_iq3_xxs_4_r4": {
+   "instrs": 963,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 822
+  },
+  "kernel_appl_sg16_iq4_xs_4_r1": {
+   "instrs": 594,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 53,
+   "stack": 80,
+   "labelled_instrs": 484
+  },
+  "kernel_appl_sg16_iq4_xs_4_r2": {
+   "instrs": 738,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 632
+  },
+  "kernel_appl_sg16_iq4_xs_4_r4": {
+   "instrs": 944,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 834
+  },
+  "kernel_appl_sg16_q2_K_4_r1": {
+   "instrs": 623,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 504
+  },
+  "kernel_appl_sg16_q2_K_4_r2": {
+   "instrs": 767,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 652
+  },
+  "kernel_appl_sg16_q2_K_4_r4": {
+   "instrs": 973,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 854
+  },
+  "kernel_appl_sg16_q4_K_4_r1": {
+   "instrs": 657,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 543
+  },
+  "kernel_appl_sg16_q4_K_4_r2": {
+   "instrs": 801,
+   "distinct": 89,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 691
+  },
+  "kernel_appl_sg16_q4_K_4_r4": {
+   "instrs": 1007,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 893
+  },
+  "kernel_appl_sg16_q8_0_4_r1": {
+   "instrs": 515,
+   "distinct": 80,
+   "undecoded": 0,
+   "regs": 48,
+   "stack": 80,
+   "labelled_instrs": 423
+  },
+  "kernel_appl_sg16_q8_0_4_r2": {
+   "instrs": 659,
+   "distinct": 78,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 144,
+   "labelled_instrs": 571
+  },
+  "kernel_appl_sg16_q8_0_4_r4": {
+   "instrs": 865,
+   "distinct": 79,
+   "undecoded": 0,
+   "regs": 125,
+   "stack": 272,
+   "labelled_instrs": 773
+  },
+  "kernel_appl_t32_pack_iq2_xxs": {
+   "instrs": 225,
+   "distinct": 48,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 192
+  },
+  "kernel_appl_t32mm_iq2_xxs_4_r0": {
+   "instrs": 634,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 52,
+   "stack": 80,
+   "labelled_instrs": 494
+  },
+  "kernel_appl_t32mm_iq2_xxs_4_r1": {
+   "instrs": 561,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 52,
+   "stack": 80,
+   "labelled_instrs": 433
+  },
+  "kernel_appl_t32mm_iq2_xxs_4_r2": {
+   "instrs": 680,
+   "distinct": 90,
+   "undecoded": 0,
+   "regs": 76,
+   "stack": 144,
+   "labelled_instrs": 556
+  },
+  "kernel_appl_t32mm_iq2_xxs_4_r4": {
+   "instrs": 845,
+   "distinct": 91,
+   "undecoded": 0,
+   "regs": 126,
+   "stack": 272,
+   "labelled_instrs": 717
+  },
+  "kernel_appl_t32mv_iq2_xxs_4_1": {
+   "instrs": 280,
+   "distinct": 68,
+   "undecoded": 0,
+   "regs": 58,
+   "stack": 0,
+   "labelled_instrs": 219
+  },
+  "kernel_appl_t32mv_iq2_xxs_4_2": {
+   "instrs": 354,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 92,
+   "stack": 0,
+   "labelled_instrs": 295
+  },
+  "kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=0_cb=0": {
+   "instrs": 208,
+   "distinct": 35,
+   "undecoded": 0,
+   "regs": 1,
+   "stack": 32,
+   "labelled_instrs": 199
+  },
+  "kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=1_cb=0": {
+   "instrs": 24,
+   "distinct": 16,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 23
+  },
+  "kernel_bin_fuse_f32_f32_f32_4_op=0_nf=2_rb=0_cb=0": {
+   "instrs": 217,
+   "distinct": 35,
+   "undecoded": 0,
+   "regs": 28,
+   "stack": 0,
+   "labelled_instrs": 208
+  },
+  "kernel_bin_fuse_f32_f32_f32_4_op=2_nf=1_rb=0_cb=0": {
+   "instrs": 208,
+   "distinct": 35,
+   "undecoded": 0,
+   "regs": 1,
+   "stack": 32,
+   "labelled_instrs": 199
+  },
+  "kernel_bin_fuse_f32_f32_f32_4_op=2_nf=1_rb=1_cb=0": {
+   "instrs": 24,
+   "distinct": 16,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 23
+  },
+  "kernel_concat_f32": {
+   "instrs": 248,
+   "distinct": 52,
+   "undecoded": 0,
+   "regs": 30,
+   "stack": 0,
+   "labelled_instrs": 216
+  },
+  "kernel_cpy_f32_f32": {
+   "instrs": 642,
+   "distinct": 61,
+   "undecoded": 0,
+   "regs": 29,
+   "stack": 0,
+   "labelled_instrs": 516
+  },
+  "kernel_flash_attn_ext_blk_nqptg=32_ncpsg=64": {
+   "instrs": 351,
+   "distinct": 60,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 230
+  },
+  "kernel_flash_attn_ext_blk_nqptg=8_ncpsg=64": {
+   "instrs": 182,
+   "distinct": 60,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 133
+  },
+  "kernel_flash_attn_ext_f16_dk256_dv256_mask=1_sinks=0_bias=0_scap=0_kvpad=0_bcm=0_ns10=1024_ns20=1024_nsg=4": {
+   "instrs": 1663,
+   "distinct": 103,
+   "undecoded": 0,
+   "regs": 126,
+   "stack": 224,
+   "labelled_instrs": 1070
+  },
+  "kernel_flash_attn_ext_f16_dk256_dv256_mask=1_sinks=0_bias=0_scap=0_kvpad=0_bcm=1_ns10=1024_ns20=1024_nsg=4": {
+   "instrs": 1672,
+   "distinct": 103,
+   "undecoded": 0,
+   "regs": 126,
+   "stack": 224,
+   "labelled_instrs": 1075
+  },
+  "kernel_flash_attn_ext_tensor_f16_dk256_dv256_mask=1_sinks=0_bias=0_scap=0": {
+   "instrs": 1034,
+   "distinct": 102,
+   "undecoded": 0,
+   "regs": 120,
+   "stack": 144,
+   "labelled_instrs": 896
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=1_nwg=32": {
+   "instrs": 1185,
+   "distinct": 92,
+   "undecoded": 0,
+   "regs": 105,
+   "stack": 0,
+   "labelled_instrs": 1013
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q1_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=1_nwg=32": {
+   "instrs": 1488,
+   "distinct": 100,
+   "undecoded": 0,
+   "regs": 105,
+   "stack": 0,
+   "labelled_instrs": 1328
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q1_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=2_nwg=32": {
+   "instrs": 1530,
+   "distinct": 99,
+   "undecoded": 0,
+   "regs": 107,
+   "stack": 0,
+   "labelled_instrs": 1365
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q1_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=4_nwg=32": {
+   "instrs": 1572,
+   "distinct": 99,
+   "undecoded": 0,
+   "regs": 105,
+   "stack": 0,
+   "labelled_instrs": 1401
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q2_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=1_nwg=32": {
+   "instrs": 2557,
+   "distinct": 103,
+   "undecoded": 0,
+   "regs": 116,
+   "stack": 0,
+   "labelled_instrs": 2322
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q2_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=2_nwg=32": {
+   "instrs": 2635,
+   "distinct": 103,
+   "undecoded": 0,
+   "regs": 118,
+   "stack": 0,
+   "labelled_instrs": 2391
+  },
+  "kernel_flash_attn_ext_vec_f16_dk256_dv256_q2_ne2_mask=1_sink=0_bias=0_scap=0_kvpad=0_sparse=0_rows=0_ns10=1024_ns20=1024_nsg=4_nwg=32": {
+   "instrs": 2657,
+   "distinct": 104,
+   "undecoded": 0,
+   "regs": 118,
+   "stack": 0,
+   "labelled_instrs": 2412
+  },
+  "kernel_flash_attn_ext_vec_reduce_dv=256_nwg=32": {
+   "instrs": 67,
+   "distinct": 31,
+   "undecoded": 0,
+   "regs": 14,
+   "stack": 0,
+   "labelled_instrs": 53
+  },
+  "kernel_gated_delta_net_appl": {
+   "instrs": 338,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 83,
+   "stack": 0,
+   "labelled_instrs": 301
+  },
+  "kernel_gated_delta_net_f32_4_ne20=128_ne30=1_K=1": {
+   "instrs": 190,
+   "distinct": 54,
+   "undecoded": 0,
+   "regs": 36,
+   "stack": 0,
+   "labelled_instrs": 167
+  },
+  "kernel_get_rows_f32": {
+   "instrs": 123,
+   "distinct": 37,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 109
+  },
+  "kernel_mul_mm_q8_0_f32_bci=0_bco=1_ne12=1_ne13=1_r2=1_r3=1": {
+   "instrs": 747,
+   "distinct": 73,
+   "undecoded": 0,
+   "regs": 126,
+   "stack": 80,
+   "labelled_instrs": 512
+  },
+  "kernel_mul_mv_ext_iq1_m_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 312,
+   "distinct": 62,
+   "undecoded": 0,
+   "regs": 60,
+   "stack": 0,
+   "labelled_instrs": 272
+  },
+  "kernel_mul_mv_ext_iq1_s_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 296,
+   "distinct": 59,
+   "undecoded": 0,
+   "regs": 63,
+   "stack": 0,
+   "labelled_instrs": 256
+  },
+  "kernel_mul_mv_ext_iq2_s_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 305,
+   "distinct": 62,
+   "undecoded": 0,
+   "regs": 57,
+   "stack": 0,
+   "labelled_instrs": 249
+  },
+  "kernel_mul_mv_ext_iq2_xs_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 306,
+   "distinct": 62,
+   "undecoded": 0,
+   "regs": 59,
+   "stack": 0,
+   "labelled_instrs": 257
+  },
+  "kernel_mul_mv_ext_iq3_s_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 329,
+   "distinct": 63,
+   "undecoded": 0,
+   "regs": 57,
+   "stack": 0,
+   "labelled_instrs": 263
+  },
+  "kernel_mul_mv_ext_iq3_xxs_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 297,
+   "distinct": 61,
+   "undecoded": 0,
+   "regs": 59,
+   "stack": 0,
+   "labelled_instrs": 245
+  },
+  "kernel_mul_mv_ext_iq4_xs_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 286,
+   "distinct": 60,
+   "undecoded": 0,
+   "regs": 66,
+   "stack": 0,
+   "labelled_instrs": 255
+  },
+  "kernel_mul_mv_ext_q2_K_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 298,
+   "distinct": 58,
+   "undecoded": 0,
+   "regs": 66,
+   "stack": 0,
+   "labelled_instrs": 263
+  },
+  "kernel_mul_mv_ext_q4_K_f32_r1_2_nsg=2_nxpsg=16_ne12=1_r2=1_r3=1": {
+   "instrs": 313,
+   "distinct": 64,
+   "undecoded": 0,
+   "regs": 66,
+   "stack": 0,
+   "labelled_instrs": 273
+  },
+  "kernel_mul_mv_iq1_m_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 374,
+   "distinct": 63,
+   "undecoded": 0,
+   "regs": 96,
+   "stack": 0,
+   "labelled_instrs": 321
+  },
+  "kernel_mul_mv_iq1_s_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 490,
+   "distinct": 59,
+   "undecoded": 0,
+   "regs": 102,
+   "stack": 0,
+   "labelled_instrs": 417
+  },
+  "kernel_mul_mv_iq2_s_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 391,
+   "distinct": 62,
+   "undecoded": 0,
+   "regs": 73,
+   "stack": 0,
+   "labelled_instrs": 309
+  },
+  "kernel_mul_mv_iq2_xs_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 384,
+   "distinct": 63,
+   "undecoded": 0,
+   "regs": 66,
+   "stack": 0,
+   "labelled_instrs": 295
+  },
+  "kernel_mul_mv_iq3_s_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 419,
+   "distinct": 59,
+   "undecoded": 0,
+   "regs": 91,
+   "stack": 0,
+   "labelled_instrs": 313
+  },
+  "kernel_mul_mv_iq3_xxs_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 382,
+   "distinct": 64,
+   "undecoded": 0,
+   "regs": 85,
+   "stack": 0,
+   "labelled_instrs": 290
+  },
+  "kernel_mul_mv_iq4_xs_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 341,
+   "distinct": 81,
+   "undecoded": 0,
+   "regs": 66,
+   "stack": 0,
+   "labelled_instrs": 275
+  },
+  "kernel_mul_mv_mma_iq1_m_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 318,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 42,
+   "stack": 0,
+   "labelled_instrs": 282
+  },
+  "kernel_mul_mv_mma_iq1_m_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 698,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 70,
+   "stack": 0,
+   "labelled_instrs": 614
+  },
+  "kernel_mul_mv_mma_iq1_m_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 702,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 70,
+   "stack": 0,
+   "labelled_instrs": 616
+  },
+  "kernel_mul_mv_mma_iq1_m_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 682,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 70,
+   "stack": 0,
+   "labelled_instrs": 598
+  },
+  "kernel_mul_mv_mma_iq1_s_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 302,
+   "distinct": 64,
+   "undecoded": 0,
+   "regs": 39,
+   "stack": 0,
+   "labelled_instrs": 265
+  },
+  "kernel_mul_mv_mma_iq1_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 649,
+   "distinct": 64,
+   "undecoded": 0,
+   "regs": 62,
+   "stack": 0,
+   "labelled_instrs": 561
+  },
+  "kernel_mul_mv_mma_iq1_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 653,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 62,
+   "stack": 0,
+   "labelled_instrs": 563
+  },
+  "kernel_mul_mv_mma_iq1_s_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 633,
+   "distinct": 64,
+   "undecoded": 0,
+   "regs": 62,
+   "stack": 0,
+   "labelled_instrs": 545
+  },
+  "kernel_mul_mv_mma_iq2_s_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 301,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 39,
+   "stack": 0,
+   "labelled_instrs": 248
+  },
+  "kernel_mul_mv_mma_iq2_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 648,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 0,
+   "labelled_instrs": 496
+  },
+  "kernel_mul_mv_mma_iq2_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 652,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 0,
+   "labelled_instrs": 498
+  },
+  "kernel_mul_mv_mma_iq2_s_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 632,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 72,
+   "stack": 0,
+   "labelled_instrs": 480
+  },
+  "kernel_mul_mv_mma_iq2_xs_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 303,
+   "distinct": 68,
+   "undecoded": 0,
+   "regs": 43,
+   "stack": 0,
+   "labelled_instrs": 259
+  },
+  "kernel_mul_mv_mma_iq2_xs_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 656,
+   "distinct": 68,
+   "undecoded": 0,
+   "regs": 74,
+   "stack": 0,
+   "labelled_instrs": 532
+  },
+  "kernel_mul_mv_mma_iq2_xs_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 660,
+   "distinct": 69,
+   "undecoded": 0,
+   "regs": 74,
+   "stack": 0,
+   "labelled_instrs": 534
+  },
+  "kernel_mul_mv_mma_iq2_xs_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 640,
+   "distinct": 68,
+   "undecoded": 0,
+   "regs": 74,
+   "stack": 0,
+   "labelled_instrs": 516
+  },
+  "kernel_mul_mv_mma_iq3_s_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 320,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 39,
+   "stack": 0,
+   "labelled_instrs": 261
+  },
+  "kernel_mul_mv_mma_iq3_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 700,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 69,
+   "stack": 0,
+   "labelled_instrs": 520
+  },
+  "kernel_mul_mv_mma_iq3_s_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 704,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 69,
+   "stack": 0,
+   "labelled_instrs": 522
+  },
+  "kernel_mul_mv_mma_iq3_s_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 684,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 69,
+   "stack": 0,
+   "labelled_instrs": 504
+  },
+  "kernel_mul_mv_mma_iq3_xxs_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 306,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 46,
+   "stack": 0,
+   "labelled_instrs": 259
+  },
+  "kernel_mul_mv_mma_iq3_xxs_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 654,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 76,
+   "stack": 0,
+   "labelled_instrs": 522
+  },
+  "kernel_mul_mv_mma_iq3_xxs_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 658,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 76,
+   "stack": 0,
+   "labelled_instrs": 524
+  },
+  "kernel_mul_mv_mma_iq3_xxs_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 638,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 76,
+   "stack": 0,
+   "labelled_instrs": 506
+  },
+  "kernel_mul_mv_mma_iq4_xs_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 284,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 49,
+   "stack": 0,
+   "labelled_instrs": 250
+  },
+  "kernel_mul_mv_mma_iq4_xs_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 578,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 90,
+   "stack": 0,
+   "labelled_instrs": 500
+  },
+  "kernel_mul_mv_mma_iq4_xs_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 558,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 90,
+   "stack": 0,
+   "labelled_instrs": 482
+  },
+  "kernel_mul_mv_mma_q2_K_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 296,
+   "distinct": 65,
+   "undecoded": 0,
+   "regs": 46,
+   "stack": 0,
+   "labelled_instrs": 263
+  },
+  "kernel_mul_mv_mma_q2_K_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 620,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 71,
+   "stack": 0,
+   "labelled_instrs": 560
+  },
+  "kernel_mul_mv_mma_q2_K_f32_nt4_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=1": {
+   "instrs": 624,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 71,
+   "stack": 0,
+   "labelled_instrs": 562
+  },
+  "kernel_mul_mv_mma_q2_K_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 604,
+   "distinct": 66,
+   "undecoded": 0,
+   "regs": 71,
+   "stack": 0,
+   "labelled_instrs": 544
+  },
+  "kernel_mul_mv_mma_q4_K_f32_nt1_rt1_nsg=16_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 312,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 41,
+   "stack": 0,
+   "labelled_instrs": 274
+  },
+  "kernel_mul_mv_mma_q4_K_f32_nt4_rt1_nsg=8_ne12=1_r2=1_r3=1_ne00=0_add=0": {
+   "instrs": 669,
+   "distinct": 67,
+   "undecoded": 0,
+   "regs": 56,
+   "stack": 0,
+   "labelled_instrs": 584
+  },
+  "kernel_mul_mv_mma_q8_0_f32_nt1_rt1_nsg=32_ne12=1_r2=1_r3=1_ne00=5120_add=0": {
+   "instrs": 246,
+   "distinct": 57,
+   "undecoded": 0,
+   "regs": 39,
+   "stack": 0,
+   "labelled_instrs": 222
+  },
+  "kernel_mul_mv_q2_K_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 488,
+   "distinct": 56,
+   "undecoded": 0,
+   "regs": 95,
+   "stack": 0,
+   "labelled_instrs": 437
+  },
+  "kernel_mul_mv_q4_K_f32_nsg=2_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 452,
+   "distinct": 60,
+   "undecoded": 0,
+   "regs": 80,
+   "stack": 0,
+   "labelled_instrs": 408
+  },
+  "kernel_mul_mv_q8_0_f32_nsg=4_ne12=1_r2=1_r3=1_split=0": {
+   "instrs": 200,
+   "distinct": 54,
+   "undecoded": 0,
+   "regs": 39,
+   "stack": 0,
+   "labelled_instrs": 178
+  },
+  "kernel_rms_norm_mul_f32_4": {
+   "instrs": 238,
+   "distinct": 43,
+   "undecoded": 0,
+   "regs": 31,
+   "stack": 0,
+   "labelled_instrs": 221
+  },
+  "kernel_rms_norm_mul_f32_4_use_scale": {
+   "instrs": 114,
+   "distinct": 34,
+   "undecoded": 0,
+   "regs": 18,
+   "stack": 0,
+   "labelled_instrs": 106
+  },
+  "kernel_rope_multi_f32_imrope=1_is_back=0": {
+   "instrs": 305,
+   "distinct": 73,
+   "undecoded": 0,
+   "regs": 29,
+   "stack": 0,
+   "labelled_instrs": 258
+  },
+  "kernel_set_rows_f32_i64_f16": {
+   "instrs": 200,
+   "distinct": 51,
+   "undecoded": 0,
+   "regs": 23,
+   "stack": 0,
+   "labelled_instrs": 174
+  },
+  "kernel_ssm_conv_f32_f32_4_nc=4_silu=1": {
+   "instrs": 59,
+   "distinct": 14,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 56
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=128_nc=4_silu=1": {
+   "instrs": 72,
+   "distinct": 22,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 67
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=16_nc=4_silu=1": {
+   "instrs": 71,
+   "distinct": 21,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 66
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=256_nc=4_silu=1": {
+   "instrs": 72,
+   "distinct": 22,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 67
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=2_nc=4_silu=1": {
+   "instrs": 71,
+   "distinct": 21,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 66
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=32_nc=4_silu=1": {
+   "instrs": 72,
+   "distinct": 22,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 67
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=64_nc=4_silu=1": {
+   "instrs": 72,
+   "distinct": 22,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 67
+  },
+  "kernel_ssm_conv_f32_f32_batched_4_ssm_conv_bs=8_nc=4_silu=1": {
+   "instrs": 71,
+   "distinct": 21,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 66
+  },
+  "kernel_swiglu_f32": {
+   "instrs": 60,
+   "distinct": 30,
+   "undecoded": 0,
+   "regs": 15,
+   "stack": 0,
+   "labelled_instrs": 53
+  },
+  "kernel_unary_f32_f32_4_op=102_cnt=0": {
+   "instrs": 108,
+   "distinct": 39,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 99
+  },
+  "kernel_unary_f32_f32_4_op=102_cnt=1": {
+   "instrs": 34,
+   "distinct": 18,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 31
+  },
+  "kernel_unary_f32_f32_4_op=106_cnt=0": {
+   "instrs": 112,
+   "distinct": 39,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 103
+  },
+  "kernel_unary_f32_f32_4_op=106_cnt=1": {
+   "instrs": 38,
+   "distinct": 18,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 35
+  },
+  "kernel_unary_f32_f32_4_op=10_cnt=0": {
+   "instrs": 96,
+   "distinct": 36,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 87
+  },
+  "kernel_unary_f32_f32_4_op=10_cnt=1": {
+   "instrs": 22,
+   "distinct": 15,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 19
+  },
+  "kernel_unary_f32_f32_4_op=115_cnt=0": {
+   "instrs": 116,
+   "distinct": 40,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 103
+  },
+  "kernel_unary_f32_f32_4_op=115_cnt=1": {
+   "instrs": 42,
+   "distinct": 19,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 35
+  },
+  "kernel_unary_f32_f32_op=102_cnt=0": {
+   "instrs": 96,
+   "distinct": 39,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 87
+  },
+  "kernel_unary_f32_f32_op=102_cnt=1": {
+   "instrs": 22,
+   "distinct": 18,
+   "undecoded": 0,
+   "regs": null,
+   "stack": null,
+   "labelled_instrs": 19
+  }
+ },
+ "opcodes": [
+  {
+   "opcode": 615,
+   "static_count": 4052,
+   "kernels": 40,
+   "status": "confirmed",
+   "meaning": "stack store (spill): one per element of a private array or cooperative tensor spilled to the stack; read back with 14982"
+  },
+  {
+   "opcode": 14982,
+   "static_count": 3169,
+   "kernels": 139,
+   "status": "confirmed",
+   "meaning": "load from a slot-addressed space into a register: the stack fill paired with 615 (n-1 per n spilled values) in the main program, the uniform/constant-buffer read in the preamble"
+  },
+  {
+   "opcode": 1020,
+   "static_count": 2760,
+   "kernels": 131,
+   "status": "confirmed",
+   "meaning": "f32 add, register + register"
+  },
+  {
+   "opcode": 11082,
+   "static_count": 2682,
+   "kernels": 145,
+   "status": "confirmed",
+   "meaning": "integer add, register + register"
+  },
+  {
+   "opcode": 12105,
+   "static_count": 2650,
+   "kernels": 79,
+   "status": "confirmed",
+   "meaning": "narrow integer (8/16-bit) -> f32 convert"
+  },
+  {
+   "opcode": 11079,
+   "static_count": 2610,
+   "kernels": 124,
+   "status": "confirmed",
+   "meaning": "integer add of an immediate (address offset such as t+3)"
+  },
+  {
+   "opcode": 3312,
+   "static_count": 2459,
+   "kernels": 116,
+   "status": "confirmed",
+   "meaning": "f32 multiply, register x register"
+  },
+  {
+   "opcode": 2216,
+   "static_count": 2441,
+   "kernels": 13,
+   "status": "confirmed",
+   "meaning": "f32 fused multiply-add with a 16-bit (half) source as the second operand, converted inside the instruction"
+  },
+  {
+   "opcode": 17195,
+   "static_count": 2084,
+   "kernels": 108,
+   "status": "confirmed",
+   "meaning": "16-bit shift right / bitfield extract by an immediate (ushort >> 3, (x >> 2) & 3); in the stack probes it splits 16-bit slot indices"
+  },
+  {
+   "opcode": 11095,
+   "static_count": 2078,
+   "kernels": 96,
+   "status": "likely",
+   "meaning": "16-bit integer add, register + register"
+  },
+  {
+   "opcode": 2232,
+   "static_count": 1920,
+   "kernels": 7,
+   "status": "likely",
+   "meaning": "f32 fused multiply-add of two 16-bit (half) multiplicands with an f32 addend (the f16 K\u00b7Q dot in flash_attn_ext_vec)"
+  },
+  {
+   "opcode": 2212,
+   "static_count": 1827,
+   "kernels": 86,
+   "status": "confirmed",
+   "meaning": "f32 fused multiply-add, all registers"
+  },
+  {
+   "opcode": 11757,
+   "static_count": 1536,
+   "kernels": 145,
+   "status": "confirmed",
+   "meaning": "integer multiply-add with an addend register (a*b+c, a*u+b, t*u+a)"
+  },
+  {
+   "opcode": 12320,
+   "static_count": 1430,
+   "kernels": 55,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12104,
+   "static_count": 1405,
+   "kernels": 125,
+   "status": "confirmed",
+   "meaning": "integer (32-bit) -> f32 convert"
+  },
+  {
+   "opcode": 11089,
+   "static_count": 1380,
+   "kernels": 111,
+   "status": "confirmed",
+   "meaning": "16-bit integer add of an immediate, also the 16-bit shift left by an immediate (the 16-bit sibling of 11079)"
+  },
+  {
+   "opcode": 11085,
+   "static_count": 1274,
+   "kernels": 146,
+   "status": "confirmed",
+   "meaning": "part of a 64-bit integer add (with 11082 and 12387)"
+  },
+  {
+   "opcode": 12387,
+   "static_count": 1260,
+   "kernels": 145,
+   "status": "confirmed",
+   "meaning": "part of a 64-bit integer add: the carry between the halves (with 11082 and 11085)"
+  },
+  {
+   "opcode": 454,
+   "static_count": 1225,
+   "kernels": 107,
+   "status": "confirmed",
+   "meaning": "bitwise and with an immediate, 16-bit"
+  },
+  {
+   "opcode": 574,
+   "static_count": 1097,
+   "kernels": 118,
+   "status": "confirmed",
+   "meaning": "set a register to zero (loop counters, zero vector elements; a nonzero constant is 12715)"
+  },
+  {
+   "opcode": 597,
+   "static_count": 1032,
+   "kernels": 150,
+   "status": "likely",
+   "meaning": "end of a divergent region: restores the lanes after a loop or branch (2 after a while loop, 1 after a do-while)"
+  },
+  {
+   "opcode": 13237,
+   "static_count": 1011,
+   "kernels": 95,
+   "status": "confirmed",
+   "meaning": "threadgroup load, 32-bit (computed address)"
+  },
+  {
+   "opcode": 602,
+   "static_count": 989,
+   "kernels": 150,
+   "status": "likely",
+   "meaning": "loop head: part of the entry guard of a loop whose trip count may be zero (absent in do-while)"
+  },
+  {
+   "opcode": 11724,
+   "static_count": 956,
+   "kernels": 143,
+   "status": "likely",
+   "meaning": "integer compare for a loop or branch condition"
+  },
+  {
+   "opcode": 612,
+   "static_count": 918,
+   "kernels": 131,
+   "status": "likely",
+   "meaning": "preamble only (918 of 918 in production): writes a register into a uniform slot (k5) for the main program"
+  },
+  {
+   "opcode": 12289,
+   "static_count": 901,
+   "kernels": 134,
+   "status": "confirmed",
+   "meaning": "integer compare-and-select with an immediate (umin, ?:)"
+  },
+  {
+   "opcode": 2864,
+   "static_count": 840,
+   "kernels": 33,
+   "status": "confirmed",
+   "meaning": "8x8 multiply-accumulate with an f32 operand (simdgroup_matrix half x float or float x float -> float): the non-MXU path matmul2d falls back to with f32 operands, 8 per 16x16x16 block; kernel_mul_mv_mma (half weights x float activations) uses it in production (840 in 33 kernels)"
+  },
+  {
+   "opcode": 15203,
+   "static_count": 792,
+   "kernels": 15,
+   "status": "confirmed",
+   "meaning": "simd_shuffle_down"
+  },
+  {
+   "opcode": 606,
+   "static_count": 758,
+   "kernels": 117,
+   "status": "likely",
+   "meaning": "control flow (loop), part"
+  },
+  {
+   "opcode": 17168,
+   "static_count": 750,
+   "kernels": 100,
+   "status": "confirmed",
+   "meaning": "bitfield extract from a 16-bit source into 32 bits (shift, width): (lane >> 1) & 3, lane >> 2 in the matmul2d loop form; was mislabelled the loop branch (the loop is 599/478/597)"
+  },
+  {
+   "opcode": 482,
+   "static_count": 698,
+   "kernels": 150,
+   "status": "confirmed",
+   "meaning": "forward branch past a loop when no lane enters it (offset always positive; absent in do-while)"
+  },
+  {
+   "opcode": 3317,
+   "static_count": 657,
+   "kernels": 15,
+   "status": "likely",
+   "meaning": "f32 multiply of two 16-bit (half) sources"
+  },
+  {
+   "opcode": 445,
+   "static_count": 646,
+   "kernels": 94,
+   "status": "confirmed",
+   "meaning": "bitwise and with an immediate of up to 8 bits, 16-bit source widened to 32 bits (lane & 1 in the matmul2d loop form; uint(ushort) & 255); a wider immediate is 447"
+  },
+  {
+   "opcode": 11067,
+   "static_count": 641,
+   "kernels": 103,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12947,
+   "static_count": 631,
+   "kernels": 36,
+   "status": "likely",
+   "meaning": "address arithmetic of stack (private) accesses, second form"
+  },
+  {
+   "opcode": 11080,
+   "static_count": 631,
+   "kernels": 112,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 443,
+   "static_count": 624,
+   "kernels": 47,
+   "status": "confirmed",
+   "meaning": "bitwise and"
+  },
+  {
+   "opcode": 5697,
+   "static_count": 616,
+   "kernels": 36,
+   "status": "confirmed",
+   "meaning": "MXU 16x16x16 multiply-accumulate, 16-bit operands (half/bf16), later K chunks"
+  },
+  {
+   "opcode": 13547,
+   "static_count": 616,
+   "kernels": 36,
+   "status": "confirmed",
+   "meaning": "MXU left-operand (A, tokens) load from device, 16-bit"
+  },
+  {
+   "opcode": 3328,
+   "static_count": 612,
+   "kernels": 20,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14209,
+   "static_count": 607,
+   "kernels": 63,
+   "status": "confirmed",
+   "meaning": "threadgroup store"
+  },
+  {
+   "opcode": 15078,
+   "static_count": 576,
+   "kernels": 6,
+   "status": "confirmed",
+   "meaning": "step of a simd_shuffle with a computed lane index (4 per shuffle, with 12340 x3, 11089 x3)"
+  },
+  {
+   "opcode": 13226,
+   "static_count": 560,
+   "kernels": 36,
+   "status": "confirmed",
+   "meaning": "MXU right-operand (B) load from threadgroup memory, 16-bit (one per 16x16 block of B)"
+  },
+  {
+   "opcode": 10605,
+   "static_count": 557,
+   "kernels": 35,
+   "status": "confirmed",
+   "meaning": "f32 compare-and-select (min, max, ?:)"
+  },
+  {
+   "opcode": 17165,
+   "static_count": 557,
+   "kernels": 109,
+   "status": "confirmed",
+   "meaning": "bitfield extract (shift-and-mask with constant position and width; extract_bits; x >> 24)"
+  },
+  {
+   "opcode": 12412,
+   "static_count": 543,
+   "kernels": 41,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13546,
+   "static_count": 539,
+   "kernels": 27,
+   "status": "confirmed",
+   "meaning": "device load, 64-bit (half4)"
+  },
+  {
+   "opcode": 11083,
+   "static_count": 519,
+   "kernels": 104,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14980,
+   "static_count": 508,
+   "kernels": 151,
+   "status": "confirmed",
+   "meaning": "read a 32-bit special register into a register: thread_position_in_grid (sr62), threadgroup_position_in_grid (sr55)"
+  },
+  {
+   "opcode": 15311,
+   "static_count": 508,
+   "kernels": 109,
+   "status": "likely",
+   "meaning": "part of a 64-bit shift left by an immediate (with 15230, 15320)"
+  },
+  {
+   "opcode": 13552,
+   "static_count": 474,
+   "kernels": 19,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12340,
+   "static_count": 466,
+   "kernels": 40,
+   "status": "likely",
+   "meaning": "lane-index arithmetic inside a computed-index simd_shuffle"
+  },
+  {
+   "opcode": 442,
+   "static_count": 426,
+   "kernels": 81,
+   "status": "confirmed",
+   "meaning": "bitwise and with an immediate (32-bit)"
+  },
+  {
+   "opcode": 610,
+   "static_count": 400,
+   "kernels": 43,
+   "status": "likely",
+   "meaning": "uniform/argument fetch (a buffer address before its first use)"
+  },
+  {
+   "opcode": 14981,
+   "static_count": 390,
+   "kernels": 149,
+   "status": "confirmed",
+   "meaning": "read a 16-bit special register into a register: thread_index_in_threadgroup (sr25), thread_index_in_simdgroup (sr46), simdgroup_index_in_threadgroup (sr47); was mislabelled threadgroup load (that probe forwarded the stored value, no load)"
+  },
+  {
+   "opcode": 2276,
+   "static_count": 384,
+   "kernels": 12,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12290,
+   "static_count": 376,
+   "kernels": 72,
+   "status": "confirmed",
+   "meaning": "integer compare with an immediate, then select (?: with a constant test; cond field 15 = bit test, 12 = equal)"
+  },
+  {
+   "opcode": 11170,
+   "static_count": 369,
+   "kernels": 138,
+   "status": "likely",
+   "meaning": "integer compare of two registers into the predicate register (loop condition)"
+  },
+  {
+   "opcode": 15230,
+   "static_count": 366,
+   "kernels": 104,
+   "status": "likely",
+   "meaning": "part of a 64-bit shift left by an immediate (with 15311, 15320)"
+  },
+  {
+   "opcode": 478,
+   "static_count": 364,
+   "kernels": 126,
+   "status": "confirmed",
+   "meaning": "loop back-edge: backward branch, one per loop (nested, sequential, do-while); offset always negative"
+  },
+  {
+   "opcode": 12715,
+   "static_count": 360,
+   "kernels": 107,
+   "status": "confirmed",
+   "meaning": "move an immediate into a register"
+  },
+  {
+   "opcode": 3313,
+   "static_count": 338,
+   "kernels": 58,
+   "status": "likely",
+   "meaning": "f32 multiply with a 16-bit (half) source operand"
+  },
+  {
+   "opcode": 13522,
+   "static_count": 324,
+   "kernels": 60,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13555,
+   "static_count": 321,
+   "kernels": 24,
+   "status": "confirmed",
+   "meaning": "device load, 32-bit"
+  },
+  {
+   "opcode": 11721,
+   "static_count": 320,
+   "kernels": 90,
+   "status": "likely",
+   "meaning": "64-bit multiply-add of a 32-bit value by an immediate (address arithmetic)"
+  },
+  {
+   "opcode": 13528,
+   "static_count": 310,
+   "kernels": 59,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 706,
+   "static_count": 302,
+   "kernels": 151,
+   "status": "confirmed",
+   "meaning": "end of program"
+  },
+  {
+   "opcode": 11756,
+   "static_count": 298,
+   "kernels": 84,
+   "status": "confirmed",
+   "meaning": "integer multiply, no addend (imul); with an addend register it is 11757"
+  },
+  {
+   "opcode": 10225,
+   "static_count": 295,
+   "kernels": 41,
+   "status": "confirmed",
+   "meaning": "f32 -> integer convert"
+  },
+  {
+   "opcode": 16969,
+   "static_count": 294,
+   "kernels": 61,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14245,
+   "static_count": 288,
+   "kernels": 47,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15320,
+   "static_count": 287,
+   "kernels": 104,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17685,
+   "static_count": 279,
+   "kernels": 36,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 598,
+   "static_count": 278,
+   "kernels": 124,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12589,
+   "static_count": 270,
+   "kernels": 32,
+   "status": "confirmed",
+   "meaning": "integer subtract from an immediate (imm - x; 0u - x, 31 - msb in clz)"
+  },
+  {
+   "opcode": 12300,
+   "static_count": 268,
+   "kernels": 81,
+   "status": "confirmed",
+   "meaning": "integer compare-and-select (umin, ?:)"
+  },
+  {
+   "opcode": 13520,
+   "static_count": 256,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13519,
+   "static_count": 249,
+   "kernels": 60,
+   "status": "confirmed",
+   "meaning": "device load, 16-bit (half)"
+  },
+  {
+   "opcode": 575,
+   "static_count": 233,
+   "kernels": 101,
+   "status": "likely",
+   "meaning": "companion of a 16-bit special-register read (14981): appears with lane/simdgroup/thread-in-threadgroup indices; earlier read as count of active lanes"
+  },
+  {
+   "opcode": 13525,
+   "static_count": 232,
+   "kernels": 64,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 16957,
+   "static_count": 231,
+   "kernels": 57,
+   "status": "likely",
+   "meaning": "shift right, arithmetic (int), immediate amount"
+  },
+  {
+   "opcode": 13582,
+   "static_count": 222,
+   "kernels": 73,
+   "status": "confirmed",
+   "meaning": "device load, 128-bit (float4)"
+  },
+  {
+   "opcode": 11169,
+   "static_count": 218,
+   "kernels": 58,
+   "status": "confirmed",
+   "meaning": "integer compare with an immediate into the predicate register (loop guard, break condition)"
+  },
+  {
+   "opcode": 13531,
+   "static_count": 208,
+   "kernels": 25,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11172,
+   "static_count": 203,
+   "kernels": 87,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12605,
+   "static_count": 185,
+   "kernels": 36,
+   "status": "likely",
+   "meaning": "16-bit integer subtract, register - register"
+  },
+  {
+   "opcode": 466,
+   "static_count": 180,
+   "kernels": 101,
+   "status": "confirmed",
+   "meaning": "threadgroup barrier"
+  },
+  {
+   "opcode": 15341,
+   "static_count": 176,
+   "kernels": 23,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17169,
+   "static_count": 173,
+   "kernels": 56,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13588,
+   "static_count": 173,
+   "kernels": 39,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13570,
+   "static_count": 165,
+   "kernels": 108,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12592,
+   "static_count": 165,
+   "kernels": 65,
+   "status": "confirmed",
+   "meaning": "integer subtract, register - register"
+  },
+  {
+   "opcode": 3792,
+   "static_count": 164,
+   "kernels": 11,
+   "status": "confirmed",
+   "meaning": "f32 round to nearest even (rint)"
+  },
+  {
+   "opcode": 10229,
+   "static_count": 164,
+   "kernels": 11,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10737,
+   "static_count": 162,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "f16 compare-and-select (min, max, ?:)"
+  },
+  {
+   "opcode": 13561,
+   "static_count": 160,
+   "kernels": 106,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11098,
+   "static_count": 158,
+   "kernels": 43,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11733,
+   "static_count": 153,
+   "kernels": 50,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13273,
+   "static_count": 132,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17333,
+   "static_count": 128,
+   "kernels": 99,
+   "status": "confirmed",
+   "meaning": "device store, 32-bit"
+  },
+  {
+   "opcode": 13202,
+   "static_count": 128,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "MXU right-operand load from threadgroup memory, int8"
+  },
+  {
+   "opcode": 2868,
+   "static_count": 128,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14221,
+   "static_count": 127,
+   "kernels": 48,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2884,
+   "static_count": 124,
+   "kernels": 2,
+   "status": "likely",
+   "meaning": "simdgroup_matrix 8x8 multiply-accumulate, half x half -> float"
+  },
+  {
+   "opcode": 1021,
+   "static_count": 121,
+   "kernels": 41,
+   "status": "confirmed",
+   "meaning": "f32 add with a 16-bit (half) second source: a half register, or an immediate exact in half (100.0, 65504.0)"
+  },
+  {
+   "opcode": 1028,
+   "static_count": 121,
+   "kernels": 56,
+   "status": "confirmed",
+   "meaning": "f32 add with a short float immediate (seen: 0.25 0.5 1 2.5 3.25 7 17 31 -2); other constants use 1021 (exact in half) or a 32-bit constant operand of 1020 (0.1, 1/3, 1e10)"
+  },
+  {
+   "opcode": 444,
+   "static_count": 116,
+   "kernels": 30,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17880,
+   "static_count": 113,
+   "kernels": 30,
+   "status": "confirmed",
+   "meaning": "bitwise xor"
+  },
+  {
+   "opcode": 12716,
+   "static_count": 112,
+   "kernels": 34,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3329,
+   "static_count": 112,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12593,
+   "static_count": 111,
+   "kernels": 41,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 447,
+   "static_count": 108,
+   "kernels": 12,
+   "status": "likely",
+   "meaning": "bitwise and with an immediate wider than 8 bits, 16-bit source widened to 32 bits (uint(ushort) & 0x7FF)"
+  },
+  {
+   "opcode": 12603,
+   "static_count": 106,
+   "kernels": 34,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17166,
+   "static_count": 99,
+   "kernels": 18,
+   "status": "confirmed",
+   "meaning": "shift right, logical (uint), register amount; also bitfield extract at a register offset ((a >> b) & m, extract_bits)"
+  },
+  {
+   "opcode": 13534,
+   "static_count": 99,
+   "kernels": 36,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12614,
+   "static_count": 98,
+   "kernels": 64,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 16994,
+   "static_count": 97,
+   "kernels": 24,
+   "status": "confirmed",
+   "meaning": "simd_sum, f32 (one instruction)"
+  },
+  {
+   "opcode": 13535,
+   "static_count": 96,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15359,
+   "static_count": 94,
+   "kernels": 14,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11071,
+   "static_count": 94,
+   "kernels": 37,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 603,
+   "static_count": 91,
+   "kernels": 73,
+   "status": "likely",
+   "meaning": "test of the predicate before a loop-skip branch (with 482)"
+  },
+  {
+   "opcode": 3680,
+   "static_count": 89,
+   "kernels": 42,
+   "status": "confirmed",
+   "meaning": "f32 reciprocal (division = multiply by reciprocal)"
+  },
+  {
+   "opcode": 1294,
+   "static_count": 89,
+   "kernels": 31,
+   "status": "confirmed",
+   "meaning": "f32 exp2 (exp = exp2 of x*log2 e)"
+  },
+  {
+   "opcode": 599,
+   "static_count": 86,
+   "kernels": 45,
+   "status": "confirmed",
+   "meaning": "lanes leave a loop: one per exit condition (a break adds one)"
+  },
+  {
+   "opcode": 11086,
+   "static_count": 86,
+   "kernels": 46,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12239,
+   "static_count": 85,
+   "kernels": 81,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 16975,
+   "static_count": 84,
+   "kernels": 79,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 595,
+   "static_count": 81,
+   "kernels": 49,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14983,
+   "static_count": 78,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15314,
+   "static_count": 75,
+   "kernels": 49,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3321,
+   "static_count": 74,
+   "kernels": 33,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12416,
+   "static_count": 73,
+   "kernels": 20,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3688,
+   "static_count": 72,
+   "kernels": 29,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17167,
+   "static_count": 72,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14496,
+   "static_count": 69,
+   "kernels": 12,
+   "status": "confirmed",
+   "meaning": "bitwise or"
+  },
+  {
+   "opcode": 12407,
+   "static_count": 65,
+   "kernels": 46,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 5691,
+   "static_count": 64,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "MXU multiply-accumulate with an f32 left operand, only when the matmul2d descriptor sets relaxed_precision (3rd flag); 2 per 16x32x32 tile (half: 4). 64 in upstream kernel_mul_mm"
+  },
+  {
+   "opcode": 1038,
+   "static_count": 61,
+   "kernels": 11,
+   "status": "confirmed",
+   "meaning": "f32 -> f16 convert (corrected 12-06: was listed as the reverse)"
+  },
+  {
+   "opcode": 456,
+   "static_count": 61,
+   "kernels": 14,
+   "status": "confirmed",
+   "meaning": "bitwise and, 16-bit"
+  },
+  {
+   "opcode": 719,
+   "static_count": 61,
+   "kernels": 26,
+   "status": "likely",
+   "meaning": "part of a 64-bit shift right by an immediate (with 17165)"
+  },
+  {
+   "opcode": 13529,
+   "static_count": 56,
+   "kernels": 3,
+   "status": "confirmed",
+   "meaning": "MXU left-operand load from device, int8"
+  },
+  {
+   "opcode": 12377,
+   "static_count": 53,
+   "kernels": 22,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12591,
+   "static_count": 49,
+   "kernels": 28,
+   "status": "confirmed",
+   "meaning": "integer subtract with an immediate"
+  },
+  {
+   "opcode": 13189,
+   "static_count": 47,
+   "kernels": 14,
+   "status": "confirmed",
+   "meaning": "threadgroup load, 16-bit (computed address)"
+  },
+  {
+   "opcode": 12411,
+   "static_count": 46,
+   "kernels": 22,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17360,
+   "static_count": 45,
+   "kernels": 37,
+   "status": "confirmed",
+   "meaning": "device store, 128-bit (float4/uint4)"
+  },
+  {
+   "opcode": 17192,
+   "static_count": 45,
+   "kernels": 8,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 427,
+   "static_count": 41,
+   "kernels": 36,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12391,
+   "static_count": 40,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11759,
+   "static_count": 39,
+   "kernels": 39,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13249,
+   "static_count": 38,
+   "kernels": 15,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13225,
+   "static_count": 38,
+   "kernels": 7,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12317,
+   "static_count": 37,
+   "kernels": 16,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14197,
+   "static_count": 37,
+   "kernels": 11,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 415,
+   "static_count": 34,
+   "kernels": 34,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14468,
+   "static_count": 33,
+   "kernels": 33,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12946,
+   "static_count": 33,
+   "kernels": 33,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11088,
+   "static_count": 33,
+   "kernels": 33,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14480,
+   "static_count": 32,
+   "kernels": 16,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14161,
+   "static_count": 32,
+   "kernels": 16,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13250,
+   "static_count": 32,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13227,
+   "static_count": 32,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17010,
+   "static_count": 29,
+   "kernels": 21,
+   "status": "likely",
+   "meaning": "simd_max, f32"
+  },
+  {
+   "opcode": 13579,
+   "static_count": 29,
+   "kernels": 20,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17339,
+   "static_count": 29,
+   "kernels": 20,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3316,
+   "static_count": 28,
+   "kernels": 9,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13201,
+   "static_count": 28,
+   "kernels": 5,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11068,
+   "static_count": 27,
+   "kernels": 13,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11760,
+   "static_count": 27,
+   "kernels": 10,
+   "status": "likely",
+   "meaning": "integer multiply-subtract by an immediate (b - a*3)"
+  },
+  {
+   "opcode": 11758,
+   "static_count": 26,
+   "kernels": 12,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17362,
+   "static_count": 26,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11737,
+   "static_count": 26,
+   "kernels": 7,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11181,
+   "static_count": 26,
+   "kernels": 26,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13548,
+   "static_count": 24,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11084,
+   "static_count": 24,
+   "kernels": 17,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12436,
+   "static_count": 24,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11720,
+   "static_count": 24,
+   "kernels": 24,
+   "status": "likely",
+   "meaning": "64-bit multiply by an immediate (with two 11082)"
+  },
+  {
+   "opcode": 10891,
+   "static_count": 24,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "count-leading-zeros core (clz = imm - this via 12589; clz(0) fixed up by 12288)"
+  },
+  {
+   "opcode": 17361,
+   "static_count": 24,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13584,
+   "static_count": 24,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13564,
+   "static_count": 23,
+   "kernels": 9,
+   "status": "likely",
+   "meaning": "device load, 64-bit integer"
+  },
+  {
+   "opcode": 12298,
+   "static_count": 22,
+   "kernels": 13,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11074,
+   "static_count": 22,
+   "kernels": 9,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12357,
+   "static_count": 21,
+   "kernels": 13,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12362,
+   "static_count": 21,
+   "kernels": 13,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3320,
+   "static_count": 21,
+   "kernels": 6,
+   "status": "confirmed",
+   "meaning": "f32 multiply by an immediate"
+  },
+  {
+   "opcode": 14222,
+   "static_count": 20,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12234,
+   "static_count": 19,
+   "kernels": 12,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12382,
+   "static_count": 18,
+   "kernels": 5,
+   "status": "likely",
+   "meaning": "compare with an immediate, then select, 16-bit values (half ?: on a bit test)"
+  },
+  {
+   "opcode": 12299,
+   "static_count": 18,
+   "kernels": 9,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11188,
+   "static_count": 16,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "MXU 16x16x16 multiply-accumulate, int8 operands"
+  },
+  {
+   "opcode": 12393,
+   "static_count": 16,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12590,
+   "static_count": 15,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11072,
+   "static_count": 15,
+   "kernels": 13,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12577,
+   "static_count": 15,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12319,
+   "static_count": 14,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 886,
+   "static_count": 14,
+   "kernels": 7,
+   "status": "confirmed",
+   "meaning": "f16 multiply by an immediate"
+  },
+  {
+   "opcode": 637,
+   "static_count": 13,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11753,
+   "static_count": 13,
+   "kernels": 13,
+   "status": "confirmed",
+   "meaning": "integer multiply by an immediate"
+  },
+  {
+   "opcode": 10626,
+   "static_count": 13,
+   "kernels": 12,
+   "status": "confirmed",
+   "meaning": "f32 compare-and-select with an immediate (min, max, ?:)"
+  },
+  {
+   "opcode": 12578,
+   "static_count": 13,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12595,
+   "static_count": 13,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12246,
+   "static_count": 13,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2592,
+   "static_count": 13,
+   "kernels": 3,
+   "status": "confirmed",
+   "meaning": "f32 log2 (log = log2 x * ln 2)"
+  },
+  {
+   "opcode": 12287,
+   "static_count": 12,
+   "kernels": 6,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12576,
+   "static_count": 12,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15312,
+   "static_count": 12,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "shift left, register amount"
+  },
+  {
+   "opcode": 17012,
+   "static_count": 12,
+   "kernels": 9,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11814,
+   "static_count": 12,
+   "kernels": 12,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12397,
+   "static_count": 12,
+   "kernels": 11,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11075,
+   "static_count": 12,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11725,
+   "static_count": 11,
+   "kernels": 11,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17348,
+   "static_count": 11,
+   "kernels": 8,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14206,
+   "static_count": 10,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13234,
+   "static_count": 10,
+   "kernels": 10,
+   "status": "confirmed",
+   "meaning": "threadgroup atomic read-modify-write, static address (threadgroup variable declared in the body)"
+  },
+  {
+   "opcode": 11762,
+   "static_count": 10,
+   "kernels": 10,
+   "status": "likely",
+   "meaning": "integer multiply by an immediate, second form"
+  },
+  {
+   "opcode": 11767,
+   "static_count": 10,
+   "kernels": 10,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10629,
+   "static_count": 10,
+   "kernels": 5,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2213,
+   "static_count": 10,
+   "kernels": 7,
+   "status": "likely",
+   "meaning": "f32 fused multiply-add with a 16-bit (half) addend"
+  },
+  {
+   "opcode": 12240,
+   "static_count": 9,
+   "kernels": 8,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13573,
+   "static_count": 9,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17170,
+   "static_count": 9,
+   "kernels": 3,
+   "status": "likely",
+   "meaning": "16-bit shift right by a register amount"
+  },
+  {
+   "opcode": 10625,
+   "static_count": 9,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11726,
+   "static_count": 8,
+   "kernels": 5,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17342,
+   "static_count": 8,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "device store, 64-bit (uint2/float2)"
+  },
+  {
+   "opcode": 1298,
+   "static_count": 8,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13583,
+   "static_count": 8,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 796,
+   "static_count": 8,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "f16 add"
+  },
+  {
+   "opcode": 12386,
+   "static_count": 7,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11761,
+   "static_count": 7,
+   "kernels": 7,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13549,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11178,
+   "static_count": 6,
+   "kernels": 6,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12378,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17879,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "bitwise xor with an immediate (32-bit)"
+  },
+  {
+   "opcode": 12573,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12236,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15321,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 720,
+   "static_count": 6,
+   "kernels": 2,
+   "status": "likely",
+   "meaning": "part of a 64-bit shift right by a register (with 17166)"
+  },
+  {
+   "opcode": 15089,
+   "static_count": 6,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "simd_shuffle_xor"
+  },
+  {
+   "opcode": 12594,
+   "static_count": 6,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2228,
+   "static_count": 6,
+   "kernels": 3,
+   "status": "confirmed",
+   "meaning": "f32 fused multiply-add with a 16-bit (half) source as the first operand"
+  },
+  {
+   "opcode": 5664,
+   "static_count": 5,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12717,
+   "static_count": 5,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14212,
+   "static_count": 5,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "threadgroup store, form used by atomic_store_explicit (14206 for a static address)"
+  },
+  {
+   "opcode": 11106,
+   "static_count": 5,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17297,
+   "static_count": 4,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11107,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11110,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11111,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14173,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2886,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "likely",
+   "meaning": "simdgroup_matrix 8x8 multiply, half x half -> float, first (accumulator known zero)"
+  },
+  {
+   "opcode": 17363,
+   "static_count": 4,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14247,
+   "static_count": 4,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 14246,
+   "static_count": 4,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 5659,
+   "static_count": 4,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 1025,
+   "static_count": 4,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "f32 add with both sources 16-bit (half)"
+  },
+  {
+   "opcode": 5669,
+   "static_count": 4,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12247,
+   "static_count": 4,
+   "kernels": 4,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17893,
+   "static_count": 4,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "bitwise xor, 16-bit"
+  },
+  {
+   "opcode": 646,
+   "static_count": 3,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10742,
+   "static_count": 3,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10732,
+   "static_count": 3,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10583,
+   "static_count": 3,
+   "kernels": 3,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2880,
+   "static_count": 3,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 460,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12110,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17883,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 643,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12965,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17306,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11741,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12944,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11789,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12388,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17020,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10746,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 15368,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11791,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13537,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13543,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2220,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "f32 fused multiply-add with an immediate multiplier"
+  },
+  {
+   "opcode": 3872,
+   "static_count": 2,
+   "kernels": 2,
+   "status": "confirmed",
+   "meaning": "f32 reciprocal square root"
+  },
+  {
+   "opcode": 12235,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3968,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10606,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12417,
+   "static_count": 2,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12385,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 17324,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "device store, 64-bit (half4)"
+  },
+  {
+   "opcode": 17684,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11754,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 634,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13240,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "threadgroup atomic read-modify-write, computed address (add/max/min/or/exchange/compare-exchange share it)"
+  },
+  {
+   "opcode": 14509,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "16-bit bitwise or"
+  },
+  {
+   "opcode": 11795,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "likely",
+   "meaning": "16-bit integer multiply"
+  },
+  {
+   "opcode": 11765,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12616,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 619,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12582,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12413,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 13558,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12119,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2882,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3808,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "f32 floor"
+  },
+  {
+   "opcode": 3824,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 2214,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "confirmed",
+   "meaning": "f32 fused multiply-add with an immediate addend"
+  },
+  {
+   "opcode": 3344,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12238,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3504,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 3120,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10616,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 10615,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12338,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 11766,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12310,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  },
+  {
+   "opcode": 12043,
+   "static_count": 1,
+   "kernels": 1,
+   "status": "unknown",
+   "meaning": ""
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "20261206-0004",
+ "items": [
+  "driver/first_touch"
+ ],
+ "args": [
+  "firsttouch",
+  "256"
+ ],
+ "verify": {
+  "device": "Apple M5",
+  "input": {
+   "iters": 2000,
+   "kernel": "busy_k",
+   "seed": "none (deterministic: x = t)",
+   "threads": 262144
+  },
+  "pass": 1,
+  "cmd": "verify",
+  "ratio": 1.0008783295935026,
+  "run1_us": 1375.7499982602894,
+  "run2_us": 1376.9583601970226
+ },
+ "verified": true,
+ "result": {
+  "shared_gpu_us_runs": [
+   2040.1666697580367,
+   2098.5000010114163,
+   2079.750003758818,
+   2259.8749783355743
+  ],
+  "device": "Apple M5",
+  "cmd": "firsttouch",
+  "private_gpu_us_runs": [
+   2327.2499965969473,
+   2313.0833578761667,
+   2157.0833341684192,
+   2284.3333426862955
+  ],
+  "MB": 256
+ },
+ "sec": 0.14,
+ "env_before": {
+  "time": "2026-12-06T20:57:01",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=0 \"Device Utilization %\"=0 \"In use system memory\"=386580480",
+  "heavy": [],
+  "load": "{ 2.46 2.13 1.93 }"
+ },
+ "env_after": {
+  "time": "2026-12-06T20:57:01",
+  "swap": "total = 4096.00M  used = 2689.94M  free = 1406.06M  (encrypted)",
+  "free_gb": 124,
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+  "gpu": "\"Renderer Utilization %\"=9 \"Device Utilization %\"=87 \"In use system memory\"=307888128",
+  "heavy": [],
+  "load": "{ 2.46 2.13 1.93 }"
+ }
+}

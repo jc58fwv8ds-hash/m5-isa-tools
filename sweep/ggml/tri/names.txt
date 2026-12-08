@@ -1,0 +1,12 @@
+00000 kernel_tri_bf16_3
+00001 kernel_tri_f16_2
+00002 kernel_tri_bf16_2
+00003 kernel_tri_f32_1
+00004 kernel_tri_bf16_1
+00005 kernel_tri_f32_3
+00006 kernel_tri_bf16_0
+00007 kernel_tri_f32_2
+00008 kernel_tri_f16_3
+00009 kernel_tri_f16_1
+00010 kernel_tri_f16_0
+00011 kernel_tri_f32_0

@@ -1,0 +1,4 @@
+00000 kernel_soft_max_f32_4
+00001 kernel_soft_max_f32
+00002 kernel_soft_max_f16_4
+00003 kernel_soft_max_f16

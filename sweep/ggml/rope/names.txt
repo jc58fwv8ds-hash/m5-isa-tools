@@ -1,0 +1,8 @@
+00000 kernel_rope_vision_f16
+00001 kernel_rope_multi_f16
+00002 kernel_rope_neox_f32
+00003 kernel_rope_vision_f32
+00004 kernel_rope_multi_f32
+00005 kernel_rope_norm_f16
+00006 kernel_rope_neox_f16
+00007 kernel_rope_norm_f32

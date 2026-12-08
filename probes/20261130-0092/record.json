@@ -1,0 +1,262 @@
+{
+ "id": "20261130-0092",
+ "item": "xop/shl_uint",
+ "family": "operands",
+ "target": "instruction",
+ "hypothesis": "shl on uint: the opcode bits stay, the operand fields change with where the second operand lives",
+ "how": "same loads in all kernels; v_reg: two registers, v_imm: an immediate, v_uniform: a constant-buffer scalar, v_tgmem: a threadgroup value",
+ "time": "2026-11-30T01:11:29",
+ "env": {
+  "free_gb": 76.5,
+  "swap": "total = 6144.00M  used = 4459.75M  free = 1684.25M  (encrypted)",
+  "therm": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded"
+ },
+ "compile_sec": 0.11,
+ "kernels": {
+  "base": {
+   "role": "base",
+   "code_bytes": 122,
+   "body_bytes": 114,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 504,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f080302182210400f040302000200c041008000000034a710e62f0c0306030610c000202751000600000f000302012610400e000000",
+   "body_sha1": "c0ef785b6b5b"
+  },
+  "v_reg": {
+   "role": "variant",
+   "code_bytes": 144,
+   "body_bytes": 136,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 504,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f080302182210400f040302000200c041008000000034a710262b0007803870a312c0832704001a2600a0020882203400002f0c0306034610402751000600000f000302010610400e000000",
+   "body_sha1": "c9865db30973"
+  },
+  "v_imm": {
+   "role": "variant",
+   "code_bytes": 144,
+   "body_bytes": 136,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 504,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302000200c041008000000034a710062f00041a2d00a302208024002700041a2500a302208020002f0c0306032610402751000600000f000302010610400e000000",
+   "body_sha1": "417372121208"
+  },
+  "v_uniform": {
+   "role": "variant",
+   "code_bytes": 134,
+   "body_bytes": 126,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 560,
+   "body_hex": "1c8a08270f000300804400a0410080000000b30407805030a342c4830e0000000600060006000600060006000600060006000600060006001ca010060f040302182210402f080302000200c041008000000034a710062f00001a2600a0029884003400002f100306032610402751000600000f000302010610400e000000",
+   "body_sha1": "bfcb78e4d672"
+  },
+  "v_tgmem": {
+   "role": "variant",
+   "code_bytes": 164,
+   "body_bytes": 156,
+   "regs": null,
+   "stack": null,
+   "meta_bytes": 504,
+   "body_hex": "0e000000060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006000600060006001ca010062f080302182210400f0403020002004034a71426330b06003268a30a40802f0c0306030611c000202751000600002f0c03061a0610c04100800000002b0007803870a30ac4832704001a2600a0020881203400000f000302010610400e000000",
+   "body_sha1": "f753050ea95e"
+  }
+ },
+ "diffs": {
+  "v_reg": {
+   "similarity": 0.832,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "10e6",
+     "variant_at": 84,
+     "variant": "1026 2b00 0780 3870 a312 c083 2704 001a 2600 a002 0882 2034 0000"
+    },
+    {
+     "op": "replace",
+     "base_at": 90,
+     "base": "0306 10c0 0020",
+     "variant_at": 114,
+     "variant": "0346 1040"
+    },
+    {
+     "op": "replace",
+     "base_at": 106,
+     "base": "0126",
+     "variant_at": 128,
+     "variant": "0106"
+    }
+   ],
+   "n_spans": 3,
+   "meta": {
+    "words": [
+     [
+      184,
+      4,
+      5
+     ]
+    ]
+   }
+  },
+  "v_imm": {
+   "similarity": 0.8,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 60,
+     "base": "2f08",
+     "variant_at": 60,
+     "variant": "0f04"
+    },
+    {
+     "op": "replace",
+     "base_at": 68,
+     "base": "0f04",
+     "variant_at": 68,
+     "variant": "2f08"
+    },
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "10e6",
+     "variant_at": 84,
+     "variant": "1006 2f00 041a 2d00 a302 2080 2400 2700 041a 2500 a302 2080 2000"
+    },
+    {
+     "op": "replace",
+     "base_at": 90,
+     "base": "0306 10c0 0020",
+     "variant_at": 114,
+     "variant": "0326 1040"
+    },
+    {
+     "op": "replace",
+     "base_at": 106,
+     "base": "0126",
+     "variant_at": 128,
+     "variant": "0106"
+    }
+   ],
+   "n_spans": 5,
+   "meta": {
+    "words": []
+   }
+  },
+  "v_uniform": {
+   "similarity": 0.583,
+   "spans": [
+    {
+     "op": "insert",
+     "base_at": 0,
+     "base": "",
+     "variant_at": 0,
+     "variant": "1c8a 0827 0f00 0300 8044 00a0 4100 8000 0000 b304 0780 5030 a342 c483"
+    },
+    {
+     "op": "delete",
+     "base_at": 28,
+     "base": "0600 0600 0600 0600 0600 0600 0600 0600 0600 0600 0600 0600 0600 0600",
+     "variant_at": 56,
+     "variant": ""
+    },
+    {
+     "op": "replace",
+     "base_at": 60,
+     "base": "2f08",
+     "variant_at": 60,
+     "variant": "0f04"
+    },
+    {
+     "op": "replace",
+     "base_at": 68,
+     "base": "0f04",
+     "variant_at": 68,
+     "variant": "2f08"
+    },
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "10e6 2f0c",
+     "variant_at": 84,
+     "variant": "1006 2f00 001a 2600 a002 9884 0034 0000 2f10"
+    },
+    {
+     "op": "replace",
+     "base_at": 90,
+     "base": "0306 10c0 0020",
+     "variant_at": 104,
+     "variant": "0326 1040"
+    },
+    {
+     "op": "replace",
+     "base_at": 106,
+     "base": "0126",
+     "variant_at": 118,
+     "variant": "0106"
+    }
+   ],
+   "n_spans": 7,
+   "meta": {
+    "size": [
+     504,
+     560
+    ]
+   }
+  },
+  "v_tgmem": {
+   "similarity": 0.741,
+   "spans": [
+    {
+     "op": "replace",
+     "base_at": 74,
+     "base": "00c0 4100 8000 0000",
+     "variant_at": 74,
+     "variant": "0040"
+    },
+    {
+     "op": "replace",
+     "base_at": 84,
+     "base": "10e6",
+     "variant_at": 78,
+     "variant": "1426 330b 0600 3268 a30a 4080"
+    },
+    {
+     "op": "replace",
+     "base_at": 92,
+     "base": "10c0",
+     "variant_at": 96,
+     "variant": "11c0"
+    },
+    {
+     "op": "insert",
+     "base_at": 102,
+     "base": "",
+     "variant_at": 106,
+     "variant": "2f0c 0306 1a06 10c0 4100 8000 0000 2b00 0780 3870 a30a c483 2704 001a 2600 a002 0881 2034 0000"
+    },
+    {
+     "op": "replace",
+     "base_at": 106,
+     "base": "0126",
+     "variant_at": 148,
+     "variant": "0106"
+    }
+   ],
+   "n_spans": 5,
+   "meta": {
+    "words": []
+   }
+  }
+ },
+ "facts": [
+  "v_reg vs base: body 114 -> 136 bytes, 3 differing spans, regs None -> None, stack None -> None",
+  "v_imm vs base: body 114 -> 136 bytes, 5 differing spans, regs None -> None, stack None -> None",
+  "v_uniform vs base: body 114 -> 126 bytes, 7 differing spans, regs None -> None, stack None -> None",
+  "v_tgmem vs base: body 114 -> 156 bytes, 5 differing spans, regs None -> None, stack None -> None"
+ ],
+ "estimates": [],
+ "next": []
+}

@@ -1,0 +1,740 @@
+    0:  14982 x2   load from a slot-addressed space int len 8 r109 #69258444800 #8 #0 #16
+    c:  13570 x1   ?                                    len 8 r2464 #34603008 #536873010 r2459 #0 #0 #44 #1
+   14:  13579 x1   ?                                    len 8 r2599 #2097152 #536873074 r2459 #0 #0 #0 #1
+   1c:  13570 x1   ?                                    len 8 r2461 #3145728 #536873010 r2459 #0 #0 #116 #1
+   24:  13561 x3   ?                                    len 8 r116 #4194304 #536872978 r2459 #0 #0 #40 #1
+   3c:  13570 x1   ?                                    len 14 r2459 #137446293504 #536873010 r2459 #0 #0 #152 #1
+   4a:  12589 x1   integer subtract from an immediate ( len 12 r118 #16777248 #0 r114 #32
+   56:  12290 x1   ?                                    len 10 r122 #32 #13 r114 #32 #0 r118 #16 r114 #32
+   60:  12589 x1   integer subtract from an immediate ( len 12 r118 #33554464 #0 r107 #32
+   6c:  12104 x1   integer (32-bit) -> f32 convert      len 10 r123 #32 #4 #0 r122 #0
+   76:  12290 x1   ?                                    len 10 r124 #32 #13 r107 #32 #0 r118 #16 r107 #32
+   80:  12104 x1   integer (32-bit) -> f32 convert      len 10 r130 #32 #4 #0 r124 #0
+   8a:   3680 x1   f32 reciprocal (division = multiply  len 10 r125 #32 r123 #0
+   94:   3312 x1   f32 multiply, register x register    len 4 r119 #32 r125 #0 r130 #0
+   98:  10225 x1   f32 -> integer convert               len 10 r118 #0 #4 #1 r119 #0
+   a2:  12589 x1   integer subtract from an immediate ( len 12 r126 #32 #0 r115 #32
+   ae:  10225 x1   f32 -> integer convert               len 10 r120 #32 #4 #1 r130 #32
+   b8:  12290 x1   ?                                    len 10 r121 #32 #13 r115 #32 #0 r126 #16 r115 #32
+   c2:  12104 x1   integer (32-bit) -> f32 convert      len 10 r129 #32 #4 #0 r121 #0
+   cc:  12589 x1   integer subtract from an immediate ( len 12 r127 #32 #0 r108 #32
+   d8:  12592 x1   integer subtract, register - registe len 12 r126 #32 r124 #32 r120 #16
+   e4:  12290 x1   ?                                    len 10 r120 #32 #13 r108 #0 #0 r127 #16 r108 #0
+   ee:  12104 x2   integer (32-bit) -> f32 convert      len 10 r127 #32 #5 #0 r126 #16
+  102:   2212 x1   f32 fused multiply-add, all register len 8 r126 #32 r119 #32 r123 #18 r130 #16
+  10a:   3680 x1   f32 reciprocal (division = multiply  len 10 r123 #32 r129 #0
+  114:   3312 x1   f32 multiply, register x register    len 4 r130 #32 r125 #32 r127 #16
+  118:  12104 x1   integer (32-bit) -> f32 convert      len 10 r127 #32 #4 #0 r118 #32
+  122:   2212 x1   f32 fused multiply-add, all register len 4 r126 #32 r125 #16 r126 #16 r130 #16
+  126:  10225 x1   f32 -> integer convert               len 10 r128 #32 #4 #1 r133 #32
+  130:  12716 x1   ?                                    len 8 r451 #32 #5120
+  138:   3312 x1   f32 multiply, register x register    len 4 r125 #32 r123 #0 r133 #0
+  13c:   1020 x1   f32 add, register + register         len 6 r127 #32 r119 #16 r127 #18
+  142:  10225 x1   f32 -> integer convert               len 10 r119 #32 #4 #1 r125 #32
+  14c:  12592 x1   integer subtract, register - registe len 12 r128 #32 r120 #32 r128 #16
+  158:   1021 x1   f32 add with a 16-bit (half) second  len 4 r126 #32 r126 #16 r451 #0
+  15c:  12104 x1   integer (32-bit) -> f32 convert      len 10 r130 #32 #5 #0 r128 #16
+  166:   1020 x1   f32 add, register + register         len 4 r126 #32 r126 #16 r127 #16
+  16a:  12104 x1   integer (32-bit) -> f32 convert      len 10 r127 #32 #4 #0 r119 #32
+  174:   2212 x1   f32 fused multiply-add, all register len 8 r128 #32 r125 #0 r129 #18 r133 #16
+  17c:  10225 x1   f32 -> integer convert               len 10 r126 #32 #5 #1 r126 #16
+  186:   3312 x1   f32 multiply, register x register    len 4 r130 #32 r123 #32 r130 #16
+  18a:   2212 x1   f32 fused multiply-add, all register len 6 r123 #32 r123 #16 r128 #16 r130 #16
+  190:   1020 x1   f32 add, register + register         len 6 r125 #32 r125 #16 r127 #18
+  196:  11082 x1   integer add, register + register     len 12 r118 #32 r126 #16 r118 #16
+  1a2:   1021 x1   f32 add with a 16-bit (half) second  len 4 r123 #32 r123 #16 r451 #16
+  1a6:  11756 x1   integer multiply-add (imul, imad)    len 14 r122 #32 r118 #32 r122 #16 #0
+  1b4:   1020 x1   f32 add, register + register         len 4 r123 #32 r123 #16 r125 #16
+  1b8:  10225 x1   f32 -> integer convert               len 10 r123 #32 #5 #1 r123 #16
+  1c2:  12387 x1   part of a 64-bit integer add: the ca len 10 r442 #32 #9 r124 #16 r122 #16 #1 #0
+  1cc:  12593 x1   ?                                    len 12 r118 #32 r118 #16 r442 #16
+  1d8:  17880 x1   bitwise xor                          len 4 r114 #32 r114 #16 r107 #16
+  1dc:  11082 x1   integer add, register + register     len 12 r107 #32 r123 #16 r119 #16
+  1e8:  12589 x1   integer subtract from an immediate ( len 12 r122 #32 #0 r118 #32
+  1f4:  11756 x1   integer multiply-add (imul, imad)    len 14 r119 #32 r107 #32 r121 #16 #0
+  202:  12290 x1   ?                                    len 10 r114 #32 #13 r114 #16 #0 r122 #16 r118 #16
+  20c:  12589 x1   integer subtract from an immediate ( len 12 r118 #32 #0 r114 #32
+  218:  12387 x1   part of a 64-bit integer add: the ca len 10 r440 #32 #9 r120 #16 r119 #16 #1 #0
+  222:  12290 x1   ?                                    len 8 r118 #32 #13 r114 #32 #0 r118 #16 r114 #32
+  22a:    612 x1   ?                                    len 4 k5:7a97016020 #0 #0 r114 #16
+  22e:  12104 x1   integer (32-bit) -> f32 convert      len 10 r114 #32 #4 #0 r118 #32
+  238:    612 x2   ?                                    len 4 k5:7a97016068 #0 #0 r106 #32
+  240:  12593 x1   ?                                    len 12 r118 #32 r107 #16 r440 #16
+  24c:  17880 x1   bitwise xor                          len 4 r107 #32 r115 #16 r108 #16
+  250:  12589 x1   integer subtract from an immediate ( len 12 r108 #32 #0 r118 #32
+  25c:    612 x1   ?                                    len 4 k5:7a970160f8 #0 #0 r114 #32
+  260:  12290 x1   ?                                    len 10 r107 #32 #13 r107 #16 #0 r108 #16 r118 #16
+  26a:   3688 x1   ?                                    len 10 k5:7a97016140 #0 #0 r114 #16
+  274:  12589 x1   integer subtract from an immediate ( len 12 r108 #32 #0 r107 #32
+  280:    612 x1   ?                                    len 4 k5:7a97016188 #0 #0 r107 #32
+  284:  12290 x1   ?                                    len 8 r108 #32 #13 r107 #16 #0 r108 #16 r107 #16
+  28c:  12589 x1   integer subtract from an immediate ( len 12 r107 #67108896 #0 r111 #32
+  298:  12104 x1   integer (32-bit) -> f32 convert      len 10 r118 #32 #4 #0 r108 #32
+  2a2:  12290 x1   ?                                    len 8 r107 #32 #13 r111 #32 #0 r107 #16 r111 #32
+  2aa:  12589 x1   integer subtract from an immediate ( len 12 r114 #32 #0 r112 #32
+  2b6:  12104 x1   integer (32-bit) -> f32 convert      len 10 r115 #32 #4 #0 r107 #32
+  2c0:  12290 x1   ?                                    len 8 r114 #32 #13 r112 #32 #0 r114 #16 r112 #32
+  2c8:    612 x1   ?                                    len 4 k5:7a970161d0 #0 #0 r108 #16
+  2cc:  12104 x1   integer (32-bit) -> f32 convert      len 10 r108 #32 #4 #0 r114 #0
+  2d6:    612 x1   ?                                    len 4 k5:7a97016218 #0 #0 r118 #32
+  2da:   3688 x1   ?                                    len 10 k5:7a97016260 #0 #0 r118 #16
+  2e4:    612 x2   ?                                    len 4 k5:7a970162a8 #0 #0 r111 #16
+  2ec:   3688 x1   ?                                    len 10 k5:7a97016338 #0 #0 r115 #0
+  2f6:    612 x1   ?                                    len 4 k5:7a97016380 #0 #0 r107 #16
+  2fa:   3688 x1   ?                                    len 10 k5:7a970163c8 #0 #0 r108 #32
+  304:  11079 x1   integer add of an immediate (address len 12 r112 #134217760 #63 r116 #16
+  310:  12715 x1   move an immediate into a register    len 8 r111 #32 #4294967295
+  318:  12289 x1   integer compare-and-select with an i len 10 r116 #32 #13 r112 #0 #0 r111 #32 #0
+  322:  11079 x1   integer add of an immediate (address len 12 r107 #32 #31 r106 #16
+  32e:  17165 x1   bitfield extract (shift-and-mask wit len 14 r116 #32 #0 r116 #16 #26 #32
+  33c:  12289 x1   integer compare-and-select with an i len 10 r106 #32 #13 r107 #32 #0 r111 #16 #0
+  346:    612 x1   ?                                    len 4 k5:7a97016410 #0 #0 r115 #16
+  34a:  17165 x1   bitfield extract (shift-and-mask wit len 14 r111 #32 #0 r106 #16 #27 #32
+  358:  11079 x1   integer add of an immediate (address len 12 r106 #268435488 #0 r117 #1040
+  364:  11082 x1   integer add, register + register     len 12 r112 #32 r112 #16 r116 #16
+  370:  16957 x1   ~shift right, arithmetic (int), imme len 12 r106 #32 r106 #24 #4
+  37c:    612 x1   ?                                    len 4 k5:7a97016458 #0 #0 r114 #16
+  380:  16975 x1   ?                                    len 12 k5:7a970164a0 #0 #0 r112 #24 #6
+  38c:  11082 x1   integer add, register + register     len 12 r107 #32 r107 #16 r111 #16
+  398:    612 x1   ?                                    len 4 k5:7a970164e8 #0 #0 r108 #16
+  39c:  16975 x1   ?                                    len 12 k5:7a97016530 #0 #0 r107 #24 #5
+  3a8:  11079 x1   integer add of an immediate (address len 12 r111 #32 #0 r106 #800
+  3b4:    612 x1   ?                                    len 4 k5:7a97016578 #0 #0 r106 #32
+  3b8:  11079 x1   integer add of an immediate (address len 12 r107 #32 #0 r106 #544
+  3c4:    612 x1   ?                                    len 4 k5:7a970165c0 #0 #0 r111 #32
+  3c8:  11079 x1   integer add of an immediate (address len 12 r107 #32 #0 r107 #1040
+  3d4:  11082 x1   integer add, register + register     len 12 r106 #32 r106 #16 r106 #784
+  3e0:  11079 x2   integer add of an immediate (address len 12 r108 #536870944 #0 r113 #1040
+  3f8:  16957 x1   ~shift right, arithmetic (int), imme len 12 r108 #32 r108 #24 #4
+  404:    612 x2   ?                                    len 4 k5:7a97016608 #0 #0 r107 #32
+  40c:  11098 x2   ?                                    len 12 k5:7a97016698 #0 #0 #16 r111 #16
+  424:  11079 x1   integer add of an immediate (address len 12 r107 #32 #0 r108 #800
+  430:  11098 x1   ?                                    len 12 k5:7a97016728 #0 #0 #16 r106 #16
+  43c:    612 x2   ?                                    len 4 k5:7a97016770 #0 #0 r108 #32
+  444:  15311 x1   ?                                    len 14 r106 #1073741856 #0 r109 #32 #13 #32
+  452:  11098 x1   ?                                    len 12 k5:7a97016800 #0 #0 #128 r107 #16
+  45e:  11082 x1   integer add, register + register     len 12 r107 #32 r108 #32 r108 #288
+  46a:  11079 x2   integer add of an immediate (address len 12 r108 #32 #0 r108 #1040
+  482:  16957 x1   ~shift right, arithmetic (int), imme len 12 r106 #32 r106 #24 #5
+  48e:    612 x2   ?                                    len 4 k5:7a97016848 #0 #0 r108 #32
+  496:  11098 x2   ?                                    len 12 k5:7a970168d8 #0 #0 #128 r108 #16
+  4ae:  11082 x1   integer add, register + register     len 12 r107 #32 r106 #32 r106 #288
+  4ba:    612 x1   ?                                    len 4 k5:7a97016968 #0 #0 r109 #16
+  4be:  11079 x1   integer add of an immediate (address len 12 r108 #32 #0 r107 #784
+  4ca:    612 x3   ?                                    len 4 k5:7a970169b0 #0 #0 r110 #16
+  4d6:  11079 x1   integer add of an immediate (address len 12 r107 #32 #0 r106 #1056
+  4e2:  11098 x1   ?                                    len 12 k5:7a97016a88 #0 #0 #128 r108 #16
+  4ee:  11079 x1   integer add of an immediate (address len 12 r106 #32 #0 r106 #784
+  4fa:    612 x1   ?                                    len 4 k5:7a97016ad0 #0 #0 r107 #32
+  4fe:  11098 x1   ?                                    len 12 k5:7a97016b18 #0 #0 #128 r107 #16
+  50a:    612 x1   ?                                    len 4 k5:7a97016b60 #0 #0 r106 #32
+  50e:  11098 x1   ?                                    len 12 k5:7a97016ba8 #0 #0 #128 r106 #16
+  51a:    706 x1   end of program                       len 4 #0
+  540:  14980 x2   ?                                    len 4 r106 #1048576 r55 #0
+  548:  11079 x2   integer add of an immediate (address len 12 r106 #16777248 #0 r106 #272
+  560:  11724 x1   ~integer compare for a loop or branc len 12 r2476 #0 k5:7a97016bf0 #0 r153 #0 #0
+  56c:  12589 x1   integer subtract from an immediate ( len 12 r106 #33554464 #0 r152 #32
+  578:  12290 x1   ?                                    len 10 r116 #32 #13 r152 #32 #0 r106 #16 r152 #32
+  582:  14980 x1   ?                                    len 4 r154 #1048576 r59 #0
+  586:  12104 x1   integer (32-bit) -> f32 convert      len 10 r119 #32 #4 #0 r116 #0
+  590:  11724 x1   ~integer compare for a loop or branc len 12 r2474 #0 k5:7a97016c38 #0 r152 #32 #0
+  59c:  10225 x1   f32 -> integer convert               len 10 r106 #32 #4 #1 r119 #0
+  5a6:  11724 x1   ~integer compare for a loop or branc len 12 r2472 #16777216 k5:7a97016c80 #0 r154 #32 #0
+  5b2:  12592 x1   integer subtract, register - registe len 12 r106 #32 r116 #32 r106 #16
+  5be:  12589 x1   integer subtract from an immediate ( len 12 r107 #32 #0 r154 #32
+  5ca:  12104 x1   integer (32-bit) -> f32 convert      len 10 r121 #32 #5 #0 r106 #16
+  5d4:  12290 x1   ?                                    len 10 r117 #32 #13 r154 #32 #0 r107 #16 r154 #32
+  5de:   3312 x1   f32 multiply, register x register    len 6 r111 #32 k5:7a97016cc8 #0 r119 #32
+  5e4:  12104 x1   integer (32-bit) -> f32 convert      len 10 r118 #32 #4 #0 r117 #0
+  5ee:  10225 x1   f32 -> integer convert               len 10 r109 #32 #4 #1 r111 #32
+  5f8:   2212 x1   f32 fused multiply-add, all register len 8 r106 #32 r111 #0 k5:7a97016d10 #2 r119 #0
+  600:   3312 x1   f32 multiply, register x register    len 6 r107 #32 k5:7a97016d58 #0 r121 #0
+  606:  10225 x1   f32 -> integer convert               len 10 r112 #32 #4 #1 r118 #32
+  610:   2212 x1   f32 fused multiply-add, all register len 6 r106 #32 r106 #16 k5:7a97016da0 #0 r107 #16
+  616:  12104 x1   integer (32-bit) -> f32 convert      len 10 r113 #32 #4 #0 r109 #0
+  620:   3312 x1   f32 multiply, register x register    len 6 r108 #32 k5:7a97016de8 #0 r118 #0
+  626:   1021 x1   f32 add with a 16-bit (half) second  len 6 r107 #32 r106 #16 k5:7a97016e30 #0
+  62c:  10225 x1   f32 -> integer convert               len 10 r106 #0 #4 #1 r108 #32
+  636:  12592 x1   integer subtract, register - registe len 12 r112 #32 r117 #32 r112 #16
+  642:   1020 x1   f32 add, register + register         len 6 r111 #32 r111 #16 r113 #18
+  648:  12104 x1   integer (32-bit) -> f32 convert      len 10 r120 #32 #5 #0 r112 #16
+  652:   1020 x1   f32 add, register + register         len 4 r107 #32 r107 #16 r111 #16
+  656:  10225 x1   f32 -> integer convert               len 10 r111 #32 #5 #1 r107 #16
+  660:   2212 x1   f32 fused multiply-add, all register len 8 r107 #32 r108 #32 k5:7a97016e78 #2 r118 #0
+  668:   3312 x1   f32 multiply, register x register    len 6 r114 #32 k5:7a97016ec0 #0 r120 #0
+  66e:  12104 x1   integer (32-bit) -> f32 convert      len 10 r112 #32 #4 #0 r106 #32
+  678:   2212 x1   f32 fused multiply-add, all register len 6 r107 #32 r107 #16 k5:7a97016f08 #0 r114 #16
+  67e:   1021 x1   f32 add with a 16-bit (half) second  len 6 r107 #32 r107 #16 k5:7a97016f50 #0
+  684:  11082 x1   integer add, register + register     len 12 r109 #32 r111 #16 r109 #16
+  690:   1020 x1   f32 add, register + register         len 6 r111 #32 r108 #16 r112 #18
+  696:  11756 x1   integer multiply-add (imul, imad)    len 14 r108 #32 r109 #32 k5:7a97016f98 #0 #0
+  6a4:   1020 x1   f32 add, register + register         len 4 r107 #32 r107 #16 r111 #16
+  6a8:  10225 x1   f32 -> integer convert               len 10 r107 #32 #5 #1 r107 #16
+  6b2:  12387 x1   part of a 64-bit integer add: the ca len 10 r430 #32 #9 r116 #0 r108 #16 #1 #0
+  6bc:  17880 x1   bitwise xor                          len 10 r108 #32 k5:7a97017008 #0 r152 #32
+  6c6:  12593 x1   ?                                    len 12 r109 #32 r109 #16 r430 #16
+  6d2:  11082 x1   integer add, register + register     len 12 r106 #32 r107 #16 r106 #16
+  6de:  12589 x1   integer subtract from an immediate ( len 12 r113 #32 #0 r109 #32
+  6ea:  11756 x1   integer multiply-add (imul, imad)    len 14 r107 #32 r106 #32 k5:7a97017050 #0 #0
+  6f8:  12290 x1   ?                                    len 10 r130 #32 #13 r108 #16 #0 r113 #16 r109 #16
+  702:  11724 x1   ~integer compare for a loop or branc len 12 r2458 #0 k5:7a97017098 #0 r130 #0 #0
+  70e:  12387 x1   part of a 64-bit integer add: the ca len 10 r427 #32 #9 r117 #0 r107 #16 #1 #0
+  718:  12593 x1   ?                                    len 12 r107 #32 r106 #16 r427 #16
+  724:  17880 x1   bitwise xor                          len 10 r106 #32 k5:7a970170e0 #0 r154 #32
+  72e:  12589 x1   integer subtract from an immediate ( len 12 r111 #32 #0 r107 #32
+  73a:  12290 x1   ?                                    len 10 r128 #32 #13 r106 #16 #0 r111 #16 r107 #16
+  744:  11724 x3   ~integer compare for a loop or branc len 12 r2456 #0 k5:7a97017128 #0 r128 #32 #0
+  768:  12289 x1   integer compare-and-select with an i len 10 r129 #32 #13 r153 #32 #0 k5:7a97017200 #0 #0
+  772:  11757 x1   ?                                    len 14 r115 #32 k5:7a97017248 #0 r129 #16 r127 #16
+  780:  12289 x1   integer compare-and-select with an i len 10 r127 #32 #13 r152 #32 #0 k5:7a97017290 #0 #0
+  78a:  11757 x2   ?                                    len 14 r129 #32 k5:7a970172d8 #0 r127 #16 r125 #16
+  7a6:  11082 x1   integer add, register + register     len 12 r115 #32 r124 #32 r126 #16
+  7b2:  11757 x1   ?                                    len 14 r126 #32 k5:7a97017368 #0 r152 #0 r129 #16
+  7c0:  12289 x1   integer compare-and-select with an i len 10 r131 #32 #13 r130 #32 #0 k5:7a970173b0 #0 #0
+  7ca:  12387 x1   part of a 64-bit integer add: the ca len 10 r430 #0 #9 r115 #32 r124 #16 #1 #0
+  7d4:  11757 x1   ?                                    len 14 r125 #0 k5:7a970173f8 #0 r131 #0 r109 #16
+  7e2:  12289 x1   integer compare-and-select with an i len 10 r109 #32 #13 r154 #32 #0 k5:7a97017440 #0 #0
+  7ec:  11082 x1   integer add, register + register     len 12 r126 #0 r126 #16 r127 #16
+  7f8:  11757 x1   ?                                    len 14 r129 #32 k5:7a97017488 #0 r109 #16 r123 #16
+  806:  12289 x1   integer compare-and-select with an i len 10 r132 #32 #13 r128 #32 #0 k5:7a970174d0 #0 #0
+  810:  11082 x1   integer add, register + register     len 12 r123 #0 r115 #0 r122 #16
+  81c:  11757 x1   ?                                    len 14 r109 #32 k5:7a97017518 #0 r132 #0 r107 #16
+  82a:    575 x1   ~count of active lanes (threadgroup  len 4 r298 #0
+  82e:  11757 x1   ?                                    len 14 r124 #32 k5:7a97017560 #0 r154 #0 r129 #16
+  83c:  11085 x1   part of a 64-bit integer add (with 1 len 12 r126 #32 r430 #16 r126 #16
+  848:  11757 x1   ?                                    len 14 r125 #32 k5:7a970175a8 #0 r130 #32 r125 #16
+  856:  14981 x1   threadgroup load                     len 4 r430 #1048576 r46 #0
+  85a:  11757 x1   ?                                    len 14 r109 #32 k5:7a970175f0 #0 r128 #32 r109 #16
+  868:  11082 x1   integer add, register + register     len 12 r129 #32 r106 #32 r108 #16
+  874:  11757 x1   ?                                    len 14 r107 #32 k5:7a97017638 #0 r131 #16 r114 #16
+  882:  14981 x1   threadgroup load                     len 4 r475 #2097152 r47 #0
+  886:  11082 x1   integer add, register + register     len 12 r114 #0 r126 #16 r124 #16
+  892:  12387 x1   part of a 64-bit integer add: the ca len 10 r442 #0 #9 r129 #0 r106 #16 #1 #0
+  89c:  11082 x1   integer add, register + register     len 12 r126 #0 r109 #16 r125 #16
+  8a8:  11757 x1   ?                                    len 14 r125 #0 k5:7a97017680 #0 r130 #16 r107 #16
+  8b6:    574 x4   ~control flow (branch or loop), part len 4 r106 #0
+  8c6:  11089 x1   ~integer add of an immediate, 16-bit len 12 r444 #33554464 #0 r475 #256
+  8d2:  12387 x1   part of a 64-bit integer add: the ca len 10 r291 #32 #9 r123 #32 r115 #16 #1 #0
+  8dc:  11095 x1   ?                                    len 12 r435 #16777216 r430 #0 r444 #1040
+  8e8:  11082 x1   integer add, register + register     len 12 r123 #32 k5:7a970176c8 #0 r123 #16
+  8f4:  11085 x1   part of a 64-bit integer add (with 1 len 12 r114 #32 r291 #16 r114 #16
+  900:  12387 x1   part of a 64-bit integer add: the ca len 10 r451 #32 #9 r123 #0 k5:7a97017710 #0 #1 #0
+  90a:  11082 x1   integer add, register + register     len 12 r124 #32 k5:7a97017758 #0 r114 #16
+  916:  11757 x1   ?                                    len 14 r114 #32 k5:7a970177a0 #0 r132 #16 r112 #16
+  924:  11082 x1   integer add, register + register     len 12 r156 #32 k5:7a970177e8 #0 r129 #16
+  930:  11085 x1   part of a 64-bit integer add (with 1 len 12 r124 #0 r451 #16 r124 #16
+  93c:  12387 x1   part of a 64-bit integer add: the ca len 10 r291 #32 #9 r156 #0 k5:7a97017830 #0 #1 #0
+  946:  11085 x1   part of a 64-bit integer add (with 1 len 12 r112 #32 r442 #16 r126 #16
+  952:  11757 x1   ?                                    len 14 r114 #32 k5:7a97017878 #0 r128 #16 r114 #16
+  960:  11082 x2   integer add, register + register     len 12 r126 #32 k5:7a970178c0 #0 r112 #16
+  978:  11085 x1   part of a 64-bit integer add (with 1 len 12 r157 #0 r291 #16 r126 #16
+  984:  12387 x1   part of a 64-bit integer add: the ca len 10 r433 #32 #9 r112 #32 r111 #16 #1 #0
+  98e:  11082 x2   integer add, register + register     len 12 r111 #32 r114 #16 r125 #16
+  9a6:  11085 x1   part of a 64-bit integer add (with 1 len 12 r111 #32 r433 #16 r111 #16
+  9b2:  12387 x1   part of a 64-bit integer add: the ca len 10 r432 #32 #9 r158 #0 k5:7a97017950 #0 #1 #0
+  9bc:  11082 x1   integer add, register + register     len 12 r111 #32 k5:7a97017998 #0 r111 #16
+  9c8:    575 x1   ~count of active lanes (threadgroup  len 4 r291 #32
+  9cc:  11085 x1   part of a 64-bit integer add (with 1 len 12 r159 #0 r432 #16 r111 #16
+  9d8:    606 x1   ~control flow (loop), part           len 4 r126 #32 r115 #0
+  9dc:  12716 x1   ?                                    len 8 r442 #0 #1792
+  9e4:  17165 x1   bitfield extract (shift-and-mask wit len 14 r125 #2345052143648 #0 r126 #32 #6 #32
+  9f2:  11082 x1   integer add, register + register     len 12 r112 #32 r125 #0 r153 #0
+  9fe:    574 x1   ~control flow (branch or loop), part len 4 r111 #32
+  a02:  11170 x1   ?                                    len 6 r75 #0 #13 r112 #16 k5:7a970179e0 #0
+  a08:    574 x3   ~control flow (branch or loop), part len 4 r112 #32
+  a14:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+  a18:    482 x1   ~control flow (loop), part           len 10 #0 #106
+  a22:  11724 x1   ~integer compare for a loop or branc len 12 r2463 #32 k5:7a97017a28 #0 r125 #32 #0
+  a2e:  11757 x1   ?                                    len 14 r111 #32 k5:7a97017a70 #0 r125 #16 r114 #16
+  a3c:  11082 x1   integer add, register + register     len 12 r112 #68719476768 r123 #32 r113 #16
+  a48:  12387 x1   part of a 64-bit integer add: the ca len 10 r433 #32 #9 r112 #0 r123 #0 #1 #0
+  a52:  11082 x1   integer add, register + register     len 12 r111 #32 r124 #0 r111 #16
+  a5e:  11085 x1   part of a 64-bit integer add (with 1 len 12 r113 #0 r433 #16 r111 #16
+  a6a:    442 x1   bitwise and with an immediate (32-bi len 10 r111 #0 r126 #0 #63
+  a74:  13582 x1   device load, 128-bit (float4)        len 14 r2859 #137447342080 #536873202 r2462 #0 r111 #0 #0 #1
+  a82:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+  a86:   3328 x4   ?                                    len 14 r447 #2147483648 r111 #16 k5:7a97017ab8 #0
+  aa6:  11170 x1   ?                                    len 6 r75 #0 #9 r126 #32 r122 #32
+  aac:  11082 x1   integer add, register + register     len 12 r111 #32 r126 #0 k5:7a97017bd8 #0
+  ab8:  14197 x1   ?                                    len 8 r2477 #16 #536873201 k5:7a97017c20 #0 r446 #16 #0 #8
+  ac0:    606 x1   ~control flow (loop), part           len 4 r126 #0 r111 #16
+  ac4:    598 x1   ?                                    len 4 #0 r75 #2
+  ac8:    478 x1   ?                                    len 10 #0 #-228
+  ad2:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #2
+  ad6:   3312 x1   f32 multiply, register x register    len 6 r111 #32 k5:7a97017c68 #0 r119 #32
+  adc:  10225 x1   f32 -> integer convert               len 10 r112 #32 #4 #1 r111 #32
+  ae6:   2212 x1   f32 fused multiply-add, all register len 8 r113 #32 r111 #32 k5:7a97017cb0 #2 r119 #16
+  aee:   3312 x1   f32 multiply, register x register    len 6 r114 #32 k5:7a97017cf8 #0 r121 #16
+  af4:  12104 x1   integer (32-bit) -> f32 convert      len 10 r119 #32 #4 #0 r112 #0
+  afe:   2212 x1   f32 fused multiply-add, all register len 6 r113 #32 r113 #16 k5:7a97017d40 #0 r114 #16
+  b04:   1021 x1   f32 add with a 16-bit (half) second  len 6 r113 #32 r113 #16 k5:7a97017d88 #0
+  b0a:   3312 x1   f32 multiply, register x register    len 6 r114 #32 k5:7a97017dd0 #0 r118 #32
+  b10:   1020 x1   f32 add, register + register         len 6 r121 #32 r111 #16 r119 #18
+  b16:  10225 x1   f32 -> integer convert               len 10 r111 #32 #4 #1 r114 #32
+  b20:   1020 x1   f32 add, register + register         len 4 r113 #32 r113 #16 r121 #16
+  b24:  10225 x1   f32 -> integer convert               len 10 r119 #32 #5 #1 r113 #16
+  b2e:   2212 x1   f32 fused multiply-add, all register len 8 r113 #32 r114 #32 k5:7a97017e18 #2 r118 #16
+  b36:   3312 x1   f32 multiply, register x register    len 6 r120 #32 k5:7a97017e60 #0 r120 #16
+  b3c:  12104 x1   integer (32-bit) -> f32 convert      len 10 r118 #32 #4 #0 r111 #32
+  b46:   2212 x1   f32 fused multiply-add, all register len 6 r113 #32 r113 #16 k5:7a97017ea8 #0 r120 #16
+  b4c:   1021 x1   f32 add with a 16-bit (half) second  len 6 r113 #32 r113 #16 k5:7a97017ef0 #0
+  b52:  11082 x1   integer add, register + register     len 12 r112 #32 r119 #16 r112 #16
+  b5e:   1020 x1   f32 add, register + register         len 6 r118 #32 r114 #16 r118 #18
+  b64:  11756 x1   integer multiply-add (imul, imad)    len 14 r114 #32 r112 #32 k5:7a97017f38 #0 #0
+  b72:   1020 x1   f32 add, register + register         len 4 r113 #32 r113 #16 r118 #16
+  b76:  10225 x1   f32 -> integer convert               len 10 r113 #32 #5 #1 r113 #16
+  b80:  12387 x1   part of a 64-bit integer add: the ca len 10 r434 #32 #9 r116 #16 r114 #16 #1 #0
+  b8a:  11082 x1   integer add, register + register     len 12 r111 #32 r113 #16 r111 #16
+  b96:  12593 x1   ?                                    len 12 r114 #32 r112 #16 r434 #16
+  ba2:  11756 x1   integer multiply-add (imul, imad)    len 14 r113 #32 r111 #32 k5:7a97017f80 #0 #0
+  bb0:  17880 x1   bitwise xor                          len 10 r112 #32 k5:7a97017fc8 #0 r152 #32
+  bba:  12589 x1   integer subtract from an immediate ( len 12 r116 #32 #0 r114 #32
+  bc6:  12290 x1   ?                                    len 10 r112 #32 #13 r112 #16 #0 r116 #16 r114 #16
+  bd0:  12387 x1   part of a 64-bit integer add: the ca len 10 r433 #32 #9 r117 #16 r113 #16 #1 #0
+  bda:  11756 x1   integer multiply-add (imul, imad)    len 14 r112 #32 r112 #16 k5:7a970b8020 #0 #0
+  be8:  12593 x1   ?                                    len 12 r113 #32 r111 #16 r433 #16
+  bf4:  17880 x1   bitwise xor                          len 10 r111 #32 k5:7a970b8068 #0 r154 #32
+  bfe:  12589 x1   integer subtract from an immediate ( len 12 r118 #32 #0 r113 #32
+  c0a:  12290 x1   ?                                    len 10 r111 #32 #13 r111 #16 #0 r118 #16 r113 #16
+  c14:  11756 x1   integer multiply-add (imul, imad)    len 14 r111 #32 r111 #16 k5:7a970b80b0 #0 #0
+  c22:  12592 x1   integer subtract, register - registe len 12 r127 #32 r152 #0 r112 #16
+  c2e:  11724 x1   ~integer compare for a loop or branc len 12 r2474 #0 k5:7a970b80f8 #0 r127 #0 #0
+  c3a:  12592 x1   integer subtract, register - registe len 12 r114 #32 r154 #0 r111 #16
+  c46:  11724 x1   ~integer compare for a loop or branc len 12 r2472 #0 k5:7a970b8140 #0 r114 #0 #0
+  c52:  11085 x1   part of a 64-bit integer add (with 1 len 12 r113 #32 r475 #32 r153 #32
+  c5e:  11724 x1   ~integer compare for a loop or branc len 12 r2461 #0 k5:7a970b8188 #0 r113 #0 #0
+  c6a:  11080 x1   ?                                    len 12 r160 #32 #8 r475 #32
+  c76:  11082 x1   integer add, register + register     len 12 r161 #32 r160 #0 r153 #32
+  c82:  11724 x1   ~integer compare for a loop or branc len 12 r2470 #0 k5:7a970b81d0 #0 r161 #0 #0
+  c8e:  11080 x1   ?                                    len 12 r162 #32 #16 r475 #32
+  c9a:  11082 x1   integer add, register + register     len 12 r163 #32 r162 #0 r153 #32
+  ca6:  11724 x1   ~integer compare for a loop or branc len 12 r2468 #0 k5:7a970b8218 #0 r163 #0 #0
+  cb2:  11080 x1   ?                                    len 12 r164 #32 #24 r475 #0
+  cbe:  11082 x1   integer add, register + register     len 12 r165 #32 r164 #0 r153 #32
+  cca:  11724 x1   ~integer compare for a loop or branc len 12 r2466 #0 k5:7a970b8260 #0 r165 #0 #0
+  cd6:  12289 x1   integer compare-and-select with an i len 10 r126 #32 #13 r127 #32 #0 k5:7a970b82a8 #0 #0
+  ce0:  11757 x1   ?                                    len 14 r126 #32 k5:7a970b82f0 #0 r126 #16 r125 #16
+  cee:  12289 x1   integer compare-and-select with an i len 10 r125 #32 #13 r114 #32 #0 k5:7a970b8338 #0 #0
+  cf8:  11082 x1   integer add, register + register     len 12 r124 #32 k5:7a970b8380 #0 r124 #16
+  d04:  11757 x1   ?                                    len 14 r125 #32 k5:7a970b83c8 #0 r125 #16 r123 #16
+  d12:  12387 x1   part of a 64-bit integer add: the ca len 10 r291 #32 #9 r124 #32 k5:7a970b8410 #0 #1 #0
+  d1c:  11757 x1   ?                                    len 14 r123 #32 k5:7a970b8458 #0 r127 #32 r126 #16
+  d2a:  11082 x1   integer add, register + register     len 12 r122 #32 r124 #32 r122 #16
+  d36:  11757 x1   ?                                    len 14 r125 #32 k5:7a970b84a0 #0 r114 #32 r125 #16
+  d44:  12387 x1   part of a 64-bit integer add: the ca len 10 r448 #0 #9 r122 #0 r124 #16 #1 #0
+  d4e:  12289 x1   integer compare-and-select with an i len 10 r126 #32 #13 r113 #32 #0 k5:7a970b84e8 #0 #0
+  d58:  11082 x1   integer add, register + register     len 12 r123 #32 k5:7a970b8530 #0 r123 #16
+  d64:  11757 x1   ?                                    len 14 r124 #0 k5:7a970b8578 #0 r126 #16 r112 #16
+  d72:  11085 x1   part of a 64-bit integer add (with 1 len 12 r112 #32 r291 #16 r123 #16
+  d7e:  12289 x1   integer compare-and-select with an i len 10 r123 #32 #13 r161 #32 #0 k5:7a970b85c0 #0 #0
+  d88:  11082 x1   integer add, register + register     len 12 r112 #0 r112 #16 r125 #16
+  d94:  11757 x1   ?                                    len 14 r123 #0 k5:7a970b8608 #0 r123 #16 r121 #16
+  da2:  11082 x1   integer add, register + register     len 12 r111 #32 r122 #32 r111 #16
+  dae:  11757 x1   ?                                    len 14 r114 #32 r114 #16 k5:7a970b8650 #0 r127 #16
+  dbc:  12387 x1   part of a 64-bit integer add: the ca len 10 r301 #0 #9 r111 #0 r122 #32 #1 #0
+  dc6:  16957 x1   ~shift right, arithmetic (int), imme len 12 r121 #32 r153 #8 #5
+  dd2:  12289 x1   integer compare-and-select with an i len 10 r126 #32 #13 r163 #32 #0 k5:7a970b8698 #0 #0
+  ddc:  11082 x1   integer add, register + register     len 12 r146 #32 r122 #32 r120 #16
+  de8:  11757 x1   ?                                    len 14 r120 #0 k5:7a970b86e0 #0 r126 #16 r119 #16
+  df6:  12387 x1   part of a 64-bit integer add: the ca len 10 r446 #0 #9 r146 #0 r122 #32 #1 #0
+  e00:  11757 x1   ?                                    len 14 r114 #0 r114 #16 k5:7a970b8728 #0 r121 #16
+  e0e:  11082 x1   integer add, register + register     len 12 r148 #32 r122 #32 r118 #16
+  e1a:  12289 x1   integer compare-and-select with an i len 10 r118 #32 #13 r165 #32 #0 k5:7a970b8770 #0 #0
+  e24:  12387 x1   part of a 64-bit integer add: the ca len 10 r445 #0 #9 r148 #0 r122 #32 #1 #0
+  e2e:  11757 x1   ?                                    len 14 r121 #32 k5:7a970b87b8 #0 r118 #16 r117 #16
+  e3c:  11082 x1   integer add, register + register     len 12 r150 #32 r122 #32 r116 #16
+  e48:  11757 x1   ?                                    len 14 r116 #32 k5:7a970b8800 #0 r113 #0 r124 #16
+  e56:  12387 x1   part of a 64-bit integer add: the ca len 10 r291 #0 #9 r150 #0 r122 #16 #1 #0
+  e60:  11757 x1   ?                                    len 14 r119 #32 k5:7a970b8848 #0 r161 #0 r123 #16
+  e6e:  11085 x1   part of a 64-bit integer add (with 1 len 12 r118 #32 r448 #16 r112 #16
+  e7a:  11757 x1   ?                                    len 14 r117 #32 k5:7a970b8890 #0 r163 #0 r120 #16
+  e88:  11082 x1   integer add, register + register     len 12 r112 #32 r118 #32 r116 #16
+  e94:  11757 x1   ?                                    len 14 r116 #32 k5:7a970b88d8 #0 r165 #0 r121 #16
+  ea2:  11082 x1   integer add, register + register     len 12 r119 #32 r118 #32 r119 #16
+  eae:  11085 x2   part of a 64-bit integer add (with 1 len 12 r112 #0 r301 #16 r112 #16
+  ec6:  11082 x2   integer add, register + register     len 12 r117 #32 r118 #32 r117 #16
+  ede:  11085 x2   part of a 64-bit integer add (with 1 len 12 r149 #0 r445 #16 r117 #16
+  ef6:  11756 x1   integer multiply-add (imul, imad)    len 14 r114 #0 k5:7a970b8920 #0 r114 #16 #0
+  f04:    615 x28  stack store (spill): one per element len 4 #2 #0 #1048576 r106 #32
+  fe0:    574 x1   ~control flow (branch or loop), part len 4 r116 #0
+  fe4:    575 x1   ~count of active lanes (threadgroup  len 4 r291 #32
+  fe8:    615 x4   stack store (spill): one per element len 8 #58 #0 #7340032 r106 #16
+ 100c:  11089 x1   ~integer add of an immediate, 16-bit len 12 r426 #2345052143648 #1 r291 #32
+ 1018:  11172 x2   ?                                    len 6 r76 #0 #9 r291 #32 #32
+ 1028:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 102c:  17685 x1   ?                                    len 8 r116 #0 #1073748017 #0 r291 #16 #4 #4
+ 1036:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 103a:    610 x1   ~uniform/argument fetch (a buffer ad len 4 r291 #0 r426 #16
+ 103e:    598 x1   ?                                    len 4 #0 r75 #2
+ 1042:    478 x1   ?                                    len 10 #0 #-54
+ 104c:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 1050:  11172 x1   ?                                    len 10 r75 #0 #12 r435 #16 #0
+ 105a:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 105e:    574 x1   ~control flow (branch or loop), part len 4 r106 #0
+ 1062:  14212 x1   ~threadgroup store, form used by ato len 14 r106 #16 #536872978 k5:7a970b8968 #0 #0 #28800 #1
+ 1070:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1074:  11169 x1   ?                                    len 6 r75 #0 #14 k5:7a970b89b0 #0 #0
+ 107a:    574 x4   ~control flow (branch or loop), part len 4 r166 #0
+ 108e:    466 x1   threadgroup barrier                  len 6 #0 #4372 #0
+ 1094:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 1098:    482 x1   ~control flow (loop), part           len 10 #0 #3954
+ 10a2:  11068 x1   ?                                    len 12 r2456 #0 k5:7a970b89f8 #0 r114 #24
+ 10ae:    574 x1   ~control flow (branch or loop), part len 8 r170 #0
+ 10b6:  17168 x1   loop compare/branch of the matmul2d  len 14 r171 #32 #0 r430 #32 #2 #32
+ 10c4:  12715 x1   move an immediate into a register    len 8 r174 #0 #4278190079
+ 10cc:    454 x1   bitwise and with an immediate, 16-bi len 10 r331 #0 r430 #32 #1
+ 10d6:  17168 x1   loop compare/branch of the matmul2d  len 14 r172 #0 #0 r430 #0 #1 #2
+ 10e4:  11089 x1   ~integer add of an immediate, 16-bit len 12 r428 #32 #0 r475 #1024
+ 10f0:    442 x1   bitwise and with an immediate (32-bi len 10 r173 #0 r171 #0 #4
+ 10fa:    454 x1   bitwise and with an immediate, 16-bi len 10 r347 #0 r428 #16 #48
+ 1104:  12715 x3   move an immediate into a register    len 8 r175 #0 #4278190079
+ 111c:    574 x1   ~control flow (branch or loop), part len 8 r180 #0
+ 1124:    602 x1   ~control flow (branch or loop), part len 4 #0 r3 #2
+ 1128:  13519 x1   device load, 16-bit (half)           len 10 r505 #2345060532224 #536870928 r2456 #0 r180 #0 #0 #1
+ 1132:  11172 x1   ?                                    len 10 r75 #2147483648 #12 r505 #0 #0
+ 113c:  11079 x1   integer add of an immediate (address len 12 r180 #0 #1 r180 #16
+ 1148:    603 x1   ?                                    len 4 #0 r75 #1
+ 114c:    482 x1   ~control flow (loop), part           len 10 #0 #3732
+ 1156:  11724 x1   ~integer compare for a loop or branc len 12 r2466 #32 k5:7a970b8a40 #0 r170 #32 #0
+ 1162:    574 x1   ~control flow (branch or loop), part len 8 r183 #0
+ 116a:  11757 x1   ?                                    len 14 r114 #32 k5:7a970b8a88 #0 r170 #0 r117 #16
+ 1178:  11082 x1   integer add, register + register     len 12 r108 #32 r156 #32 r116 #16
+ 1184:    574 x1   ~control flow (branch or loop), part len 4 r138 #0
+ 1188:  12387 x1   part of a 64-bit integer add: the ca len 10 r436 #32 #9 r108 #0 r156 #0 #1 #0
+ 1192:    454 x1   bitwise and with an immediate, 16-bi len 10 r435 #32 r491 #0 #2
+ 119c:  11082 x1   integer add, register + register     len 12 r109 #32 r157 #0 r114 #16
+ 11a8:  11095 x1   ?                                    len 12 r434 #32 r435 #16 r331 #32
+ 11b4:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #0 r436 #16 r109 #16
+ 11c0:  11089 x1   ~integer add of an immediate, 16-bit len 12 r349 #0 #0 r434 #528
+ 11cc:  11083 x1   ?                                    len 12 r178 #0 r172 #0 r493 #0
+ 11d8:    442 x1   bitwise and with an immediate (32-bi len 10 r179 #0 r155 #0 #4
+ 11e2:    574 x31  ~control flow (branch or loop), part len 4 r139 #0
+ 125e:  12715 x1   move an immediate into a register    len 8 r181 #0 #32
+ 1266:    602 x1   ~control flow (branch or loop), part len 4 #0 r3 #2
+ 126a:  11083 x2   ?                                    len 12 r184 #2276332666912 r183 #16 r349 #0
+ 1282:  11757 x1   ?                                    len 14 r188 #32 k5:7a970b8ad0 #0 r182 #16 r184 #32
+ 1290:  11721 x1   ~64-bit multiply-add of a 32-bit val len 12 r2532 #32 r188 #8 #2 r2458 #0
+ 129c:  13547 x8   MXU left-operand (A, tokens) load fr len 12 r2564 #8388608 #536871153 r2458 #0 r188 #0 #0 #2 #15
+ 12fc:  11082 x1   integer add, register + register     len 12 r182 #32 r178 #0 r179 #512
+ 1308:  11079 x1   integer add of an immediate (address len 12 r183 #32 #0 r182 #1024
+ 1314:  11082 x1   integer add, register + register     len 12 r183 #0 r184 #16 r183 #1040
+ 1320:  13226 x4   MXU right-operand (B) load from thre len 12 r2556 #8388608 #536873201 k5:7a970b8cc8 #0 r503 #0 #0
+ 1358:   5697 x1   MXU 16x16x16 multiply-accumulate, 16 len 10 r3444 #2147483680 #1 r2954 #0 #2 r2962 #0 #34 r3444 #
+ 1362:  13226 x2   MXU right-operand (B) load from thre len 16 r2548 #4194304 #536873201 k5:7a970b8de8 #0 r503 #0 #1
+ 1382:   5697 x1   MXU 16x16x16 multiply-accumulate, 16 len 10 r3444 #16777216 #1 r2950 #0 #2 r2958 #0 #34 r3444 #0 
+ 138c:  13226 x2   MXU right-operand (B) load from thre len 16 r2540 #1048576 #536873201 k5:7a970b8e78 #0 r503 #0 #1
+ 13ac:   5697 x6   MXU 16x16x16 multiply-accumulate, 16 len 10 r3428 #134217760 #1 r2946 #0 #2 r2962 #16 #34 r3428 #
+ 13e8:    606 x1   ~control flow (loop), part           len 8 r183 #0 r181 #32
+ 13f0:  11169 x1   ?                                    len 6 r75 #0 #10 r181 #32 #224
+ 13f6:  11079 x1   integer add of an immediate (address len 12 r181 #0 #32 r181 #16
+ 1402:    599 x1   ?                                    len 4 #0 r75 #2
+ 1406:    478 x1   ?                                    len 10 #0 #-412
+ 1410:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 1414:  11095 x1   ?                                    len 12 r429 #32 r347 #0 r349 #0
+ 1420:  11079 x1   integer add of an immediate (address len 12 r108 #32 #0 r182 #528
+ 142c:  11085 x1   part of a 64-bit integer add (with 1 len 12 r108 #32 r429 #32 r108 #1040
+ 1438:    643 x1   ?                                    len 12 r499 #0 r429 #32 #0 #64
+ 1444:  11080 x1   ?                                    len 12 r109 #32 #64 r429 #16
+ 1450:    634 x1   ?                                    len 12 r284 #0 r109 #16 #0 #64
+ 145c:  14247 x2   ?                                    len 16 r2886 #16 #536873202 k5:7a970b8f08 #0 r428 #0 #16384 
+ 147c:  11080 x1   ?                                    len 12 r109 #32 #0 r475 #512
+ 1488:  14247 x1   ?                                    len 16 r2862 #16 #536873202 k5:7a970b8f98 #0 r428 #0 #16640 
+ 1498:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #0 r430 #0 r109 #1040
+ 14a4:  14247 x1   ?                                    len 16 r2866 #16 #536873202 k5:7a970b9008 #0 r428 #0 #18688 
+ 14b4:  14246 x4   ?                                    len 16 r2870 #68719476752 #536873202 k5:7a970b9050 #0 r428 #
+ 14f4:    466 x1   threadgroup barrier                  len 6 #0 #4372 #0
+ 14fa:  13237 x2   threadgroup load, 32-bit (computed a len 14 r115 #8388608 #536872978 k5:7a970b9170 #0 r429 #0 #16
+ 1516:  12387 x1   part of a 64-bit integer add: the ca len 10 r428 #32 #13 r113 #0 k5:7a970b9200 #0 #1 #0
+ 1520:  12246 x1   ?                                    len 10 r75 #0 #12 r505 #0 #2 #0 r428 #16
+ 152a:  11083 x1   ?                                    len 12 r108 #0 r170 #0 r430 #0
+ 1536:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 153a:  13519 x2   device load, 16-bit (half)           len 10 r436 #8388608 #536870929 r2461 #0 r108 #0 #0 #2
+ 1552:   1021 x2   f32 add with a 16-bit (half) second  len 12 r115 #2147483680 r115 #16 r436 #16
+ 1564:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1568:  10605 x2   f32 compare-and-select (min, max, ?: len 14 r116 #2147483680 #7 r176 #32 r115 #32 r176 #32 r115 #
+ 157c:  17010 x1   ~simd_max, f32                       len 10 r117 #32 r116 #16
+ 1586:   1028 x1   f32 add with a short float immediate len 6 r116 #32 #96 r176 #32
+ 158c:   5659 x1   ?                                    len 6 r75 #0 #2 r117 #32 r116 #16
+ 1592:  12715 x1   move an immediate into a register    len 8 r183 #32 #1065353216
+ 159a:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 159e:    482 x1   ~control flow (loop), part           len 10 #0 #86
+ 15a8:  11172 x1   ?                                    len 10 r75 #0 #12 r430 #32 #0
+ 15b2:   1020 x1   f32 add, register + register         len 6 r116 #32 r176 #16 r117 #34
+ 15b8:  12715 x1   move an immediate into a register    len 8 r118 #32 #1069066811
+ 15c0:   3312 x1   f32 multiply, register x register    len 4 r116 #32 r116 #16 r118 #16
+ 15c4:   1294 x1   f32 exp2 (exp = exp2 of x*log2 e)    len 10 r183 #0 r116 #16
+ 15ce:    606 x1   ~control flow (loop), part           len 8 r176 #32 r117 #32
+ 15d6:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 15da:    606 x1   ~control flow (loop), part           len 8 r176 #32 r117 #16
+ 15e2:  14212 x1   ~threadgroup store, form used by ato len 14 r180 #0 #536872978 k5:7a970b9248 #0 #0 #28800 #1
+ 15f0:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 15f8:   1020 x1   f32 add, register + register         len 6 r116 #32 r115 #16 r176 #34
+ 15fe:  12715 x1   move an immediate into a register    len 8 r115 #32 #1069066811
+ 1606:   3312 x1   f32 multiply, register x register    len 4 r116 #32 r116 #16 r115 #32
+ 160a:   1020 x1   f32 add, register + register         len 6 r114 #32 r114 #16 r176 #2
+ 1610:   1298 x1   ?                                    len 10 r436 #32 r116 #16
+ 161a:   3312 x1   f32 multiply, register x register    len 4 r114 #32 r114 #16 r115 #16
+ 161e:   1298 x1   ?                                    len 10 r285 #32 r114 #16
+ 1628:   1025 x1   ~f32 add with both sources 16-bit (h len 6 r114 #32 r436 #0 r285 #32
+ 162e:  16994 x1   simd_sum, f32 (one instruction)      len 10 r179 #0 r114 #16
+ 1638:  11172 x1   ?                                    len 10 r75 #0 #12 r430 #32 #0
+ 1642:  14161 x2   ?                                    len 14 r436 #16 #536872977 k5:7a970b9290 #0 r429 #0 #24576 #
+ 165e:    602 x1   ~control flow (branch or loop), part len 4 #68719476736 r75 #1
+ 1662:  14209 x1   threadgroup store                    len 14 r183 #0 #536872978 k5:7a970b9320 #0 r475 #0 #28672 #4
+ 1670:    597 x1   ~control flow (branch or loop), part len 4 #2276332666880 #1
+ 1674:  11079 x1   integer add of an immediate (address len 12 r109 #32 #0 r160 #512
+ 1680:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #32 r430 #0 r109 #1040
+ 168c:  13237 x2   threadgroup load, 32-bit (computed a len 14 r116 #8388608 #536872978 k5:7a970b9368 #0 r429 #0 #16
+ 16a8:  12387 x1   part of a 64-bit integer add: the ca len 10 r285 #32 #13 r161 #0 k5:7a970b93f8 #0 #1 #0
+ 16b2:  12246 x1   ?                                    len 10 r76 #0 #12 r505 #0 #2 #0 r285 #16
+ 16bc:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 16c0:  13519 x2   device load, 16-bit (half)           len 10 r285 #8388608 #536870929 r2496 #0 r108 #0 #0 #2
+ 16d8:   1021 x2   f32 add with a 16-bit (half) second  len 12 r116 #2147483680 r116 #16 r285 #16
+ 16ea:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 16ee:  10605 x2   f32 compare-and-select (min, max, ?: len 14 r114 #2147483680 #7 r177 #32 r116 #32 r177 #32 r116 #
+ 1702:  17010 x1   ~simd_max, f32                       len 10 r118 #32 r114 #16
+ 170c:   1028 x1   f32 add with a short float immediate len 6 r114 #32 #96 r177 #32
+ 1712:   5659 x1   ?                                    len 6 r76 #0 #2 r118 #32 r114 #16
+ 1718:  12715 x1   move an immediate into a register    len 8 r181 #32 #1065353216
+ 1720:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 1724:    482 x1   ~control flow (loop), part           len 10 #0 #76
+ 172e:   1020 x1   f32 add, register + register         len 6 r114 #32 r177 #16 r118 #34
+ 1734:  12715 x1   move an immediate into a register    len 8 r119 #32 #1069066811
+ 173c:   3312 x1   f32 multiply, register x register    len 4 r114 #32 r114 #16 r119 #16
+ 1740:   1294 x1   f32 exp2 (exp = exp2 of x*log2 e)    len 10 r181 #0 r114 #16
+ 174a:    606 x1   ~control flow (loop), part           len 8 r177 #32 r118 #32
+ 1752:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 1756:    606 x1   ~control flow (loop), part           len 8 r177 #32 r118 #16
+ 175e:  14212 x1   ~threadgroup store, form used by ato len 14 r180 #0 #536872978 k5:7a970b9440 #0 #0 #28800 #1
+ 176c:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1774:   1020 x1   f32 add, register + register         len 6 r114 #32 r116 #16 r177 #34
+ 177a:  12715 x1   move an immediate into a register    len 8 r116 #32 #1069066811
+ 1782:   3312 x1   f32 multiply, register x register    len 4 r117 #32 r114 #16 r116 #32
+ 1786:   1020 x1   f32 add, register + register         len 6 r114 #32 r115 #16 r177 #2
+ 178c:   1298 x1   ?                                    len 10 r437 #32 r117 #16
+ 1796:   3312 x1   f32 multiply, register x register    len 4 r114 #32 r114 #16 r116 #16
+ 179a:   1298 x1   ?                                    len 10 r285 #32 r114 #16
+ 17a4:   1025 x1   ~f32 add with both sources 16-bit (h len 6 r114 #32 r437 #0 r285 #32
+ 17aa:  16994 x1   simd_sum, f32 (one instruction)      len 10 r182 #0 r114 #16
+ 17b4:  14161 x2   ?                                    len 14 r437 #16 #536872977 k5:7a970b9488 #0 r429 #0 #24576 #
+ 17d0:    602 x1   ~control flow (branch or loop), part len 4 #68719476736 r75 #1
+ 17d4:  14209 x1   threadgroup store                    len 14 r181 #0 #536872978 k5:7a970b9518 #0 r475 #0 #28704 #4
+ 17e2:    597 x1   ~control flow (branch or loop), part len 4 #2276332666880 #1
+ 17e6:  11079 x1   integer add of an immediate (address len 12 r109 #32 #0 r162 #512
+ 17f2:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #32 r430 #0 r109 #1040
+ 17fe:  13237 x2   threadgroup load, 32-bit (computed a len 14 r116 #8388608 #536872978 k5:7a970b9560 #0 r429 #0 #16
+ 181a:  12387 x1   part of a 64-bit integer add: the ca len 10 r285 #32 #13 r163 #0 k5:7a970b95f0 #0 #1 #0
+ 1824:  12246 x1   ?                                    len 10 r76 #0 #12 r505 #0 #2 #0 r285 #16
+ 182e:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 1832:  13519 x2   device load, 16-bit (half)           len 10 r435 #8388608 #536870929 r2498 #0 r108 #0 #0 #2
+ 184a:   1021 x2   f32 add with a 16-bit (half) second  len 12 r116 #2147483680 r116 #16 r435 #16
+ 185c:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1860:  10605 x2   f32 compare-and-select (min, max, ?: len 14 r115 #2147483680 #7 r175 #32 r116 #32 r175 #32 r116 #
+ 1874:  17010 x1   ~simd_max, f32                       len 10 r117 #32 r115 #16
+ 187e:   1028 x1   f32 add with a short float immediate len 6 r115 #32 #96 r175 #32
+ 1884:   5659 x1   ?                                    len 6 r76 #0 #2 r117 #32 r115 #16
+ 188a:  12715 x1   move an immediate into a register    len 8 r184 #32 #1065353216
+ 1892:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 1896:    482 x1   ~control flow (loop), part           len 10 #0 #76
+ 18a0:   1020 x1   f32 add, register + register         len 6 r115 #32 r175 #16 r117 #34
+ 18a6:  12715 x1   move an immediate into a register    len 8 r119 #32 #1069066811
+ 18ae:   3312 x1   f32 multiply, register x register    len 4 r115 #32 r115 #16 r119 #16
+ 18b2:   1294 x1   f32 exp2 (exp = exp2 of x*log2 e)    len 10 r184 #0 r115 #16
+ 18bc:    606 x1   ~control flow (loop), part           len 8 r175 #32 r117 #32
+ 18c4:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 18c8:    606 x1   ~control flow (loop), part           len 8 r175 #32 r117 #16
+ 18d0:  14212 x1   ~threadgroup store, form used by ato len 14 r180 #0 #536872978 k5:7a970b9638 #0 #0 #28800 #1
+ 18de:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 18e6:   1020 x1   f32 add, register + register         len 6 r116 #32 r116 #16 r175 #34
+ 18ec:  12715 x1   move an immediate into a register    len 8 r115 #32 #1069066811
+ 18f4:   3312 x1   f32 multiply, register x register    len 4 r116 #32 r116 #16 r115 #32
+ 18f8:   1020 x1   f32 add, register + register         len 6 r114 #32 r114 #16 r175 #2
+ 18fe:   1298 x1   ?                                    len 10 r436 #32 r116 #16
+ 1908:   3312 x1   f32 multiply, register x register    len 4 r114 #32 r114 #16 r115 #16
+ 190c:   1298 x1   ?                                    len 10 r285 #32 r114 #16
+ 1916:   1025 x1   ~f32 add with both sources 16-bit (h len 6 r114 #32 r436 #0 r285 #32
+ 191c:  16994 x1   simd_sum, f32 (one instruction)      len 10 r186 #0 r114 #16
+ 1926:  14161 x2   ?                                    len 14 r436 #16 #536872977 k5:7a970b9680 #0 r429 #0 #24576 #
+ 1942:    602 x1   ~control flow (branch or loop), part len 4 #68719476736 r75 #1
+ 1946:  14209 x1   threadgroup store                    len 14 r184 #0 #536872978 k5:7a970b9710 #0 r475 #0 #28736 #4
+ 1954:    597 x1   ~control flow (branch or loop), part len 4 #2276332666880 #1
+ 1958:  11079 x1   integer add of an immediate (address len 12 r109 #32 #0 r164 #512
+ 1964:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #32 r430 #0 r109 #1040
+ 1970:  13237 x2   threadgroup load, 32-bit (computed a len 14 r116 #8388608 #536872978 k5:7a970b9758 #0 r429 #0 #16
+ 198c:  12387 x1   part of a 64-bit integer add: the ca len 10 r285 #32 #13 r165 #0 k5:7a970b97e8 #0 #1 #0
+ 1996:  12246 x1   ?                                    len 10 r76 #0 #12 r505 #16 #2 #0 r285 #16
+ 19a0:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 19a4:  13519 x2   device load, 16-bit (half)           len 10 r285 #8388608 #536870929 r2500 #0 r108 #0 #0 #2
+ 19bc:   1021 x2   f32 add with a 16-bit (half) second  len 12 r116 #2147483680 r116 #16 r285 #16
+ 19ce:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 19d2:  10605 x2   f32 compare-and-select (min, max, ?: len 14 r108 #2147483680 #7 r174 #32 r116 #32 r174 #32 r116 #
+ 19e6:  17010 x1   ~simd_max, f32                       len 10 r118 #32 r108 #16
+ 19f0:   1028 x1   f32 add with a short float immediate len 6 r108 #32 #96 r174 #32
+ 19f6:   5659 x1   ?                                    len 6 r76 #0 #2 r118 #32 r108 #16
+ 19fc:  12715 x1   move an immediate into a register    len 8 r189 #32 #1065353216
+ 1a04:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 1a08:    482 x1   ~control flow (loop), part           len 10 #0 #76
+ 1a12:   1020 x1   f32 add, register + register         len 6 r108 #32 r174 #16 r118 #34
+ 1a18:  12715 x1   move an immediate into a register    len 8 r119 #32 #1069066811
+ 1a20:   3312 x1   f32 multiply, register x register    len 4 r108 #32 r108 #16 r119 #16
+ 1a24:   1294 x1   f32 exp2 (exp = exp2 of x*log2 e)    len 10 r189 #0 r108 #16
+ 1a2e:    606 x1   ~control flow (loop), part           len 8 r174 #32 r118 #32
+ 1a36:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 1a3a:    606 x1   ~control flow (loop), part           len 8 r174 #32 r118 #16
+ 1a42:  14212 x1   ~threadgroup store, form used by ato len 14 r180 #0 #536872978 k5:7a970b9830 #0 #0 #28800 #1
+ 1a50:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1a58:   1020 x1   f32 add, register + register         len 6 r108 #32 r116 #16 r174 #34
+ 1a5e:  12715 x1   move an immediate into a register    len 8 r116 #32 #1069066811
+ 1a66:   3312 x1   f32 multiply, register x register    len 4 r114 #32 r108 #16 r116 #32
+ 1a6a:   1020 x1   f32 add, register + register         len 6 r108 #32 r115 #16 r174 #2
+ 1a70:   1298 x1   ?                                    len 10 r434 #32 r114 #16
+ 1a7a:   3312 x1   f32 multiply, register x register    len 4 r108 #32 r108 #16 r116 #16
+ 1a7e:   1298 x1   ?                                    len 10 r285 #32 r108 #16
+ 1a88:   1025 x1   ~f32 add with both sources 16-bit (h len 6 r108 #32 r434 #0 r285 #0
+ 1a8e:  16994 x1   simd_sum, f32 (one instruction)      len 10 r185 #0 r108 #16
+ 1a98:  14161 x2   ?                                    len 14 r434 #16 #536872977 k5:7a970b9878 #0 r429 #0 #24576 #
+ 1ab4:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 1ab8:  14209 x1   threadgroup store                    len 14 r189 #0 #536872978 k5:7a970b9908 #0 r475 #0 #28768 #4
+ 1ac6:    597 x1   ~control flow (branch or loop), part len 4 #2276332666880 #1
+ 1aca:    466 x1   threadgroup barrier                  len 6 #0 #4372 #0
+ 1ad0:  13240 x1   threadgroup atomic read-modify-write len 14 r109 #137447342080 #536872978 k5:7a970b9950 #0 #0 #28
+ 1ade:  11170 x1   ?                                    len 10 r75 #2147483648 #12 r109 #16 r180 #0
+ 1ae8:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 1aec:    482 x1   ~control flow (loop), part           len 10 #0 #188
+ 1af6:    575 x1   ~count of active lanes (threadgroup  len 4 r428 #32
+ 1afa:    602 x1   ~control flow (branch or loop), part len 4 #0 r3 #2
+ 1afe:  11089 x1   ~integer add of an immediate, 16-bit len 12 r284 #2345052143648 #1 r428 #32
+ 1b0a:  11172 x2   ?                                    len 6 r76 #0 #9 r428 #32 #32
+ 1b1a:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 1b1e:    482 x1   ~control flow (loop), part           len 10 #0 #112
+ 1b28:  11089 x1   ~integer add of an immediate, 16-bit len 12 r429 #68719476768 #0 r428 #288
+ 1b34:    427 x1   ?                                    len 10 r285 #32 r428 #0 #15
+ 1b3e:    454 x1   bitwise and with an immediate, 16-bi len 10 r429 #32 r429 #16 #8
+ 1b48:  11095 x2   ?                                    len 12 r285 #32 r498 #0 r285 #16
+ 1b60:  13237 x1   threadgroup load, 32-bit (computed a len 14 r109 #137447342080 #536872978 k5:7a970b9998 #0 r429 #
+ 1b6e:  12947 x1   ~address arithmetic of stack (privat len 8 r114 #8388608 #1073748017 #0 r428 #0 #4 #4
+ 1b76:   3312 x1   f32 multiply, register x register    len 14 r109 #2147483680 r114 #16 r109 #16
+ 1b84:  17685 x1   ?                                    len 8 r109 #16 #1073748017 #0 r428 #16 #4 #4
+ 1b8e:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1b92:    610 x1   ~uniform/argument fetch (a buffer ad len 4 r428 #32 r284 #16
+ 1b96:    598 x1   ?                                    len 4 #0 r75 #2
+ 1b9a:    478 x1   ?                                    len 10 #0 #-156
+ 1ba4:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 1bac:  14982 x32  load from a slot-addressed space int len 4 r114 #1048576 #2 #0 #2097168
+ 1ca0:  11724 x1   ~integer compare for a loop or branc len 12 r2458 #32 k5:7a970b99e0 #0 r170 #32 #0
+ 1cac:  11757 x1   ?                                    len 14 r109 #32 k5:7a970b9a28 #0 r170 #0 r109 #16
+ 1cba:  11082 x1   integer add, register + register     len 12 r108 #32 r158 #32 r108 #16
+ 1cc6:  12387 x1   part of a 64-bit integer add: the ca len 10 r508 #32 #9 r108 #0 r158 #0 #1 #0
+ 1cd0:  11082 x1   integer add, register + register     len 12 r109 #32 r159 #0 r109 #16
+ 1cdc:  12715 x1   move an immediate into a register    len 8 r187 #0 #32
+ 1ce4:  11085 x1   part of a 64-bit integer add (with 1 len 12 r109 #0 r508 #16 r109 #16
+ 1cf0:    454 x1   bitwise and with an immediate, 16-bi len 10 r510 #0 r475 #0 #7
+ 1cfa:    574 x1   ~control flow (branch or loop), part len 8 r188 #0
+ 1d02:    602 x1   ~control flow (branch or loop), part len 6 #4278190080 r3 #2
+ 1d08:  11082 x1   integer add, register + register     len 12 r191 #2276332666912 r188 #32 r178 #32
+ 1d14:  11095 x1   ?                                    len 12 r366 #32 r349 #32 r510 #1024
+ 1d20:  11758 x1   ?                                    len 14 r194 #32 r191 #16 k5:7a970b9a70 #0 r366 #16
+ 1d2e:  11721 x1   ~64-bit multiply-add of a 32-bit val len 12 r2541 #32 r194 #8 #2 r2458 #0
+ 1d3a:  13547 x8   MXU left-operand (A, tokens) load fr len 12 r2572 #8388608 #536871153 r2458 #0 r194 #0 #0 #2 #15
+ 1d9e:  11079 x1   integer add of an immediate (address len 12 r191 #32 #0 r178 #512
+ 1daa:  11085 x1   part of a 64-bit integer add (with 1 len 12 r191 #32 r349 #0 r191 #1040
+ 1db6:  11082 x1   integer add, register + register     len 12 r188 #0 r191 #16 r188 #16
+ 1dc2:  13226 x4   MXU right-operand (B) load from thre len 16 r2564 #8388608 #536873201 k5:7a970b9c68 #0 r508 #0 #2
+ 1e02:   5697 x1   MXU 16x16x16 multiply-accumulate, 16 len 10 r3420 #2147483680 #1 r2962 #0 #2 r2970 #0 #2 r3420 #0
+ 1e0c:  13226 x2   MXU right-operand (B) load from thre len 16 r2556 #4194304 #536873201 k5:7a970b9d88 #0 r508 #0 #2
+ 1e2c:   5697 x1   MXU 16x16x16 multiply-accumulate, 16 len 10 r3420 #16777216 #1 r2958 #0 #2 r2966 #0 #2 r3420 #0 #
+ 1e36:  13226 x2   MXU right-operand (B) load from thre len 16 r2548 #1048576 #536873201 k5:7a970b9e18 #0 r508 #0 #2
+ 1e56:   5697 x6   MXU 16x16x16 multiply-accumulate, 16 len 10 r3444 #134217760 #1 r2954 #0 #2 r2970 #16 #2 r3444 #0
+ 1e92:    606 x1   ~control flow (loop), part           len 8 r188 #0 r187 #32
+ 1e9a:  11169 x1   ?                                    len 6 r75 #0 #10 r187 #32 #32
+ 1ea0:  11079 x1   integer add of an immediate (address len 12 r187 #0 #32 r187 #16
+ 1eac:    599 x1   ?                                    len 4 #0 r75 #2
+ 1eb0:    478 x1   ?                                    len 10 #0 #-424
+ 1eba:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 1ebe:   2212 x4   f32 fused multiply-add, all register len 8 r166 #0 r189 #16 r166 #16 r185 #16
+ 1ede:    615 x32  stack store (spill): one per element len 4 #2 #0 #1048576 r114 #16
+ 1fda:    466 x1   threadgroup barrier                  len 6 #0 #4372 #0
+ 1fe0:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 1fe4:  11079 x1   integer add of an immediate (address len 12 r170 #32 #64 r170 #16
+ 1ff0:  11170 x1   ?                                    len 6 r75 #0 #13 r170 #0 k5:7a970b9ea8 #0
+ 1ff6:    598 x1   ?                                    len 6 #4278190080 r75 #2
+ 1ffc:    478 x1   ?                                    len 10 #0 #-3796
+ 2006:    597 x2   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 200e:  11172 x1   ?                                    len 10 r75 #0 #12 r430 #32 #0
+ 2018:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 201c:    482 x1   ~control flow (loop), part           len 10 #0 #144
+ 2026:   3680 x4   f32 reciprocal (division = multiply  len 10 r108 #32 r169 #32
+ 204e:  10629 x4   ?                                    len 10 r111 #0 #0 r169 #16 #0 #0 r108 #16
+ 2074:  14209 x4   threadgroup store                    len 14 r111 #16 #536872978 k5:7a970b9ef0 #0 r475 #0 #28672 #
+ 20ac:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 20b0:  17168 x1   loop compare/branch of the matmul2d  len 14 r106 #32 #0 r430 #32 #4 #32
+ 20be:  17195 x1   ~address arithmetic of stack (privat len 14 r282 #0 #0 r430 #0 #1 #2
+ 20cc:    575 x1   ~count of active lanes (threadgroup  len 4 r427 #0
+ 20d0:    466 x1   threadgroup barrier                  len 6 #0 #4372 #0
+ 20d6:  11089 x1   ~integer add of an immediate, 16-bit len 12 r283 #2345052143648 #1 r427 #32
+ 20e2:  11172 x2   ?                                    len 6 r76 #0 #9 r427 #32 #32
+ 20f2:    602 x1   ~control flow (branch or loop), part len 4 #0 r76 #1
+ 20f6:    482 x1   ~control flow (loop), part           len 10 #0 #122
+ 2100:    427 x1   ?                                    len 10 r284 #32 r427 #32 #15
+ 210a:  11089 x1   ~integer add of an immediate, 16-bit len 12 r428 #68719476768 #0 r427 #256
+ 2116:  11095 x1   ?                                    len 12 r429 #32 r282 #0 r426 #512
+ 2122:    454 x1   bitwise and with an immediate, 16-bi len 10 r428 #32 r428 #16 #8
+ 212c:  11095 x1   ?                                    len 12 r284 #32 r429 #16 r284 #16
+ 2138:  14509 x1   ?                                    len 10 r428 #0 r284 #16 r428 #16
+ 2142:  13237 x1   threadgroup load, 32-bit (computed a len 14 r108 #137447342080 #536872978 k5:7a970ba020 #0 r428 #
+ 2150:  12947 x1   ~address arithmetic of stack (privat len 8 r109 #8388608 #1073748017 #0 r427 #0 #4 #4
+ 2158:   3312 x1   f32 multiply, register x register    len 14 r108 #2147483648 r109 #16 r108 #16
+ 2166:  17685 x1   ?                                    len 8 r108 #16 #1073748017 #0 r427 #16 #4 #4
+ 2170:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 2174:    610 x1   ~uniform/argument fetch (a buffer ad len 4 r427 #0 r283 #16
+ 2178:    598 x1   ?                                    len 4 #0 r75 #2
+ 217c:    478 x1   ?                                    len 10 #0 #-166
+ 2186:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #2
+ 218a:  14982 x32  load from a slot-addressed space int len 4 r135 #1048576 #2 #0 #16
+ 220a:  11726 x1   ?                                    len 12 r2491 #32 k5:7a970ba068 #8 r154 #24 r153 #40
+ 2216:    606 x1   ~control flow (loop), part           len 4 r143 #32 k5:7a970ba0b0 #0
+ 221a:  11724 x1   ~integer compare for a loop or branc len 12 r2489 #32 r141 #32 r143 #32 #0
+ 2226:  12289 x1   integer compare-and-select with an i len 10 r145 #32 #13 k5:7a970ba0f8 #0 #0 k5:7a970ba140 #0 #0
+ 2230:  11757 x2   ?                                    len 14 r141 #32 r141 #16 r145 #16 r140 #16
+ 224c:  11068 x1   ?                                    len 12 r2489 #32 r2489 #16 r152 #24
+ 2258:  15230 x1   ?                                    len 14 r141 #32 #0 r139 #32 #8 #32
+ 2266:  15311 x1   ?                                    len 14 r139 #32 #0 r139 #16 #8 #32
+ 2274:  15320 x1   ?                                    len 14 r140 #32 r141 #16 r140 #16 #8 #32
+ 2282:  15230 x1   ?                                    len 14 r141 #32 #0 r139 #32 #2 #32
+ 2290:  15311 x1   ?                                    len 14 r139 #32 #0 r139 #16 #2 #32
+ 229e:  15320 x1   ?                                    len 14 r140 #32 r141 #16 r140 #16 #2 #32
+ 22ac:  11067 x1   ?                                    len 12 r2489 #32 k5:7a970ba188 #0 r2489 #16
+ 22b8:  12592 x1   integer subtract, register - registe len 12 r141 #32 k5:7a970ba1d0 #0 r153 #16
+ 22c4:  17168 x1   loop compare/branch of the matmul2d  len 14 r144 #32 #0 r430 #32 #2 #32
+ 22d2:  12289 x1   integer compare-and-select with an i len 6 r141 #32 #13 r141 #16 #32 r141 #16 #32
+ 22d8:    442 x1   bitwise and with an immediate (32-bi len 10 r142 #32 r141 #32 #31
+ 22e2:  11169 x1   ?                                    len 10 r75 #0 #12 r142 #16 #0
+ 22ec:    454 x2   bitwise and with an immediate, 16-bi len 10 r319 #32 r464 #32 #2
+ 2300:  17168 x1   loop compare/branch of the matmul2d  len 14 r142 #32 #0 r430 #16 #1 #2
+ 230e:  11095 x1   ?                                    len 12 r430 #32 r319 #16 r463 #16
+ 231a:    442 x2   bitwise and with an immediate (32-bi len 10 r143 #32 r155 #16 #7
+ 232e:  11089 x1   ~integer add of an immediate, 16-bit len 12 r430 #32 #0 r430 #528
+ 233a:  11083 x1   ?                                    len 12 r142 #32 r142 #16 r464 #16
+ 2346:    602 x1   ~control flow (branch or loop), part len 4 #0 r75 #1
+ 234a:    482 x1   ~control flow (loop), part           len 10 #0 #148
+ 2354:  11085 x1   part of a 64-bit integer add (with 1 len 12 r141 #32 r430 #16 r143 #1040
+ 2360:  11757 x1   ?                                    len 14 r144 #32 k5:7a970ba218 #0 r142 #16 r141 #16
+ 236e:  11721 x1   ~64-bit multiply-add of a 32-bit val len 12 r2491 #0 r144 #8 #4 r2489 #0
+ 237a:  17361 x8   ?                                    len 12 r2883 #4398063288336 #536871154 r2489 #0 r144 #0 #0 #
+ 23de:    595 x1   ?                                    len 4 #2345052143616 r3 #1
+ 23e2:    482 x1   ~control flow (loop), part           len 10 #0 #300
+ 23ec:  11085 x1   part of a 64-bit integer add (with 1 len 12 r146 #32 r430 #16 r143 #1040
+ 23f8:  11757 x1   ?                                    len 14 r147 #32 k5:7a970ba410 #0 r142 #32 r146 #32
+ 2406:    637 x1   ?                                    len 12 r469 #32 r146 #32 #0 k5:7a970ba458 #0
+ 2412:  12391 x1   ?                                    len 10 r430 #0 #13 r142 #32 r141 #32 r469 #0 #0
+ 241c:  11721 x1   ~64-bit multiply-add of a 32-bit val len 12 r2493 #0 r147 #8 #4 r2489 #0
+ 2428:  11079 x2   integer add of an immediate (address len 12 r145 #32 #8 r142 #32
+ 2440:  12391 x1   ?                                    len 10 r468 #0 #13 r145 #32 r141 #32 r469 #32 #0
+ 244a:    637 x1   ?                                    len 12 r466 #32 r146 #16 #0 k5:7a970ba4a0 #0
+ 2456:  17362 x1   ?                                    len 12 r2883 #4398063288336 #536871154 r2489 #0 r147 #0 #0 #
+ 2462:  12391 x2   ?                                    len 10 r430 #0 #13 r142 #32 r141 #32 r466 #32 #0
+ 2476:  11079 x2   integer add of an immediate (address len 12 r137 #32 #16 r142 #32
+ 248e:  12391 x4   ?                                    len 10 r465 #0 #13 r137 #32 r141 #32 r469 #32 #0
+ 24b6:  17362 x7   ?                                    len 12 r2871 #4398080065552 #536871154 r2493 #0 k5:7a970ba4e
+ 250e:    597 x1   ~control flow (branch or loop), part len 4 #2345052143616 #1
+ 2512:    706 x1   end of program                       len 4 #0
