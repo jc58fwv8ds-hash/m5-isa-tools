@@ -141,7 +141,7 @@
 | 17167 | 72 | 3 | 未解明 |  |
 | 14496 | 69 | 12 | 確定 | bitwise or |
 | 12407 | 65 | 46 | 未解明 |  |
-| 5691 | 64 | 1 | 推定 | MXU multiply-accumulate with an f32 left operand, only when the matmul2d descriptor sets relaxed_precision (3rd flag); 2 per 16x32x32 tile (half: 4). 64 in upstream kernel_mul_mm |
+| 5691 | 64 | 1 | 確定 | MXU 16x16x16 multiply-accumulate with an f32 left operand (relaxed_precision matmul2d only; without it f32 lowers to 8x8 simdgroup-matrix ops 2868/2870 and no MXU). 64 in upstream kernel_mul_mm. Confirmed 2026-12-12 against a running rem5 prefill: this is the opcode the dominant prefill matmul kernel (kernel_mul_mm_q8_0_f32, kernel_mul_mm_bf16_f32) actually dispatches on, see 4.6 |
 | 1038 | 61 | 11 | 確定 | f32 -> f16 convert (corrected 12-06: was listed as the reverse) |
 | 456 | 61 | 14 | 確定 | bitwise and, 16-bit |
 | 719 | 61 | 26 | 推定 | part of a 64-bit shift right by an immediate (with 17165) |
