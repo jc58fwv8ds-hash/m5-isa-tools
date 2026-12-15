@@ -251,3 +251,11 @@ llama.cpp フォーク rem5（Qwen4-35B-A3B、Q4_K_M 主体、`attn_qkv_gate`/`t
 
 このリポジトリ内の私たち自身の道具・記録については特記のない限り内容の自由な利用を想定していますが、
 `thirdparty/splash-1.7.0/` は splash 自身のライセンス（Apache License 2.0、同フォルダ内の `LICENSE` 参照）に従います。
+
+## Related repositories
+
+- [local-factory-for-mac](https://github.com/jc58fwv8ds-hash/local-factory-for-mac) — local AI development tool
+- [rem5-serve](https://github.com/jc58fwv8ds-hash/rem5-serve) — inference server for Qwen4-35B-A3B on Apple M5
+- [m5-isa-tools](https://github.com/jc58fwv8ds-hash/m5-isa-tools) — M5 GPU instruction-set analysis tools
+- [factory-reports](https://github.com/jc58fwv8ds-hash/factory-reports) — development reports, including failures
+- [llama.cpp fork (rem5 branch)](https://github.com/jc58fwv8ds-hash/llama.cpp/tree/rem5) — M5-optimized inference engine source
