@@ -249,7 +249,7 @@ llama.cpp フォーク rem5（Qwen4-35B-A3B、Q4_K_M 主体、`attn_qkv_gate`/`t
 
 ## ライセンス
 
-このリポジトリ内の私たち自身の道具・記録については特記のない限り内容の自由な利用を想定していますが、
+このリポジトリ内の私たち自身の道具・記録は MIT License（`LICENSE` 参照）です。ただし Apple 由来の命令記述表等の出力は含めておらず、再配布も許諾しません。
 `thirdparty/splash-1.7.0/` は splash 自身のライセンス（Apache License 2.0、同フォルダ内の `LICENSE` 参照）に従います。
 
 ## Related repositories
